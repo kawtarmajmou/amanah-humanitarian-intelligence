@@ -1,0 +1,301 @@
+region_code,region,year,annual_precipitation_mm,mean_daily_tmax_c,days_tmax_40c_plus
+01,Tanger-Tétouan-Al Hoceima,2000,599.6,21.75,0
+01,Tanger-Tétouan-Al Hoceima,2001,483.5,21.95,0
+01,Tanger-Tétouan-Al Hoceima,2002,557.6,21.69,0
+01,Tanger-Tétouan-Al Hoceima,2003,659.1,21.65,0
+01,Tanger-Tétouan-Al Hoceima,2004,427.4,21.65,0
+01,Tanger-Tétouan-Al Hoceima,2005,320.8,21.74,0
+01,Tanger-Tétouan-Al Hoceima,2006,506.4,22.15,0
+01,Tanger-Tétouan-Al Hoceima,2007,391.7,21.71,0
+01,Tanger-Tétouan-Al Hoceima,2008,678.0,21.48,0
+01,Tanger-Tétouan-Al Hoceima,2009,710.2,22.14,0
+01,Tanger-Tétouan-Al Hoceima,2010,1164.0,21.92,0
+01,Tanger-Tétouan-Al Hoceima,2011,532.6,22.16,0
+01,Tanger-Tétouan-Al Hoceima,2012,510.7,21.87,0
+01,Tanger-Tétouan-Al Hoceima,2013,542.6,21.78,0
+01,Tanger-Tétouan-Al Hoceima,2014,478.2,22.03,0
+01,Tanger-Tétouan-Al Hoceima,2015,327.9,22.78,0
+01,Tanger-Tétouan-Al Hoceima,2016,542.8,22.43,0
+01,Tanger-Tétouan-Al Hoceima,2017,527.6,22.62,0
+01,Tanger-Tétouan-Al Hoceima,2018,999.5,21.09,0
+01,Tanger-Tétouan-Al Hoceima,2019,541.4,21.8,0
+01,Tanger-Tétouan-Al Hoceima,2020,667.1,22.35,0
+01,Tanger-Tétouan-Al Hoceima,2021,769.1,21.91,0
+01,Tanger-Tétouan-Al Hoceima,2022,710.0,23.02,0
+01,Tanger-Tétouan-Al Hoceima,2023,460.3,23.12,0
+01,Tanger-Tétouan-Al Hoceima,2024,718.9,22.9,0
+02,Oriental,2000,234.7,23.59,4
+02,Oriental,2001,323.1,24.16,4
+02,Oriental,2002,364.7,23.53,0
+02,Oriental,2003,456.9,23.23,2
+02,Oriental,2004,370.7,22.99,2
+02,Oriental,2005,188.0,23.04,2
+02,Oriental,2006,293.2,23.98,0
+02,Oriental,2007,410.4,23.03,1
+02,Oriental,2008,422.3,22.91,1
+02,Oriental,2009,325.9,23.8,4
+02,Oriental,2010,547.8,23.24,2
+02,Oriental,2011,378.6,23.53,4
+02,Oriental,2012,402.6,23.53,8
+02,Oriental,2013,397.0,22.35,0
+02,Oriental,2014,369.2,23.52,1
+02,Oriental,2015,333.1,23.95,0
+02,Oriental,2016,361.4,23.88,0
+02,Oriental,2017,262.8,25.46,14
+02,Oriental,2018,471.6,23.61,0
+02,Oriental,2019,290.9,24.78,5
+02,Oriental,2020,249.1,25.53,10
+02,Oriental,2021,228.4,25.43,13
+02,Oriental,2022,296.4,26.4,17
+02,Oriental,2023,171.2,26.41,17
+02,Oriental,2024,189.0,26.89,12
+03,Fès-Meknès,2000,444.2,24.55,8
+03,Fès-Meknès,2001,336.7,24.93,3
+03,Fès-Meknès,2002,551.5,24.49,2
+03,Fès-Meknès,2003,719.9,24.21,9
+03,Fès-Meknès,2004,408.0,24.0,10
+03,Fès-Meknès,2005,321.6,24.96,10
+03,Fès-Meknès,2006,483.7,24.71,8
+03,Fès-Meknès,2007,424.7,24.63,7
+03,Fès-Meknès,2008,577.0,24.41,8
+03,Fès-Meknès,2009,619.3,24.71,9
+03,Fès-Meknès,2010,830.3,24.36,8
+03,Fès-Meknès,2011,633.8,24.56,9
+03,Fès-Meknès,2012,562.8,24.79,16
+03,Fès-Meknès,2013,563.7,24.16,10
+03,Fès-Meknès,2014,495.0,24.51,2
+03,Fès-Meknès,2015,422.8,25.47,15
+03,Fès-Meknès,2016,467.9,25.88,20
+03,Fès-Meknès,2017,326.5,27.36,27
+03,Fès-Meknès,2018,771.7,23.66,10
+03,Fès-Meknès,2019,446.9,25.74,4
+03,Fès-Meknès,2020,411.6,26.69,28
+03,Fès-Meknès,2021,451.3,25.94,15
+03,Fès-Meknès,2022,511.4,27.38,38
+03,Fès-Meknès,2023,382.7,27.17,31
+03,Fès-Meknès,2024,445.7,27.02,18
+04,Rabat-Salé-Kénitra,2000,430.3,23.01,1
+04,Rabat-Salé-Kénitra,2001,262.3,23.48,0
+04,Rabat-Salé-Kénitra,2002,460.2,22.94,0
+04,Rabat-Salé-Kénitra,2003,484.8,23.18,2
+04,Rabat-Salé-Kénitra,2004,353.8,22.99,0
+04,Rabat-Salé-Kénitra,2005,235.9,23.16,0
+04,Rabat-Salé-Kénitra,2006,364.3,23.44,2
+04,Rabat-Salé-Kénitra,2007,278.0,22.8,0
+04,Rabat-Salé-Kénitra,2008,460.6,22.64,0
+04,Rabat-Salé-Kénitra,2009,548.6,23.41,1
+04,Rabat-Salé-Kénitra,2010,742.9,23.38,1
+04,Rabat-Salé-Kénitra,2011,447.3,23.51,1
+04,Rabat-Salé-Kénitra,2012,439.5,23.2,1
+04,Rabat-Salé-Kénitra,2013,385.4,22.96,1
+04,Rabat-Salé-Kénitra,2014,453.3,23.22,0
+04,Rabat-Salé-Kénitra,2015,262.2,23.67,1
+04,Rabat-Salé-Kénitra,2016,398.6,23.86,0
+04,Rabat-Salé-Kénitra,2017,335.7,22.43,0
+04,Rabat-Salé-Kénitra,2018,768.8,20.48,0
+04,Rabat-Salé-Kénitra,2019,319.8,21.23,0
+04,Rabat-Salé-Kénitra,2020,341.0,21.97,0
+04,Rabat-Salé-Kénitra,2021,504.7,21.43,0
+04,Rabat-Salé-Kénitra,2022,415.1,22.5,1
+04,Rabat-Salé-Kénitra,2023,332.7,22.78,1
+04,Rabat-Salé-Kénitra,2024,459.0,22.81,0
+05,Béni Mellal-Khénifra,2000,424.3,26.64,17
+05,Béni Mellal-Khénifra,2001,294.7,27.1,16
+05,Béni Mellal-Khénifra,2002,566.5,26.46,3
+05,Béni Mellal-Khénifra,2003,634.9,26.03,15
+05,Béni Mellal-Khénifra,2004,544.3,25.26,13
+05,Béni Mellal-Khénifra,2005,300.5,26.66,21
+05,Béni Mellal-Khénifra,2006,611.5,26.46,24
+05,Béni Mellal-Khénifra,2007,358.9,26.61,25
+05,Béni Mellal-Khénifra,2008,588.0,26.47,26
+05,Béni Mellal-Khénifra,2009,642.0,26.66,23
+05,Béni Mellal-Khénifra,2010,735.0,26.5,29
+05,Béni Mellal-Khénifra,2011,631.7,26.59,27
+05,Béni Mellal-Khénifra,2012,591.9,26.81,35
+05,Béni Mellal-Khénifra,2013,508.6,26.54,30
+05,Béni Mellal-Khénifra,2014,618.1,26.71,13
+05,Béni Mellal-Khénifra,2015,516.4,27.0,27
+05,Béni Mellal-Khénifra,2016,553.2,27.47,44
+05,Béni Mellal-Khénifra,2017,244.4,29.61,55
+05,Béni Mellal-Khénifra,2018,712.5,25.48,11
+05,Béni Mellal-Khénifra,2019,330.3,28.19,17
+05,Béni Mellal-Khénifra,2020,436.5,28.7,48
+05,Béni Mellal-Khénifra,2021,438.5,28.23,38
+05,Béni Mellal-Khénifra,2022,400.3,29.59,57
+05,Béni Mellal-Khénifra,2023,307.3,29.4,51
+05,Béni Mellal-Khénifra,2024,257.7,29.4,46
+06,Casablanca-Settat,2000,294.7,23.87,1
+06,Casablanca-Settat,2001,204.3,24.19,0
+06,Casablanca-Settat,2002,392.4,23.68,0
+06,Casablanca-Settat,2003,390.7,23.8,2
+06,Casablanca-Settat,2004,229.9,23.79,1
+06,Casablanca-Settat,2005,203.6,23.84,0
+06,Casablanca-Settat,2006,245.7,24.17,1
+06,Casablanca-Settat,2007,188.3,23.63,0
+06,Casablanca-Settat,2008,338.4,23.32,0
+06,Casablanca-Settat,2009,439.5,24.34,1
+06,Casablanca-Settat,2010,533.7,24.13,2
+06,Casablanca-Settat,2011,307.1,24.29,2
+06,Casablanca-Settat,2012,282.6,24.07,2
+06,Casablanca-Settat,2013,255.9,23.83,1
+06,Casablanca-Settat,2014,373.9,24.01,0
+06,Casablanca-Settat,2015,209.7,24.35,0
+06,Casablanca-Settat,2016,278.9,24.64,0
+06,Casablanca-Settat,2017,226.2,22.52,0
+06,Casablanca-Settat,2018,559.4,20.8,0
+06,Casablanca-Settat,2019,212.4,21.54,0
+06,Casablanca-Settat,2020,260.9,22.43,0
+06,Casablanca-Settat,2021,414.5,21.71,0
+06,Casablanca-Settat,2022,313.2,22.72,0
+06,Casablanca-Settat,2023,299.2,23.17,0
+06,Casablanca-Settat,2024,330.5,23.43,0
+07,Marrakech-Safi,2000,151.3,26.25,9
+07,Marrakech-Safi,2001,133.6,26.85,6
+07,Marrakech-Safi,2002,285.2,26.03,3
+07,Marrakech-Safi,2003,360.4,26.01,12
+07,Marrakech-Safi,2004,215.5,25.41,8
+07,Marrakech-Safi,2005,132.1,26.34,9
+07,Marrakech-Safi,2006,280.1,25.99,10
+07,Marrakech-Safi,2007,209.8,25.92,8
+07,Marrakech-Safi,2008,250.4,25.79,9
+07,Marrakech-Safi,2009,322.8,26.34,17
+07,Marrakech-Safi,2010,282.2,26.75,23
+07,Marrakech-Safi,2011,283.8,26.61,18
+07,Marrakech-Safi,2012,227.2,26.75,24
+07,Marrakech-Safi,2013,265.1,26.27,14
+07,Marrakech-Safi,2014,347.6,25.93,2
+07,Marrakech-Safi,2015,243.5,26.46,8
+07,Marrakech-Safi,2016,256.0,27.12,29
+07,Marrakech-Safi,2017,159.6,29.62,35
+07,Marrakech-Safi,2018,540.0,25.89,8
+07,Marrakech-Safi,2019,256.1,28.08,10
+07,Marrakech-Safi,2020,262.9,28.6,31
+07,Marrakech-Safi,2021,231.7,28.28,30
+07,Marrakech-Safi,2022,263.0,29.33,38
+07,Marrakech-Safi,2023,194.4,29.56,38
+07,Marrakech-Safi,2024,175.7,29.53,32
+08,Drâa-Tafilalet,2000,77.6,25.59,3
+08,Drâa-Tafilalet,2001,58.0,26.82,11
+08,Drâa-Tafilalet,2002,115.7,26.1,2
+08,Drâa-Tafilalet,2003,71.6,26.0,3
+08,Drâa-Tafilalet,2004,100.5,25.14,0
+08,Drâa-Tafilalet,2005,67.0,25.75,5
+08,Drâa-Tafilalet,2006,289.1,25.05,1
+08,Drâa-Tafilalet,2007,89.3,25.35,2
+08,Drâa-Tafilalet,2008,272.3,24.36,0
+08,Drâa-Tafilalet,2009,100.2,25.51,3
+08,Drâa-Tafilalet,2010,91.5,26.4,3
+08,Drâa-Tafilalet,2011,93.3,25.46,2
+08,Drâa-Tafilalet,2012,86.9,25.85,1
+08,Drâa-Tafilalet,2013,70.1,25.99,5
+08,Drâa-Tafilalet,2014,181.4,26.0,9
+08,Drâa-Tafilalet,2015,97.8,26.01,4
+08,Drâa-Tafilalet,2016,122.1,26.13,4
+08,Drâa-Tafilalet,2017,54.8,26.04,2
+08,Drâa-Tafilalet,2018,142.5,24.62,7
+08,Drâa-Tafilalet,2019,97.8,25.97,1
+08,Drâa-Tafilalet,2020,92.7,26.14,0
+08,Drâa-Tafilalet,2021,80.1,26.37,10
+08,Drâa-Tafilalet,2022,107.0,26.19,0
+08,Drâa-Tafilalet,2023,57.7,26.59,15
+08,Drâa-Tafilalet,2024,124.6,26.6,24
+09,Souss-Massa,2000,254.9,26.12,3
+09,Souss-Massa,2001,121.1,26.59,4
+09,Souss-Massa,2002,339.8,25.81,1
+09,Souss-Massa,2003,221.4,26.09,0
+09,Souss-Massa,2004,285.2,25.61,7
+09,Souss-Massa,2005,252.8,25.52,4
+09,Souss-Massa,2006,234.4,25.75,9
+09,Souss-Massa,2007,131.2,25.75,6
+09,Souss-Massa,2008,190.1,26.0,2
+09,Souss-Massa,2009,393.6,26.66,12
+09,Souss-Massa,2010,685.3,26.04,15
+09,Souss-Massa,2011,348.7,26.15,6
+09,Souss-Massa,2012,228.9,26.81,24
+09,Souss-Massa,2013,240.1,25.8,7
+09,Souss-Massa,2014,381.1,25.84,0
+09,Souss-Massa,2015,197.7,26.1,5
+09,Souss-Massa,2016,269.2,26.1,8
+09,Souss-Massa,2017,179.5,25.71,5
+09,Souss-Massa,2018,311.2,23.77,0
+09,Souss-Massa,2019,82.8,25.25,3
+09,Souss-Massa,2020,142.3,25.77,5
+09,Souss-Massa,2021,329.4,25.06,9
+09,Souss-Massa,2022,270.9,26.73,5
+09,Souss-Massa,2023,135.0,26.84,10
+09,Souss-Massa,2024,193.6,25.88,2
+10,Guelmim-Oued Noun,2000,66.2,25.16,5
+10,Guelmim-Oued Noun,2001,23.1,25.45,3
+10,Guelmim-Oued Noun,2002,177.4,24.63,1
+10,Guelmim-Oued Noun,2003,98.7,25.07,1
+10,Guelmim-Oued Noun,2004,106.8,24.76,8
+10,Guelmim-Oued Noun,2005,160.2,24.32,6
+10,Guelmim-Oued Noun,2006,125.6,24.76,7
+10,Guelmim-Oued Noun,2007,83.6,24.67,6
+10,Guelmim-Oued Noun,2008,69.6,24.75,3
+10,Guelmim-Oued Noun,2009,175.5,25.52,13
+10,Guelmim-Oued Noun,2010,207.1,25.42,16
+10,Guelmim-Oued Noun,2011,134.8,25.71,10
+10,Guelmim-Oued Noun,2012,105.9,25.7,23
+10,Guelmim-Oued Noun,2013,75.0,24.93,7
+10,Guelmim-Oued Noun,2014,275.2,24.54,2
+10,Guelmim-Oued Noun,2015,89.8,25.09,12
+10,Guelmim-Oued Noun,2016,115.5,25.08,9
+10,Guelmim-Oued Noun,2017,68.5,28.08,26
+10,Guelmim-Oued Noun,2018,121.2,24.95,3
+10,Guelmim-Oued Noun,2019,64.1,26.7,13
+10,Guelmim-Oued Noun,2020,85.0,27.7,16
+10,Guelmim-Oued Noun,2021,62.9,27.02,22
+10,Guelmim-Oued Noun,2022,80.0,28.35,16
+10,Guelmim-Oued Noun,2023,119.0,28.43,21
+10,Guelmim-Oued Noun,2024,57.7,27.36,7
+11,Laâyoune-Sakia El Hamra,2000,10.5,25.29,0
+11,Laâyoune-Sakia El Hamra,2001,4.7,25.77,0
+11,Laâyoune-Sakia El Hamra,2002,27.6,25.39,0
+11,Laâyoune-Sakia El Hamra,2003,25.7,25.42,1
+11,Laâyoune-Sakia El Hamra,2004,54.7,25.44,1
+11,Laâyoune-Sakia El Hamra,2005,76.9,25.03,1
+11,Laâyoune-Sakia El Hamra,2006,35.7,25.3,0
+11,Laâyoune-Sakia El Hamra,2007,75.3,25.01,2
+11,Laâyoune-Sakia El Hamra,2008,40.7,25.18,0
+11,Laâyoune-Sakia El Hamra,2009,30.8,25.48,3
+11,Laâyoune-Sakia El Hamra,2010,66.0,25.97,2
+11,Laâyoune-Sakia El Hamra,2011,31.4,25.5,0
+11,Laâyoune-Sakia El Hamra,2012,41.7,25.68,5
+11,Laâyoune-Sakia El Hamra,2013,29.6,25.26,0
+11,Laâyoune-Sakia El Hamra,2014,85.4,24.67,0
+11,Laâyoune-Sakia El Hamra,2015,31.6,25.77,5
+11,Laâyoune-Sakia El Hamra,2016,90.9,25.34,2
+11,Laâyoune-Sakia El Hamra,2017,48.9,27.11,3
+11,Laâyoune-Sakia El Hamra,2018,47.8,25.46,0
+11,Laâyoune-Sakia El Hamra,2019,20.9,26.4,0
+11,Laâyoune-Sakia El Hamra,2020,35.1,27.54,2
+11,Laâyoune-Sakia El Hamra,2021,22.5,26.66,3
+11,Laâyoune-Sakia El Hamra,2022,43.1,27.51,0
+11,Laâyoune-Sakia El Hamra,2023,30.7,28.05,10
+11,Laâyoune-Sakia El Hamra,2024,28.1,27.61,2
+12,Dakhla-Oued Ed-Dahab,2000,12.1,24.88,0
+12,Dakhla-Oued Ed-Dahab,2001,0.8,25.48,0
+12,Dakhla-Oued Ed-Dahab,2002,3.8,25.15,0
+12,Dakhla-Oued Ed-Dahab,2003,15.9,25.02,0
+12,Dakhla-Oued Ed-Dahab,2004,39.2,25.03,0
+12,Dakhla-Oued Ed-Dahab,2005,36.4,25.1,0
+12,Dakhla-Oued Ed-Dahab,2006,28.7,25.37,0
+12,Dakhla-Oued Ed-Dahab,2007,25.4,24.9,0
+12,Dakhla-Oued Ed-Dahab,2008,14.4,25.29,0
+12,Dakhla-Oued Ed-Dahab,2009,2.8,24.98,0
+12,Dakhla-Oued Ed-Dahab,2010,69.6,25.81,0
+12,Dakhla-Oued Ed-Dahab,2011,1.1,25.08,0
+12,Dakhla-Oued Ed-Dahab,2012,89.0,25.25,0
+12,Dakhla-Oued Ed-Dahab,2013,39.6,25.3,0
+12,Dakhla-Oued Ed-Dahab,2014,30.5,24.69,0
+12,Dakhla-Oued Ed-Dahab,2015,12.5,25.6,0
+12,Dakhla-Oued Ed-Dahab,2016,15.2,25.27,0
+12,Dakhla-Oued Ed-Dahab,2017,11.6,26.04,2
+12,Dakhla-Oued Ed-Dahab,2018,76.7,24.86,2
+12,Dakhla-Oued Ed-Dahab,2019,9.8,25.41,0
+12,Dakhla-Oued Ed-Dahab,2020,32.0,26.61,0
+12,Dakhla-Oued Ed-Dahab,2021,14.0,25.86,0
+12,Dakhla-Oued Ed-Dahab,2022,89.8,25.81,0
+12,Dakhla-Oued Ed-Dahab,2023,34.3,27.31,5
+12,Dakhla-Oued Ed-Dahab,2024,71.0,26.76,1

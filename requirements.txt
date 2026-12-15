@@ -1,0 +1,6 @@
+morocco-communes
+numpy
+pandas
+scikit-learn
+xgboost
+torch

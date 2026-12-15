@@ -1,0 +1,1287 @@
+code,commune,region,province_code,actual_2024_score,estimate_ridge,estimate_random,estimate_xgboost,estimate_lstm,best_model
+01.511.01.01,Assilah,Tanger-Tétouan-Al Hoceima,01.511,0.217,0.216,0.2071,0.2145,0.225,Random Forest
+01.511.01.09,Gueznaia,Tanger-Tétouan-Al Hoceima,01.511,0.145,0.2514,0.2267,0.239,0.2096,Random Forest
+01.511.03.03,Aquouass Briech,Tanger-Tétouan-Al Hoceima,01.511,0.265,0.381,0.3765,0.3907,0.4131,Random Forest
+01.511.03.15,Had Al Gharbia,Tanger-Tétouan-Al Hoceima,01.511,0.347,0.3778,0.4004,0.3909,0.4052,Random Forest
+01.511.03.11,Sahel Chamali,Tanger-Tétouan-Al Hoceima,01.511,0.275,0.4027,0.3851,0.3695,0.4128,Random Forest
+01.511.03.13,Sidi Lyamani,Tanger-Tétouan-Al Hoceima,01.511,0.294,0.3081,0.2984,0.2875,0.3093,Random Forest
+01.573.01.05,M'diq,Tanger-Tétouan-Al Hoceima,01.573,0.199,0.2047,0.1841,0.1805,0.2088,Random Forest
+01.573.01.01,Fnideq,Tanger-Tétouan-Al Hoceima,01.573,0.214,0.1995,0.1882,0.1878,0.2011,Random Forest
+01.573.01.03,Martil,Tanger-Tétouan-Al Hoceima,01.573,0.182,0.2,0.1587,0.1564,0.1945,Random Forest
+01.571.01.11,Tétouan,Tanger-Tétouan-Al Hoceima,01.571,0.179,0.1777,0.1783,0.1759,0.1863,Random Forest
+01.571.01.07,Oued Laou,Tanger-Tétouan-Al Hoceima,01.571,0.253,0.246,0.2231,0.207,0.2057,Random Forest
+01.571.03.01,Ain Lahsan,Tanger-Tétouan-Al Hoceima,01.571,0.367,0.4401,0.4724,0.4608,0.4253,Random Forest
+01.571.03.19,Souk Kdim,Tanger-Tétouan-Al Hoceima,01.571,0.351,0.4524,0.4713,0.4716,0.4533,Random Forest
+01.571.03.09,Jbel Lahbib,Tanger-Tétouan-Al Hoceima,01.571,0.399,0.3806,0.3414,0.322,0.3475,Random Forest
+01.571.03.07,Bni Harchen,Tanger-Tétouan-Al Hoceima,01.571,0.449,0.4534,0.4814,0.4948,0.4383,Random Forest
+01.571.03.03,Al Kharroub,Tanger-Tétouan-Al Hoceima,01.571,0.418,0.4743,0.5079,0.4886,0.477,Random Forest
+01.571.03.15,Mallalienne,Tanger-Tétouan-Al Hoceima,01.571,0.319,0.3616,0.3109,0.3059,0.3205,Random Forest
+01.571.03.17,Saddina,Tanger-Tétouan-Al Hoceima,01.571,0.329,0.4348,0.42,0.3675,0.4082,Random Forest
+01.571.03.21,Sahtryine,Tanger-Tétouan-Al Hoceima,01.571,0.414,0.4405,0.4632,0.4493,0.421,Random Forest
+01.571.03.11,Bni Idder,Tanger-Tétouan-Al Hoceima,01.571,0.415,0.4689,0.4716,0.481,0.4784,Random Forest
+01.571.03.05,Bghaghza,Tanger-Tétouan-Al Hoceima,01.571,0.451,0.437,0.4789,0.4971,0.468,Random Forest
+01.571.05.13,Bni Leit,Tanger-Tétouan-Al Hoceima,01.571,0.411,0.4528,0.4721,0.4744,0.487,Random Forest
+01.571.05.01,Al Hamra,Tanger-Tétouan-Al Hoceima,01.571,0.381,0.4057,0.3967,0.3766,0.4002,Random Forest
+01.571.05.05,Al Oued,Tanger-Tétouan-Al Hoceima,01.571,0.479,0.4409,0.4252,0.4165,0.4508,Random Forest
+01.571.05.19,Oulad Ali Mansour,Tanger-Tétouan-Al Hoceima,01.571,0.441,0.517,0.5,0.4949,0.5206,Random Forest
+01.571.05.17,Dar Bni Karrich,Tanger-Tétouan-Al Hoceima,01.571,0.261,0.3127,0.256,0.2666,0.3002,Random Forest
+01.571.05.27,Zinat,Tanger-Tétouan-Al Hoceima,01.571,0.467,0.4234,0.4259,0.4053,0.4372,Random Forest
+01.571.05.07,Azla,Tanger-Tétouan-Al Hoceima,01.571,0.224,0.2842,0.2572,0.265,0.2683,Random Forest
+01.571.05.23,Zaitoune,Tanger-Tétouan-Al Hoceima,01.571,0.219,0.2878,0.2344,0.2199,0.2488,Random Forest
+01.571.05.15,Bni Said,Tanger-Tétouan-Al Hoceima,01.571,0.297,0.3602,0.3198,0.2926,0.3283,Random Forest
+01.571.05.25,Zaouiat Sidi Kacem,Tanger-Tétouan-Al Hoceima,01.571,0.499,0.4558,0.4655,0.4487,0.4659,Random Forest
+01.227.05.09,Malloussa,Tanger-Tétouan-Al Hoceima,01.227,0.278,0.3903,0.3865,0.3989,0.3908,Random Forest
+01.227.05.01,Al Bahraoyine,Tanger-Tétouan-Al Hoceima,01.227,0.181,0.3583,0.3432,0.3308,0.3428,Random Forest
+01.227.05.05,Ksar Sghir,Tanger-Tétouan-Al Hoceima,01.227,0.358,0.3734,0.3646,0.3666,0.3775,Random Forest
+01.227.03.11,Jouamaa,Tanger-Tétouan-Al Hoceima,01.227,0.289,0.4288,0.4364,0.438,0.4305,Random Forest
+01.227.03.05,Anjra,Tanger-Tétouan-Al Hoceima,01.227,0.365,0.3941,0.4036,0.3951,0.4014,Random Forest
+01.227.03.21,Taghramt,Tanger-Tétouan-Al Hoceima,01.227,0.425,0.4028,0.3909,0.3988,0.4122,Random Forest
+01.227.03.13,Ksar El Majaz,Tanger-Tétouan-Al Hoceima,01.227,0.329,0.3765,0.3855,0.3898,0.3929,Random Forest
+01.331.01.01,Ksar El Kebir,Tanger-Tétouan-Al Hoceima,01.331,0.189,0.1828,0.195,0.1943,0.1862,Random Forest
+01.331.01.03,Larache,Tanger-Tétouan-Al Hoceima,01.331,0.197,0.1857,0.1941,0.1921,0.1828,Random Forest
+01.331.07.05,Laouamra,Tanger-Tétouan-Al Hoceima,01.331,0.37,0.3835,0.3869,0.3787,0.3911,Random Forest
+01.331.07.17,Zouada,Tanger-Tétouan-Al Hoceima,01.331,0.338,0.3745,0.38,0.3568,0.3608,Random Forest
+01.331.07.03,Ksar Bjir,Tanger-Tétouan-Al Hoceima,01.331,0.29,0.3346,0.3213,0.3115,0.3001,Random Forest
+01.331.07.01,Boujedyane,Tanger-Tétouan-Al Hoceima,01.331,0.427,0.4184,0.468,0.4762,0.446,Random Forest
+01.331.07.15,Tatoft,Tanger-Tétouan-Al Hoceima,01.331,0.441,0.4219,0.3604,0.379,0.3885,Random Forest
+01.331.07.11,Souk L'qolla,Tanger-Tétouan-Al Hoceima,01.331,0.441,0.4189,0.4501,0.4483,0.4421,Random Forest
+01.331.09.03,Bni Arouss,Tanger-Tétouan-Al Hoceima,01.331,0.421,0.4364,0.4585,0.4709,0.4347,Random Forest
+01.331.09.13,Tazroute,Tanger-Tétouan-Al Hoceima,01.331,0.466,0.3843,0.3514,0.3431,0.3901,Random Forest
+01.331.09.01,Ayacha,Tanger-Tétouan-Al Hoceima,01.331,0.346,0.4198,0.4405,0.4234,0.4174,Random Forest
+01.331.09.05,Bni Garfett,Tanger-Tétouan-Al Hoceima,01.331,0.454,0.4068,0.4548,0.4463,0.4271,Random Forest
+01.331.09.15,Zaaroura,Tanger-Tétouan-Al Hoceima,01.331,0.528,0.4331,0.4729,0.4831,0.45,Random Forest
+01.331.11.11,Sahel,Tanger-Tétouan-Al Hoceima,01.331,0.297,0.3656,0.3578,0.3402,0.3482,Random Forest
+01.331.11.07,Rissana Chamalia,Tanger-Tétouan-Al Hoceima,01.331,0.292,0.3787,0.3535,0.3777,0.3671,Random Forest
+01.331.11.09,Rissana Janoubia,Tanger-Tétouan-Al Hoceima,01.331,0.432,0.4449,0.4735,0.482,0.471,Random Forest
+01.331.11.03,Oulad Ouchih,Tanger-Tétouan-Al Hoceima,01.331,0.298,0.3601,0.3176,0.3147,0.3477,Random Forest
+01.331.11.12,Souaken,Tanger-Tétouan-Al Hoceima,01.331,0.281,0.3717,0.3359,0.3199,0.3433,Random Forest
+01.331.11.13,Souk Tolba,Tanger-Tétouan-Al Hoceima,01.331,0.282,0.3503,0.3126,0.3109,0.3304,Random Forest
+01.051.01.01,Al Hoceima,Tanger-Tétouan-Al Hoceima,01.051,0.165,0.1572,0.1834,0.1959,0.2123,Random Forest
+01.051.01.03,Bni Bouayach,Tanger-Tétouan-Al Hoceima,01.051,0.228,0.2238,0.2505,0.2607,0.2034,Random Forest
+01.051.01.05,Imzouren,Tanger-Tétouan-Al Hoceima,01.051,0.221,0.1931,0.2308,0.2307,0.2196,Random Forest
+01.051.01.07,Targuist,Tanger-Tétouan-Al Hoceima,01.051,0.186,0.1845,0.1909,0.192,0.237,Random Forest
+01.051.01.09,Ajdir,Tanger-Tétouan-Al Hoceima,01.051,0.207,0.2099,0.2274,0.2197,0.2231,Random Forest
+01.051.03.01,Bni Boufrah,Tanger-Tétouan-Al Hoceima,01.051,0.483,0.393,0.3765,0.3692,0.3958,Random Forest
+01.051.03.07,Senada,Tanger-Tétouan-Al Hoceima,01.051,0.48,0.4274,0.4295,0.4363,0.4365,Random Forest
+01.051.03.05,Bni Gmil Maksouline,Tanger-Tétouan-Al Hoceima,01.051,0.431,0.4159,0.436,0.4224,0.428,Random Forest
+01.051.03.03,Bni Gmil,Tanger-Tétouan-Al Hoceima,01.051,0.414,0.4089,0.4161,0.4231,0.4289,Random Forest
+01.051.07.21,Sidi Bouzineb,Tanger-Tétouan-Al Hoceima,01.051,0.543,0.46,0.4689,0.4718,0.4921,Random Forest
+01.051.07.05,Bni Ammart,Tanger-Tétouan-Al Hoceima,01.051,0.418,0.4191,0.4322,0.428,0.4408,Random Forest
+01.051.07.19,Sidi Boutmim,Tanger-Tétouan-Al Hoceima,01.051,0.372,0.3536,0.3455,0.364,0.3576,Random Forest
+01.051.07.27,Zarkt,Tanger-Tétouan-Al Hoceima,01.051,0.484,0.3979,0.4184,0.4391,0.4067,Random Forest
+01.051.07.07,Bni Bchir,Tanger-Tétouan-Al Hoceima,01.051,0.459,0.4432,0.4469,0.4407,0.4544,Random Forest
+01.051.07.11,Bni Bounsar,Tanger-Tétouan-Al Hoceima,01.051,0.444,0.396,0.3992,0.3792,0.375,Random Forest
+01.051.07.03,Bni Ahmed Imoukzan,Tanger-Tétouan-Al Hoceima,01.051,0.464,0.4325,0.4204,0.4137,0.4382,Random Forest
+01.051.09.25,Tamsaout,Tanger-Tétouan-Al Hoceima,01.051,0.485,0.4165,0.4161,0.4348,0.4155,Random Forest
+01.051.09.15,Ketama,Tanger-Tétouan-Al Hoceima,01.051,0.505,0.3846,0.3953,0.401,0.3793,Random Forest
+01.051.09.17,Moulay Ahmed Cherif,Tanger-Tétouan-Al Hoceima,01.051,0.457,0.3856,0.412,0.393,0.4034,Random Forest
+01.051.09.13,Issaguen,Tanger-Tétouan-Al Hoceima,01.051,0.409,0.3635,0.3878,0.3798,0.3717,Random Forest
+01.051.09.09,Bni Bouchibet,Tanger-Tétouan-Al Hoceima,01.051,0.534,0.4323,0.4336,0.4431,0.4308,Random Forest
+01.051.09.23,Taghzout,Tanger-Tétouan-Al Hoceima,01.051,0.627,0.4164,0.4296,0.4673,0.4152,Random Forest
+01.051.09.01,Abdelghaya Souahel,Tanger-Tétouan-Al Hoceima,01.051,0.507,0.3897,0.4132,0.4061,0.4075,Random Forest
+01.151.01.01,Chefchaouen,Tanger-Tétouan-Al Hoceima,01.151,0.183,0.165,0.1852,0.18,0.213,Random Forest
+01.151.03.03,Bab Berred,Tanger-Tétouan-Al Hoceima,01.151,0.395,0.3302,0.3134,0.3344,0.3737,Random Forest
+01.151.03.13,Iounane,Tanger-Tétouan-Al Hoceima,01.151,0.428,0.398,0.4128,0.4034,0.416,Random Forest
+01.151.03.23,Tamorot,Tanger-Tétouan-Al Hoceima,01.151,0.448,0.3896,0.4162,0.42,0.4029,Random Forest
+01.151.09.01,Amtar,Tanger-Tétouan-Al Hoceima,01.151,0.354,0.3734,0.3686,0.3622,0.3817,Random Forest
+01.151.09.17,M'tioua,Tanger-Tétouan-Al Hoceima,01.151,0.351,0.3441,0.3444,0.3621,0.357,Random Forest
+01.151.09.19,Ouaouzgane,Tanger-Tétouan-Al Hoceima,01.151,0.485,0.4155,0.4316,0.4201,0.417,Random Forest
+01.151.09.09,Bni Rzine,Tanger-Tétouan-Al Hoceima,01.151,0.475,0.3709,0.391,0.394,0.374,Random Forest
+01.151.09.11,Bni Smih,Tanger-Tétouan-Al Hoceima,01.151,0.476,0.3995,0.4276,0.4434,0.393,Random Forest
+01.151.06.05,Bni Ahmed Cherqia,Tanger-Tétouan-Al Hoceima,01.151,0.471,0.4103,0.444,0.4506,0.4336,Random Forest
+01.151.06.07,Bni Ahmed Gharbia,Tanger-Tétouan-Al Hoceima,01.151,0.462,0.4205,0.4454,0.42,0.4367,Random Forest
+01.151.06.21,Oued Malha,Tanger-Tétouan-Al Hoceima,01.151,0.472,0.4166,0.4454,0.4448,0.4247,Random Forest
+01.151.06.15,Mansoura,Tanger-Tétouan-Al Hoceima,01.151,0.491,0.4116,0.4211,0.4439,0.4135,Random Forest
+01.151.05.01,Bab Taza,Tanger-Tétouan-Al Hoceima,01.151,0.384,0.3154,0.2945,0.3239,0.3519,Random Forest
+01.151.05.07,Bni Salah,Tanger-Tétouan-Al Hoceima,01.151,0.429,0.3977,0.4371,0.4315,0.452,Random Forest
+01.151.05.03,Bni Darkoul,Tanger-Tétouan-Al Hoceima,01.151,0.412,0.3927,0.4178,0.3973,0.4123,Random Forest
+01.151.05.05,Bni Faghloum,Tanger-Tétouan-Al Hoceima,01.151,0.509,0.404,0.4436,0.4699,0.4065,Random Forest
+01.151.05.11,Fifi,Tanger-Tétouan-Al Hoceima,01.151,0.513,0.39,0.4041,0.4166,0.404,Random Forest
+01.151.05.09,Derdara,Tanger-Tétouan-Al Hoceima,01.151,0.407,0.3992,0.4252,0.4449,0.3967,Random Forest
+01.151.05.15,Tanaqoub,Tanger-Tétouan-Al Hoceima,01.151,0.399,0.366,0.3656,0.3867,0.3914,Random Forest
+01.151.05.13,Laghdir,Tanger-Tétouan-Al Hoceima,01.151,0.403,0.3799,0.4032,0.396,0.4076,Random Forest
+01.151.07.01,Bni Bouzra,Tanger-Tétouan-Al Hoceima,01.151,0.36,0.3858,0.3828,0.3781,0.3766,Random Forest
+01.151.07.07,Steha,Tanger-Tétouan-Al Hoceima,01.151,0.362,0.3676,0.3527,0.3941,0.355,Random Forest
+01.151.07.13,Tizgane,Tanger-Tétouan-Al Hoceima,01.151,0.322,0.3356,0.3211,0.3137,0.3404,Random Forest
+01.151.07.11,Tassift,Tanger-Tétouan-Al Hoceima,01.151,0.392,0.3713,0.3531,0.3513,0.3777,Random Forest
+01.151.07.09,Talambote,Tanger-Tétouan-Al Hoceima,01.151,0.442,0.434,0.4332,0.4418,0.4129,Random Forest
+01.405.01.09,Ouezzane,Tanger-Tétouan-Al Hoceima,01.405,0.188,0.1788,0.1919,0.1973,0.1803,Random Forest
+01.405.07.07,Mzefroune,Tanger-Tétouan-Al Hoceima,01.405,0.499,0.4521,0.4351,0.4436,0.4434,Random Forest
+01.405.07.05,Masmouda,Tanger-Tétouan-Al Hoceima,01.405,0.428,0.43,0.4677,0.4436,0.4198,Random Forest
+01.405.07.15,Sidi Redouane,Tanger-Tétouan-Al Hoceima,01.405,0.382,0.3957,0.3788,0.3797,0.3952,Random Forest
+01.405.07.01,Bni Quolla,Tanger-Tétouan-Al Hoceima,01.405,0.513,0.4186,0.4677,0.4962,0.4474,Random Forest
+01.405.09.05,Brikcha,Tanger-Tétouan-Al Hoceima,01.405,0.449,0.3835,0.3679,0.3574,0.3619,Random Forest
+01.405.09.03,Asjen,Tanger-Tétouan-Al Hoceima,01.405,0.459,0.3711,0.3612,0.3705,0.3426,Random Forest
+01.405.09.09,Moqrissat,Tanger-Tétouan-Al Hoceima,01.405,0.367,0.3893,0.4103,0.4459,0.414,Random Forest
+01.405.09.01,Ain Beida,Tanger-Tétouan-Al Hoceima,01.405,0.421,0.4007,0.4469,0.4536,0.4237,Random Forest
+01.405.11.07,Kalaat Bouqorra,Tanger-Tétouan-Al Hoceima,01.405,0.449,0.409,0.4458,0.4332,0.4404,Random Forest
+01.405.11.11,Zoumi,Tanger-Tétouan-Al Hoceima,01.405,0.442,0.3712,0.3828,0.41,0.3963,Random Forest
+02.411.01.23,Oujda,Oriental,02.411,0.185,0.1628,0.1798,0.1947,0.2021,Random Forest
+02.411.01.11,Bni Drar,Oriental,02.411,0.211,0.2206,0.2146,0.2022,0.192,Random Forest
+02.411.01.19,Naima,Oriental,02.411,0.258,0.2178,0.1936,0.1987,0.1916,Random Forest
+02.411.03.03,Ain Sfa,Oriental,02.411,0.363,0.4036,0.3608,0.347,0.3425,Random Forest
+02.411.03.07,Bsara,Oriental,02.411,0.395,0.4158,0.3872,0.3742,0.3647,Random Forest
+02.411.03.05,Bni Khaled,Oriental,02.411,0.375,0.4001,0.3702,0.3768,0.3524,Random Forest
+02.411.03.01,Ahl Angad,Oriental,02.411,0.269,0.3876,0.3439,0.3568,0.3545,Random Forest
+02.411.05.11,Mestferki,Oriental,02.411,0.396,0.4526,0.4224,0.4,0.4036,Random Forest
+02.411.05.17,Sidi Boulenouar,Oriental,02.411,0.311,0.3933,0.3241,0.3327,0.3627,Random Forest
+02.411.05.19,Sidi Moussa Lemhaya,Oriental,02.411,0.369,0.392,0.3732,0.3605,0.356,Random Forest
+02.411.05.09,Isly,Oriental,02.411,0.279,0.3518,0.3187,0.3112,0.2913,Random Forest
+02.381.01.05,Nador,Oriental,02.381,0.198,0.1911,0.1897,0.1929,0.1636,Random Forest
+02.381.01.09,Zeghanghane,Oriental,02.381,0.236,0.22,0.2256,0.2191,0.2131,Random Forest
+02.381.01.03,Bni Ansar,Oriental,02.381,0.257,0.2294,0.2023,0.2048,0.1979,Random Forest
+02.381.01.01,Al Aaroui,Oriental,02.381,0.247,0.2419,0.2405,0.2456,0.1901,Random Forest
+02.381.01.07,Zaio,Oriental,02.381,0.249,0.2432,0.2321,0.2353,0.2094,Random Forest
+02.381.01.19,Selouane,Oriental,02.381,0.183,0.1874,0.1838,0.1794,0.1717,Random Forest
+02.381.01.15,Ras-El-Ma,Oriental,02.381,0.371,0.2742,0.2475,0.252,0.2106,Random Forest
+02.381.05.01,Bni Bouifrour,Oriental,02.381,0.224,0.299,0.2611,0.2549,0.2692,Random Forest
+02.381.05.15,Ihaddadene,Oriental,02.381,0.268,0.275,0.2391,0.2477,0.2444,Random Forest
+02.381.05.17,Iksane,Oriental,02.381,0.286,0.3109,0.2701,0.2823,0.2979,Random Forest
+02.381.05.09,Bouarg,Oriental,02.381,0.291,0.3158,0.265,0.2513,0.2656,Random Forest
+02.381.05.13,Iaazzanene,Oriental,02.381,0.363,0.3818,0.3505,0.3648,0.3758,Random Forest
+02.381.05.03,Bni Chiker,Oriental,02.381,0.424,0.358,0.3362,0.3384,0.3408,Random Forest
+02.381.05.05,Bni Sidel Jbel,Oriental,02.381,0.293,0.3378,0.3333,0.3454,0.334,Random Forest
+02.381.05.07,Bni Sidel Louta,Oriental,02.381,0.411,0.4181,0.4475,0.4245,0.3872,Random Forest
+02.381.07.09,Hassi-Berkane,Oriental,02.381,0.481,0.4482,0.4636,0.4751,0.4117,Random Forest
+02.381.07.01,Afsou,Oriental,02.381,0.552,0.4817,0.5118,0.5398,0.4927,Random Forest
+02.381.07.17,Tiztoutine,Oriental,02.381,0.399,0.3616,0.3615,0.3584,0.334,Random Forest
+02.381.07.07,Bni Oukil Oulad M'hand,Oriental,02.381,0.405,0.4154,0.3936,0.4039,0.4452,Random Forest
+02.381.07.05,Arekmane,Oriental,02.381,0.408,0.3355,0.3206,0.3172,0.313,Random Forest
+02.381.07.03,Al Barkanyene,Oriental,02.381,0.481,0.3716,0.3283,0.3433,0.3453,Random Forest
+02.381.07.13,Oulad Settout,Oriental,02.381,0.357,0.4271,0.4312,0.4128,0.4012,Random Forest
+02.381.07.11,Oulad Daoud Zkhanine,Oriental,02.381,0.414,0.4361,0.469,0.4819,0.4548,Random Forest
+02.167.01.09,Driouch,Oriental,02.167,0.283,0.2677,0.2527,0.2746,0.2697,Random Forest
+02.167.01.03,Ben Taieb,Oriental,02.167,0.308,0.28,0.2613,0.2647,0.2874,Random Forest
+02.167.01.13,Midar,Oriental,02.167,0.276,0.2336,0.2393,0.2415,0.2584,Random Forest
+02.275.01.17,Jerada,Oriental,02.275,0.246,0.2068,0.2069,0.2075,0.1879,Random Forest
+02.275.01.03,Ain Bni Mathar,Oriental,02.275,0.257,0.2177,0.2353,0.2282,0.1829,Random Forest
+02.275.01.35,Touissit,Oriental,02.275,0.229,0.2248,0.2101,0.2101,0.2271,Random Forest
+02.275.05.01,Bni Mathar,Oriental,02.275,0.437,0.3765,0.3791,0.3679,0.2949,Random Forest
+02.275.05.15,Ouled Sidi Abdelhakem,Oriental,02.275,0.62,0.5281,0.5375,0.5816,0.5813,Random Forest
+02.275.05.11,Mrija,Oriental,02.275,0.374,0.4044,0.4092,0.4139,0.3818,Random Forest
+02.275.05.13,Ouled Ghziyel,Oriental,02.275,0.571,0.501,0.4783,0.4839,0.5021,Random Forest
+02.113.01.09,Berkane,Oriental,02.113,0.199,0.1855,0.1885,0.2044,0.2066,Random Forest
+02.113.01.01,Ahfir,Oriental,02.113,0.211,0.1906,0.1887,0.19,0.2072,Random Forest
+02.113.01.25,Saidia,Oriental,02.113,0.19,0.2193,0.207,0.2408,0.1953,Random Forest
+02.113.01.07,Aklim,Oriental,02.113,0.204,0.2167,0.2191,0.213,0.2156,Random Forest
+02.113.01.05,Ain Erreggada,Oriental,02.113,0.248,0.2379,0.2608,0.2446,0.2312,Random Forest
+02.113.01.29,Sidi Slimane Echcharaa,Oriental,02.113,0.208,0.2125,0.2433,0.2375,0.205,Random Forest
+02.113.03.09,Laatamna,Oriental,02.113,0.248,0.2969,0.2733,0.2727,0.243,Random Forest
+02.113.03.11,Madagh,Oriental,02.113,0.205,0.3033,0.2789,0.2755,0.2525,Random Forest
+02.113.03.07,Fezouane,Oriental,02.113,0.302,0.3725,0.3383,0.3532,0.318,Random Forest
+02.113.03.01,Aghbal,Oriental,02.113,0.273,0.2826,0.2687,0.2738,0.2149,Random Forest
+02.113.05.03,Boughriba,Oriental,02.113,0.36,0.3674,0.3365,0.3467,0.3028,Random Forest
+02.113.05.05,Chouihia,Oriental,02.113,0.352,0.3294,0.2908,0.2973,0.2792,Random Forest
+02.113.05.13,Rislane,Oriental,02.113,0.365,0.3486,0.3087,0.3119,0.3358,Random Forest
+02.113.05.15,Sidi Bouhria,Oriental,02.113,0.286,0.3131,0.3287,0.3332,0.2997,Random Forest
+02.113.05.17,Tafoughalt,Oriental,02.113,0.262,0.3255,0.3097,0.3091,0.2907,Random Forest
+02.113.05.19,Zegzel,Oriental,02.113,0.27,0.3292,0.2884,0.2849,0.2581,Random Forest
+02.533.01.33,Taourirt,Oriental,02.533,0.23,0.2038,0.2207,0.2252,0.2149,Random Forest
+02.533.01.15,El Aioun Sidi Mellouk,Oriental,02.533,0.24,0.231,0.2316,0.2402,0.2234,Random Forest
+02.533.01.13,Debdou,Oriental,02.533,0.221,0.2167,0.2218,0.2317,0.2223,Random Forest
+02.533.09.07,Gteter,Oriental,02.533,0.461,0.476,0.4796,0.5045,0.4767,Random Forest
+02.533.09.01,Ahl Oued Za,Oriental,02.533,0.425,0.4203,0.38,0.3754,0.3889,Random Forest
+02.533.09.11,Melg El Ouidane,Oriental,02.533,0.257,0.3487,0.3324,0.323,0.3263,Random Forest
+02.533.07.03,Ain Lehjer,Oriental,02.533,0.447,0.434,0.4178,0.425,0.4273,Random Forest
+02.533.07.09,Mechraa Hammadi,Oriental,02.533,0.497,0.4604,0.452,0.4491,0.4525,Random Forest
+02.533.07.13,Mestegmer,Oriental,02.533,0.466,0.4335,0.3976,0.4101,0.4029,Random Forest
+02.533.07.21,Tancherfi,Oriental,02.533,0.51,0.4985,0.4871,0.5077,0.5158,Random Forest
+02.533.03.17,Sidi Ali Bel Quassem,Oriental,02.533,0.492,0.4196,0.3851,0.4116,0.3762,Random Forest
+02.533.03.19,Sidi Lahsen,Oriental,02.533,0.567,0.5112,0.5071,0.5433,0.5119,Random Forest
+02.533.03.05,El Atef,Oriental,02.533,0.599,0.5342,0.5131,0.5605,0.5792,Random Forest
+02.533.03.15,Ouled M'hamed,Oriental,02.533,0.543,0.5549,0.5319,0.5351,0.6496,Random Forest
+02.265.01.03,Guercif,Oriental,02.265,0.196,0.2542,0.2336,0.224,0.2485,Random Forest
+02.265.05.03,Barkine,Oriental,02.265,0.397,0.4746,0.4407,0.4499,0.4328,Random Forest
+02.265.05.01,Assebbab,Oriental,02.265,0.377,0.3947,0.356,0.3515,0.3298,Random Forest
+02.265.05.05,Houara Oulad Raho,Oriental,02.265,0.35,0.3708,0.3529,0.3392,0.3226,Random Forest
+02.265.05.07,Lamrija,Oriental,02.265,0.411,0.417,0.4017,0.409,0.368,Random Forest
+02.265.05.15,Saka,Oriental,02.265,0.437,0.4358,0.4606,0.4561,0.398,Random Forest
+02.265.07.13,Ras Laksar,Oriental,02.265,0.327,0.4341,0.4121,0.4305,0.379,Random Forest
+02.265.07.17,Taddart,Oriental,02.265,0.303,0.4144,0.4109,0.3949,0.3589,Random Forest
+02.265.07.11,Oulad Bourima,Oriental,02.265,0.565,0.5281,0.538,0.5469,0.5313,Random Forest
+02.265.07.09,Mazguitam,Oriental,02.265,0.454,0.4268,0.406,0.4141,0.3881,Random Forest
+02.251.01.03,Figuig,Oriental,02.251,0.208,0.1842,0.21,0.2729,0.2221,Random Forest
+02.251.01.01,Bouarfa,Oriental,02.251,0.199,0.1862,0.1887,0.1936,0.1906,Random Forest
+02.251.03.03,Bni Tadjite,Oriental,02.251,0.291,0.2835,0.2686,0.2747,0.2608,Random Forest
+02.251.03.05,Bouanane,Oriental,02.251,0.389,0.3989,0.3706,0.4013,0.3631,Random Forest
+02.251.03.13,Ain Chair,Oriental,02.251,0.231,0.3322,0.313,0.3218,0.309,Random Forest
+02.251.03.01,Ain Chouater,Oriental,02.251,0.244,0.2797,0.233,0.2369,0.3073,Random Forest
+02.251.05.03,Bni Guil,Oriental,02.251,0.515,0.487,0.4965,0.5482,0.5347,Random Forest
+02.251.05.01,Abbou Lakhal,Oriental,02.251,0.573,0.502,0.5055,0.5339,0.5725,Random Forest
+02.251.05.07,Tendrara,Oriental,02.251,0.377,0.3693,0.3406,0.3552,0.3504,Random Forest
+02.251.05.05,Maatarka,Oriental,02.251,0.611,0.5156,0.4933,0.5409,0.5775,Random Forest
+03.231.01.03,Méchouar-Fès-El Jadid,Fès-Meknès,03.231,0.252,0.2027,0.1892,0.2116,0.2256,Random Forest
+03.231.81.05,Sidi Harazem,Fès-Meknès,03.231,0.258,0.2681,0.2286,0.2207,0.253,Random Forest
+03.231.81.03,Ain Bida,Fès-Meknès,03.231,0.187,0.2572,0.2448,0.2363,0.2153,Random Forest
+03.061.01.01,Meknès,Fès-Meknès,03.061,0.174,0.1539,0.1747,0.1802,0.1693,Random Forest
+03.061.01.03,Al Machouar-Stinia,Fès-Meknès,03.061,0.198,0.2327,0.2187,0.2478,0.2192,Random Forest
+03.061.01.09,My Idriss Zerhoun,Fès-Meknès,03.061,0.186,0.2153,0.1985,0.2126,0.2188,Random Forest
+03.061.01.11,Ouislane,Fès-Meknès,03.061,0.188,0.1831,0.1914,0.1948,0.2007,Random Forest
+03.061.01.05,Boufakrane,Fès-Meknès,03.061,0.166,0.2098,0.1801,0.1892,0.2161,Random Forest
+03.061.01.07,Toulal,Fès-Meknès,03.061,0.18,0.1976,0.186,0.1864,0.2305,Random Forest
+03.061.07.09,Oualili,Fès-Meknès,03.061,0.394,0.3186,0.2925,0.2874,0.3251,Random Forest
+03.061.07.05,Mrhassiyine,Fès-Meknès,03.061,0.233,0.2959,0.2891,0.2743,0.3101,Random Forest
+03.061.07.11,Sidi Abdellah Al Khayat,Fès-Meknès,03.061,0.283,0.3845,0.3338,0.3636,0.39,Random Forest
+03.061.07.01,Charqaoua,Fès-Meknès,03.061,0.509,0.4411,0.4564,0.4853,0.42,Random Forest
+03.061.07.07,N'zalat Bni Amar,Fès-Meknès,03.061,0.258,0.2836,0.2893,0.2669,0.3127,Random Forest
+03.061.05.01,Dkhissa,Fès-Meknès,03.061,0.236,0.3258,0.2584,0.2526,0.3149,Random Forest
+03.061.05.07,Oued Jdida,Fès-Meknès,03.061,0.33,0.3629,0.3342,0.3172,0.3575,Random Forest
+03.061.05.05,M'haya,Fès-Meknès,03.061,0.262,0.2832,0.2826,0.2743,0.2689,Random Forest
+03.061.05.03,Majjate,Fès-Meknès,03.061,0.234,0.3691,0.3206,0.3467,0.3628,Random Forest
+03.061.05.09,Sidi Slimane Moul Al Kifane,Fès-Meknès,03.061,0.31,0.3461,0.3059,0.3084,0.3614,Random Forest
+03.061.03.05,Ain Orma,Fès-Meknès,03.061,0.281,0.3243,0.3076,0.3028,0.3306,Random Forest
+03.061.03.09,Dar Oum Soltane,Fès-Meknès,03.061,0.311,0.3448,0.3008,0.2808,0.3463,Random Forest
+03.061.03.07,Ait Ouallal,Fès-Meknès,03.061,0.17,0.3171,0.279,0.2658,0.3217,Random Forest
+03.061.03.02,Ain Karma-Oued Rommane,Fès-Meknès,03.061,0.259,0.317,0.3033,0.3,0.311,Random Forest
+03.061.03.01,Ain Jemaa,Fès-Meknès,03.061,0.407,0.3982,0.3847,0.3903,0.3809,Random Forest
+03.171.01.05,El Hajeb,Fès-Meknès,03.171,0.17,0.1853,0.188,0.1885,0.1953,Random Forest
+03.171.01.07,Sabaa Aiyoun,Fès-Meknès,03.171,0.258,0.2426,0.2393,0.2338,0.2049,Random Forest
+03.171.01.03,Ain Taoujdate,Fès-Meknès,03.171,0.191,0.1926,0.1884,0.1977,0.1954,Random Forest
+03.171.01.01,Agourai,Fès-Meknès,03.171,0.242,0.2283,0.2286,0.2248,0.2274,Random Forest
+03.171.07.01,Ait Bourzouine,Fès-Meknès,03.171,0.35,0.3826,0.3426,0.3377,0.3,Random Forest
+03.171.07.05,Iqaddar,Fès-Meknès,03.171,0.415,0.411,0.3484,0.3726,0.3141,Random Forest
+03.171.07.03,Ait Naamane,Fès-Meknès,03.171,0.412,0.3909,0.3701,0.3602,0.3349,Random Forest
+03.171.05.03,Ait Harz Allah,Fès-Meknès,03.171,0.412,0.3901,0.3428,0.3711,0.3309,Random Forest
+03.171.05.01,Ait Boubidmane,Fès-Meknès,03.171,0.252,0.277,0.2569,0.2573,0.2715,Random Forest
+03.171.05.05,Bitit,Fès-Meknès,03.171,0.335,0.331,0.2853,0.28,0.2931,Random Forest
+03.171.05.07,Laqsir,Fès-Meknès,03.171,0.389,0.3938,0.4181,0.4104,0.3912,Random Forest
+03.171.03.09,Tamchachate,Fès-Meknès,03.171,0.439,0.4855,0.5085,0.4999,0.48,Random Forest
+03.171.03.03,Ait Yaazem,Fès-Meknès,03.171,0.318,0.3477,0.3054,0.3021,0.3377,Random Forest
+03.171.03.01,Ait Ouikhalfen,Fès-Meknès,03.171,0.426,0.4487,0.4141,0.4305,0.4068,Random Forest
+03.171.03.05,Jahjouh,Fès-Meknès,03.171,0.295,0.3319,0.3096,0.2952,0.2779,Random Forest
+03.171.03.07,Ras Ijerri,Fès-Meknès,03.171,0.307,0.3887,0.3683,0.3665,0.3471,Random Forest
+03.271.01.01,Azrou,Fès-Meknès,03.271,0.186,0.1767,0.182,0.1805,0.2017,Random Forest
+03.271.01.03,Ifrane,Fès-Meknès,03.271,0.151,0.1701,0.1537,0.1409,0.1697,Random Forest
+03.271.03.03,Ben Smim,Fès-Meknès,03.271,0.277,0.3585,0.3159,0.3014,0.3295,Random Forest
+03.271.03.09,Tigrigra,Fès-Meknès,03.271,0.314,0.3703,0.3449,0.3341,0.3038,Random Forest
+03.271.03.11,Timahdite,Fès-Meknès,03.271,0.269,0.3581,0.3512,0.3819,0.3079,Random Forest
+03.271.03.01,Ain Leuh,Fès-Meknès,03.271,0.349,0.3472,0.3051,0.3093,0.3174,Random Forest
+03.271.03.07,Sidi El Makhfi,Fès-Meknès,03.271,0.355,0.394,0.3959,0.4019,0.3454,Random Forest
+03.271.03.05,Oued Ifrane,Fès-Meknès,03.271,0.374,0.4082,0.3962,0.3855,0.3615,Random Forest
+03.591.01.01,Moulay Yacoub,Fès-Meknès,03.591,0.177,0.2503,0.2387,0.2404,0.2404,Random Forest
+03.591.03.05,Sebaa Rouadi,Fès-Meknès,03.591,0.311,0.3154,0.2838,0.2928,0.2799,Random Forest
+03.591.03.03,Mikkes,Fès-Meknès,03.591,0.446,0.4413,0.448,0.4286,0.4361,Random Forest
+03.591.03.07,Sebt Loudaya,Fès-Meknès,03.591,0.461,0.4014,0.3835,0.4055,0.4162,Random Forest
+03.591.05.03,Laajajra,Fès-Meknès,03.591,0.372,0.4074,0.3804,0.3857,0.4199,Random Forest
+03.591.05.09,Sidi Daoud,Fès-Meknès,03.591,0.4,0.4524,0.4424,0.4295,0.4453,Random Forest
+03.591.05.07,Oulad Mimoun,Fès-Meknès,03.591,0.425,0.4546,0.472,0.482,0.4554,Random Forest
+03.591.05.05,Louadaine,Fès-Meknès,03.591,0.365,0.3915,0.3767,0.3891,0.3969,Random Forest
+03.591.05.02,Ain Kansara,Fès-Meknès,03.591,0.36,0.3962,0.3571,0.3435,0.4028,Random Forest
+03.591.05.01,Ain Bou Ali,Fès-Meknès,03.591,0.485,0.4577,0.4806,0.461,0.4626,Random Forest
+03.451.01.09,Sefrou,Fès-Meknès,03.451,0.198,0.1898,0.1883,0.1915,0.1994,Random Forest
+03.451.01.05,Immouzzer-Kandar,Fès-Meknès,03.451,0.22,0.2266,0.223,0.2139,0.2188,Random Forest
+03.451.01.01,Bhalil,Fès-Meknès,03.451,0.208,0.2187,0.2101,0.2144,0.2246,Random Forest
+03.451.01.03,El Menzel,Fès-Meknès,03.451,0.214,0.215,0.2085,0.2188,0.2212,Random Forest
+03.451.01.07,Ribate El Kheir,Fès-Meknès,03.451,0.238,0.2395,0.2448,0.2566,0.1984,Random Forest
+03.451.07.07,Kandar Sidi Khiar,Fès-Meknès,03.451,0.391,0.443,0.4089,0.4063,0.4485,Random Forest
+03.451.07.09,Laanoussar,Fès-Meknès,03.451,0.351,0.4425,0.4139,0.4175,0.4399,Random Forest
+03.451.07.13,Tazouta,Fès-Meknès,03.451,0.347,0.4116,0.3839,0.3963,0.3935,Random Forest
+03.451.07.03,Ahl Sidi Lahcen,Fès-Meknès,03.451,0.274,0.3373,0.3543,0.3703,0.3425,Random Forest
+03.451.07.11,Sidi Youssef Ben Ahmed,Fès-Meknès,03.451,0.265,0.3463,0.3182,0.3276,0.3252,Random Forest
+03.451.07.01,Aghbalou Aqorar,Fès-Meknès,03.451,0.267,0.3617,0.3397,0.3537,0.3452,Random Forest
+03.451.07.05,Azzaba,Fès-Meknès,03.451,0.366,0.2953,0.3087,0.3131,0.2756,Random Forest
+03.451.03.03,Ain Timguenai,Fès-Meknès,03.451,0.215,0.265,0.259,0.2677,0.2922,Random Forest
+03.451.03.11,Mtarnagha,Fès-Meknès,03.451,0.328,0.3699,0.334,0.3641,0.371,Random Forest
+03.451.03.13,Oulad Mkoudou,Fès-Meknès,03.451,0.282,0.3429,0.3245,0.3415,0.3322,Random Forest
+03.451.03.17,Tafajight,Fès-Meknès,03.451,0.397,0.525,0.4851,0.5045,0.5978,Random Forest
+03.451.03.01,Adrej,Fès-Meknès,03.451,0.296,0.3738,0.3374,0.3477,0.3955,Random Forest
+03.451.03.07,Dar El Hamra,Fès-Meknès,03.451,0.364,0.4427,0.4064,0.4157,0.4447,Random Forest
+03.451.03.09,Irhzrane,Fès-Meknès,03.451,0.368,0.4435,0.4131,0.4204,0.4248,Random Forest
+03.451.03.15,Ras Tabouda,Fès-Meknès,03.451,0.233,0.2719,0.2983,0.2981,0.276,Random Forest
+03.451.03.05,Bir Tam-Tam,Fès-Meknès,03.451,0.287,0.2824,0.2907,0.2993,0.2736,Random Forest
+03.451.05.01,Ain Cheggag,Fès-Meknès,03.451,0.223,0.2559,0.2686,0.2419,0.2587,Random Forest
+03.451.05.03,Ait Sebaa Lajrouf,Fès-Meknès,03.451,0.369,0.375,0.3515,0.3655,0.3596,Random Forest
+03.131.01.01,Boulemane,Fès-Meknès,03.131,0.217,0.2325,0.2502,0.2386,0.2207,Random Forest
+03.131.01.03,Missour,Fès-Meknès,03.131,0.209,0.218,0.189,0.187,0.202,Random Forest
+03.131.01.05,Outat El Haj,Fès-Meknès,03.131,0.195,0.2179,0.2259,0.218,0.2157,Random Forest
+03.131.01.02,Imouzzer Marmoucha,Fès-Meknès,03.131,0.217,0.2541,0.2702,0.2885,0.2158,Random Forest
+03.131.03.11,Guigou,Fès-Meknès,03.131,0.313,0.2956,0.2946,0.2945,0.2859,Random Forest
+03.131.03.09,Enjil,Fès-Meknès,03.131,0.375,0.3777,0.3389,0.3474,0.3678,Random Forest
+03.131.03.15,Skoura M'daz,Fès-Meknès,03.131,0.383,0.3639,0.3144,0.3212,0.3532,Random Forest
+03.131.05.01,Ksabi-Moulouya,Fès-Meknès,03.131,0.361,0.3233,0.3037,0.3277,0.3176,Random Forest
+03.131.05.03,Ouizeght,Fès-Meknès,03.131,0.467,0.4657,0.4941,0.4839,0.4752,Random Forest
+03.131.05.05,Sidi Boutayeb,Fès-Meknès,03.131,0.285,0.3169,0.3005,0.3008,0.3258,Random Forest
+03.131.07.07,Oulad Ali Youssef,Fès-Meknès,03.131,0.466,0.4829,0.4214,0.4502,0.4649,Random Forest
+03.131.07.01,El Orjane,Fès-Meknès,03.131,0.4,0.3301,0.336,0.3398,0.351,Random Forest
+03.131.07.09,Tissaf,Fès-Meknès,03.131,0.429,0.3918,0.3455,0.3416,0.3721,Random Forest
+03.131.07.03,Ermila,Fès-Meknès,03.131,0.373,0.3265,0.3307,0.3467,0.3312,Random Forest
+03.131.07.05,Fritissa,Fès-Meknès,03.131,0.314,0.3259,0.3034,0.3367,0.3077,Random Forest
+03.531.01.05,Taounate,Fès-Meknès,03.531,0.198,0.1899,0.1825,0.1784,0.2095,Random Forest
+03.531.01.03,Karia Ba Mohamed,Fès-Meknès,03.531,0.195,0.2033,0.1999,0.1959,0.2148,Random Forest
+03.531.01.01,Rhafsai,Fès-Meknès,03.531,0.202,0.1993,0.1937,0.1788,0.2021,Random Forest
+03.531.01.07,Thar Es-Souk,Fès-Meknès,03.531,0.279,0.2895,0.2358,0.2337,0.2486,Random Forest
+03.531.01.09,Tissa,Fès-Meknès,03.531,0.288,0.2535,0.2328,0.2357,0.2509,Random Forest
+03.531.05.03,Bouchabel,Fès-Meknès,03.531,0.51,0.4404,0.4607,0.445,0.4508,Random Forest
+03.531.05.07,Jbabra,Fès-Meknès,03.531,0.5,0.4608,0.4781,0.4808,0.4864,Random Forest
+03.531.05.17,Sidi El Abed,Fès-Meknès,03.531,0.451,0.4323,0.465,0.4501,0.45,Random Forest
+03.531.05.09,Loulja,Fès-Meknès,03.531,0.501,0.4472,0.484,0.4593,0.4658,Random Forest
+03.531.05.13,Moulay Abdelkrim,Fès-Meknès,03.531,0.474,0.4455,0.5016,0.5044,0.4662,Random Forest
+03.531.05.01,Bni Snous,Fès-Meknès,03.531,0.433,0.4151,0.4372,0.4722,0.421,Random Forest
+03.531.05.15,Moulay Bouchta,Fès-Meknès,03.531,0.459,0.4319,0.4894,0.4794,0.4445,Random Forest
+03.531.05.11,Mkansa,Fès-Meknès,03.531,0.445,0.3934,0.3779,0.3981,0.4056,Random Forest
+03.531.05.05,Rhouazi,Fès-Meknès,03.531,0.489,0.4235,0.4674,0.4451,0.4384,Random Forest
+03.531.03.09,Ourtzarh,Fès-Meknès,03.531,0.486,0.4027,0.4547,0.4524,0.4101,Random Forest
+03.531.03.03,Galaz,Fès-Meknès,03.531,0.465,0.4111,0.4801,0.4898,0.4262,Random Forest
+03.531.03.13,Sidi Haj M'hamed,Fès-Meknès,03.531,0.547,0.4453,0.457,0.4311,0.4412,Random Forest
+03.531.03.17,Sidi Yahia Bni Zeroual,Fès-Meknès,03.531,0.488,0.4332,0.4424,0.4579,0.4518,Random Forest
+03.531.03.07,Oudka,Fès-Meknès,03.531,0.509,0.4328,0.4866,0.5287,0.4344,Random Forest
+03.531.03.11,Ratba,Fès-Meknès,03.531,0.478,0.4101,0.4738,0.4689,0.4095,Random Forest
+03.531.03.01,El Bibane,Fès-Meknès,03.531,0.372,0.3503,0.3197,0.356,0.3596,Random Forest
+03.531.03.15,Sidi Mokhfi,Fès-Meknès,03.531,0.475,0.4203,0.4666,0.4591,0.4241,Random Forest
+03.531.03.23,Timezgana,Fès-Meknès,03.531,0.477,0.4274,0.4976,0.5243,0.4364,Random Forest
+03.531.03.05,Kissane,Fès-Meknès,03.531,0.52,0.4349,0.4788,0.4662,0.4342,Random Forest
+03.531.03.19,Tabouda,Fès-Meknès,03.531,0.562,0.4409,0.4922,0.4938,0.4485,Random Forest
+03.531.03.21,Tafrant,Fès-Meknès,03.531,0.501,0.4231,0.4706,0.4555,0.4238,Random Forest
+03.531.07.01,Ain Mediouna,Fès-Meknès,03.531,0.367,0.349,0.3158,0.3213,0.3625,Random Forest
+03.531.07.03,Bni Oulid,Fès-Meknès,03.531,0.417,0.3816,0.3671,0.3904,0.38,Random Forest
+03.531.07.07,Bouadel,Fès-Meknès,03.531,0.451,0.3993,0.4162,0.4146,0.4444,Random Forest
+03.531.07.09,Bouhouda,Fès-Meknès,03.531,0.46,0.3991,0.3966,0.4049,0.4113,Random Forest
+03.531.07.21,Zrizer,Fès-Meknès,03.531,0.397,0.4063,0.4264,0.4422,0.4522,Random Forest
+03.531.07.13,Khlalfa,Fès-Meknès,03.531,0.492,0.4103,0.4515,0.46,0.4237,Random Forest
+03.531.07.17,Rghioua,Fès-Meknès,03.531,0.506,0.416,0.466,0.4781,0.4575,Random Forest
+03.531.07.15,Mezraoua,Fès-Meknès,03.531,0.468,0.4152,0.4669,0.4894,0.4231,Random Forest
+03.531.07.19,Tamedit,Fès-Meknès,03.531,0.49,0.4389,0.4892,0.4907,0.4586,Random Forest
+03.531.07.05,Bni Ounjel Tafraout,Fès-Meknès,03.531,0.493,0.4291,0.4918,0.4803,0.4398,Random Forest
+03.531.07.11,Fennassa Bab El Hit,Fès-Meknès,03.531,0.542,0.4399,0.485,0.4691,0.44,Random Forest
+03.531.09.09,El Bsabsa,Fès-Meknès,03.531,0.453,0.4384,0.4479,0.4486,0.4563,Random Forest
+03.531.09.13,Oued Jemaa,Fès-Meknès,03.531,0.488,0.4302,0.4603,0.4723,0.4404,Random Forest
+03.531.09.21,Ras El Oued,Fès-Meknès,03.531,0.472,0.4342,0.492,0.5048,0.4528,Random Forest
+03.531.09.23,Sidi M'hamed Ben Lahcen,Fès-Meknès,03.531,0.492,0.4386,0.4686,0.4749,0.4623,Random Forest
+03.531.09.05,Ain Maatouf,Fès-Meknès,03.531,0.49,0.4302,0.4881,0.5015,0.4662,Random Forest
+03.531.09.01,Ain Aicha,Fès-Meknès,03.531,0.417,0.3814,0.3892,0.4133,0.3921,Random Forest
+03.531.09.17,Oulad Daoud,Fès-Meknès,03.531,0.452,0.4254,0.4811,0.4762,0.4374,Random Forest
+03.531.09.07,Bouarouss,Fès-Meknès,03.531,0.485,0.4323,0.4349,0.4405,0.4459,Random Forest
+03.531.09.03,Ain Legdah,Fès-Meknès,03.531,0.541,0.4278,0.4852,0.4775,0.4401,Random Forest
+03.531.09.15,Oulad Ayyad,Fès-Meknès,03.531,0.28,0.3505,0.3344,0.3473,0.3454,Random Forest
+03.531.09.11,Messassa,Fès-Meknès,03.531,0.47,0.4303,0.4918,0.5101,0.4558,Random Forest
+03.531.09.19,Outabouabane,Fès-Meknès,03.531,0.51,0.4385,0.4548,0.4544,0.4529,Random Forest
+03.561.01.11,Taza,Fès-Meknès,03.561,0.186,0.1744,0.1888,0.1854,0.1914,Random Forest
+03.561.01.07,Tahla,Fès-Meknès,03.561,0.219,0.2067,0.2171,0.2165,0.2098,Random Forest
+03.561.01.01,Aknoul,Fès-Meknès,03.561,0.25,0.2241,0.2349,0.2228,0.1483,Random Forest
+03.561.01.05,Ouad Amlil,Fès-Meknès,03.561,0.212,0.203,0.1948,0.1865,0.2022,Random Forest
+03.561.03.03,Bourd,Fès-Meknès,03.561,0.49,0.4213,0.4291,0.4364,0.4196,Random Forest
+03.561.03.01,Ajdir,Fès-Meknès,03.561,0.4,0.3947,0.3788,0.3711,0.3747,Random Forest
+03.561.03.05,Gzenaya Al Janoubia,Fès-Meknès,03.561,0.456,0.4481,0.4965,0.4857,0.4612,Random Forest
+03.561.03.07,Jbarna,Fès-Meknès,03.561,0.508,0.4712,0.4841,0.493,0.4592,Random Forest
+03.561.03.09,Sidi Ali Bourakba,Fès-Meknès,03.561,0.502,0.4367,0.4708,0.4574,0.4427,Random Forest
+03.561.03.11,Tizi Ouasli,Fès-Meknès,03.561,0.471,0.4179,0.3864,0.4306,0.3932,Random Forest
+03.561.09.01,Ait Saghrouchen,Fès-Meknès,03.561,0.325,0.3602,0.3216,0.3503,0.3462,Random Forest
+03.561.09.11,Tazarine,Fès-Meknès,03.561,0.477,0.5238,0.5215,0.5219,0.5362,Random Forest
+03.561.09.03,Bouyablane,Fès-Meknès,03.561,0.481,0.5462,0.5299,0.5302,0.5013,Random Forest
+03.561.09.07,Matmata,Fès-Meknès,03.561,0.279,0.2886,0.2732,0.2698,0.2639,Random Forest
+03.561.09.09,Smia,Fès-Meknès,03.561,0.394,0.3893,0.3658,0.3622,0.3716,Random Forest
+03.561.09.13,Zrarda,Fès-Meknès,03.561,0.283,0.3397,0.3008,0.3,0.3011,Random Forest
+03.561.11.01,Bni Ftah,Fès-Meknès,03.561,0.533,0.4331,0.4732,0.4602,0.4237,Random Forest
+03.561.11.15,Traiba,Fès-Meknès,03.561,0.474,0.4593,0.4714,0.4569,0.4471,Random Forest
+03.561.11.11,Taifa,Fès-Meknès,03.561,0.521,0.4632,0.4855,0.5045,0.4604,Random Forest
+03.561.11.07,Kaf El Ghar,Fès-Meknès,03.561,0.499,0.4641,0.4972,0.4909,0.4536,Random Forest
+03.561.11.09,Msila,Fès-Meknès,03.561,0.463,0.4097,0.4056,0.4192,0.3971,Random Forest
+03.561.11.03,Brarha,Fès-Meknès,03.561,0.569,0.4633,0.4888,0.525,0.4732,Random Forest
+03.561.11.05,El Gouzate,Fès-Meknès,03.561,0.569,0.459,0.4817,0.4857,0.4553,Random Forest
+03.561.11.13,Tainaste,Fès-Meknès,03.561,0.598,0.4331,0.4598,0.4468,0.4086,Random Forest
+03.561.13.01,Bab Boudir,Fès-Meknès,03.561,0.458,0.4707,0.4846,0.5079,0.4571,Random Forest
+03.561.13.03,Bab Marzouka,Fès-Meknès,03.561,0.422,0.3964,0.3679,0.3422,0.3788,Random Forest
+03.561.13.07,Galdamane,Fès-Meknès,03.561,0.355,0.4311,0.4503,0.4384,0.4296,Random Forest
+03.561.13.11,Meknassa Al Gharbia,Fès-Meknès,03.561,0.364,0.4054,0.378,0.3691,0.387,Random Forest
+03.561.13.09,Meknassa Acharqia,Fès-Meknès,03.561,0.438,0.4456,0.4684,0.4417,0.4344,Random Forest
+03.561.13.05,Bni Lent,Fès-Meknès,03.561,0.54,0.4189,0.4529,0.4394,0.4191,Random Forest
+03.561.13.13,Oulad Chrif,Fès-Meknès,03.561,0.529,0.432,0.4787,0.4869,0.436,Random Forest
+03.561.13.15,Maghraoua,Fès-Meknès,03.561,0.495,0.4846,0.4859,0.4874,0.489,Random Forest
+03.561.07.09,Oulad Zbair,Fès-Meknès,03.561,0.361,0.3445,0.3198,0.3341,0.3431,Random Forest
+03.561.07.05,Bouhlou,Fès-Meknès,03.561,0.276,0.3745,0.3464,0.3441,0.3429,Random Forest
+03.561.07.03,Bouchfaa,Fès-Meknès,03.561,0.329,0.3206,0.312,0.2994,0.3115,Random Forest
+03.561.07.07,Ghiata Al Gharbia,Fès-Meknès,03.561,0.403,0.3838,0.3678,0.3858,0.3652,Random Forest
+03.561.07.11,Rbaa El Fouki,Fès-Meknès,03.561,0.553,0.459,0.483,0.489,0.4578,Random Forest
+03.561.07.01,Bni Frassen,Fès-Meknès,03.561,0.521,0.4309,0.4527,0.4654,0.4301,Random Forest
+04.421.01.07,Touarga,Rabat-Salé-Kénitra,04.421,0.108,0.1637,0.1975,0.2055,0.224,Random Forest
+04.441.01.08,Sidi Bouknadel,Rabat-Salé-Kénitra,04.441,0.258,0.2614,0.2299,0.2186,0.1886,Random Forest
+04.501.01.07,Témara,Rabat-Salé-Kénitra,04.501,0.14,0.1601,0.1672,0.1692,0.1465,Random Forest
+04.501.01.03,Harhoura,Rabat-Salé-Kénitra,04.501,0.104,0.1512,0.1632,0.1635,0.148,Random Forest
+04.501.01.05,Skhirate,Rabat-Salé-Kénitra,04.501,0.169,0.2488,0.2271,0.2301,0.2152,Random Forest
+04.501.01.01,Ain El Aouda,Rabat-Salé-Kénitra,04.501,0.166,0.1814,0.1757,0.1741,0.2009,Random Forest
+04.501.01.09,Ain Attig,Rabat-Salé-Kénitra,04.501,0.152,0.2533,0.2111,0.207,0.1782,Random Forest
+04.501.05.03,Mers El Kheir,Rabat-Salé-Kénitra,04.501,0.195,0.2145,0.1829,0.1891,0.2133,Random Forest
+04.501.05.05,Sabbah,Rabat-Salé-Kénitra,04.501,0.268,0.3219,0.2926,0.2976,0.2886,Random Forest
+04.501.03.01,El Menzeh,Rabat-Salé-Kénitra,04.501,0.136,0.2516,0.2219,0.2119,0.2741,Random Forest
+04.501.03.03,Oumazza,Rabat-Salé-Kénitra,04.501,0.304,0.3601,0.3448,0.3526,0.3768,Random Forest
+04.501.03.11,Sidi Yahya Zaer,Rabat-Salé-Kénitra,04.501,0.163,0.255,0.2109,0.2064,0.2346,Random Forest
+04.281.01.01,Kénitra,Rabat-Salé-Kénitra,04.281,0.159,0.147,0.1696,0.1779,0.1773,Random Forest
+04.281.01.11,Souk El Arbaa,Rabat-Salé-Kénitra,04.281,0.187,0.1908,0.2107,0.2144,0.1916,Random Forest
+04.281.01.05,Mehdya,Rabat-Salé-Kénitra,04.281,0.137,0.1656,0.1656,0.157,0.16,Random Forest
+04.281.03.01,Ameur Seflia,Rabat-Salé-Kénitra,04.281,0.429,0.3989,0.386,0.3955,0.3822,Random Forest
+04.281.03.11,Ouled Slama,Rabat-Salé-Kénitra,04.281,0.392,0.3802,0.3808,0.3725,0.3736,Random Forest
+04.281.03.05,Haddada,Rabat-Salé-Kénitra,04.281,0.396,0.4292,0.4471,0.4548,0.4326,Random Forest
+04.281.05.07,Mnasra,Rabat-Salé-Kénitra,04.281,0.389,0.41,0.4248,0.4347,0.4187,Random Forest
+04.281.05.03,Ben Mansour,Rabat-Salé-Kénitra,04.281,0.418,0.4129,0.4012,0.4437,0.4708,Random Forest
+04.281.05.11,Sidi Mohamed Benmansour,Rabat-Salé-Kénitra,04.281,0.406,0.4177,0.4181,0.4409,0.4408,Random Forest
+04.281.05.09,Mograne,Rabat-Salé-Kénitra,04.281,0.361,0.3571,0.3664,0.379,0.3433,Random Forest
+04.281.07.01,Arbaoua,Rabat-Salé-Kénitra,04.281,0.384,0.3618,0.3753,0.3589,0.3591,Random Forest
+04.281.07.07,Oued El Makhazine,Rabat-Salé-Kénitra,04.281,0.488,0.429,0.4248,0.4201,0.4452,Random Forest
+04.281.07.05,Kariat Ben Aouda,Rabat-Salé-Kénitra,04.281,0.435,0.4151,0.442,0.4413,0.4299,Random Forest
+04.281.07.03,Beni Malek,Rabat-Salé-Kénitra,04.281,0.438,0.4346,0.4303,0.419,0.4294,Random Forest
+04.281.09.09,Sidi Allal Tazi,Rabat-Salé-Kénitra,04.281,0.279,0.3559,0.328,0.3223,0.3226,Random Forest
+04.281.09.15,Souk Tlet El Gharb,Rabat-Salé-Kénitra,04.281,0.351,0.3586,0.3589,0.3226,0.3427,Random Forest
+04.281.09.01,Bahhara Ouled Ayad,Rabat-Salé-Kénitra,04.281,0.452,0.4458,0.4486,0.475,0.4583,Random Forest
+04.281.09.13,Sidi Mohamed Lahmar,Rabat-Salé-Kénitra,04.281,0.405,0.4196,0.4149,0.4193,0.4594,Random Forest
+04.281.11.07,Moulay Bousselham,Rabat-Salé-Kénitra,04.281,0.338,0.3619,0.3628,0.3472,0.3668,Random Forest
+04.281.11.05,Lalla Mimouna,Rabat-Salé-Kénitra,04.281,0.31,0.3531,0.3452,0.3324,0.3428,Random Forest
+04.281.11.03,Chouafaa,Rabat-Salé-Kénitra,04.281,0.396,0.4383,0.4319,0.4658,0.4536,Random Forest
+04.281.11.11,Sidi Boubker El Haj,Rabat-Salé-Kénitra,04.281,0.439,0.4194,0.422,0.3968,0.4045,Random Forest
+04.291.01.01,Khémisset,Rabat-Salé-Kénitra,04.291,0.204,0.191,0.2052,0.2022,0.1607,Random Forest
+04.291.01.03,Rommani,Rabat-Salé-Kénitra,04.291,0.193,0.1861,0.1998,0.1853,0.1976,Random Forest
+04.291.01.05,Tiflet,Rabat-Salé-Kénitra,04.291,0.2,0.1833,0.203,0.1946,0.1818,Random Forest
+04.291.01.17,Sidi Allal El Bahraoui,Rabat-Salé-Kénitra,04.291,0.175,0.1915,0.1926,0.1766,0.188,Random Forest
+04.291.03.01,Ait Mimoune,Rabat-Salé-Kénitra,04.291,0.483,0.435,0.4383,0.4621,0.3957,Random Forest
+04.291.03.03,Ait Ouribel,Rabat-Salé-Kénitra,04.291,0.416,0.3961,0.3779,0.3808,0.3721,Random Forest
+04.291.03.11,Majmaa Tolba,Rabat-Salé-Kénitra,04.291,0.424,0.4322,0.4069,0.3845,0.3911,Random Forest
+04.291.03.09,El Ganzra,Rabat-Salé-Kénitra,04.291,0.418,0.4127,0.3849,0.3798,0.4143,Random Forest
+04.291.03.07,Ait Yadine,Rabat-Salé-Kénitra,04.291,0.365,0.3672,0.3468,0.3442,0.3471,Random Forest
+04.291.03.13,Sfassif,Rabat-Salé-Kénitra,04.291,0.37,0.3566,0.3168,0.3274,0.395,Random Forest
+04.291.03.05,Ait Siberne,Rabat-Salé-Kénitra,04.291,0.447,0.4004,0.3747,0.3635,0.3623,Random Forest
+04.291.03.15,Sidi Allal Lamsadder,Rabat-Salé-Kénitra,04.291,0.479,0.4513,0.4107,0.3887,0.425,Random Forest
+04.291.03.17,Sidi El Rhandour,Rabat-Salé-Kénitra,04.291,0.346,0.4118,0.3753,0.36,0.3867,Random Forest
+04.291.05.07,Houderrane,Rabat-Salé-Kénitra,04.291,0.372,0.3826,0.3608,0.3372,0.354,Random Forest
+04.291.05.09,Maaziz,Rabat-Salé-Kénitra,04.291,0.34,0.2822,0.2888,0.2765,0.2492,Random Forest
+04.291.05.03,Ait Ikkou,Rabat-Salé-Kénitra,04.291,0.54,0.4468,0.422,0.4291,0.4169,Random Forest
+04.291.05.05,Bouqachmir,Rabat-Salé-Kénitra,04.291,0.514,0.4844,0.4604,0.488,0.5519,Random Forest
+04.291.05.01,Ait Ichou,Rabat-Salé-Kénitra,04.291,0.49,0.4743,0.4689,0.4366,0.3878,Random Forest
+04.291.05.11,Oulmes,Rabat-Salé-Kénitra,04.291,0.239,0.2925,0.3093,0.287,0.2524,Random Forest
+04.291.05.13,Tiddas,Rabat-Salé-Kénitra,04.291,0.421,0.386,0.3871,0.3957,0.3474,Random Forest
+04.291.07.05,Brachoua,Rabat-Salé-Kénitra,04.291,0.356,0.3722,0.3755,0.3733,0.3014,Random Forest
+04.291.07.15,My Driss Aghbal,Rabat-Salé-Kénitra,04.291,0.525,0.4475,0.431,0.4612,0.3892,Random Forest
+04.291.07.09,Jemaat Moul Blad,Rabat-Salé-Kénitra,04.291,0.557,0.4489,0.4484,0.4641,0.4176,Random Forest
+04.291.07.11,Laghoualem,Rabat-Salé-Kénitra,04.291,0.483,0.442,0.4362,0.4346,0.408,Random Forest
+04.291.07.13,Marchouch,Rabat-Salé-Kénitra,04.291,0.385,0.3819,0.368,0.3686,0.3633,Random Forest
+04.291.07.01,Ain Sbit,Rabat-Salé-Kénitra,04.291,0.392,0.4146,0.4134,0.4268,0.3653,Random Forest
+04.291.07.07,Ezzhiliga,Rabat-Salé-Kénitra,04.291,0.395,0.4007,0.3923,0.3985,0.3652,Random Forest
+04.291.09.11,M'qam Tolba,Rabat-Salé-Kénitra,04.291,0.465,0.4495,0.4079,0.3999,0.4195,Random Forest
+04.291.09.13,Sidi Abderrazak,Rabat-Salé-Kénitra,04.291,0.407,0.407,0.382,0.3865,0.3713,Random Forest
+04.291.09.07,Ait Malek,Rabat-Salé-Kénitra,04.291,0.441,0.4118,0.3922,0.3699,0.3227,Random Forest
+04.291.09.19,Ait Ali Ou Lahcen,Rabat-Salé-Kénitra,04.291,0.5,0.4574,0.4099,0.3941,0.4221,Random Forest
+04.291.09.02,Ain Johra-Sidi Boukhalkhal,Rabat-Salé-Kénitra,04.291,0.451,0.4518,0.4113,0.4031,0.4057,Random Forest
+04.291.09.03,Ait Belkacem,Rabat-Salé-Kénitra,04.291,0.486,0.4415,0.421,0.4087,0.4144,Random Forest
+04.291.09.09,Khemis Sidi Yahya,Rabat-Salé-Kénitra,04.291,0.367,0.4018,0.3615,0.3561,0.3479,Random Forest
+04.291.09.05,Ait Bouyahia El Hajjama,Rabat-Salé-Kénitra,04.291,0.364,0.4059,0.3639,0.3611,0.346,Random Forest
+04.481.01.11,Sidi Kacem,Rabat-Salé-Kénitra,04.481,0.182,0.1766,0.1858,0.1808,0.2021,Random Forest
+04.481.01.07,Mechraa Bel Ksiri,Rabat-Salé-Kénitra,04.481,0.197,0.1824,0.1854,0.1807,0.1962,Random Forest
+04.481.01.03,Had Kourt,Rabat-Salé-Kénitra,04.481,0.22,0.2318,0.22,0.2112,0.1877,Random Forest
+04.481.01.05,Jorf El Melha,Rabat-Salé-Kénitra,04.481,0.19,0.1917,0.2011,0.178,0.1943,Random Forest
+04.481.01.01,Dar Gueddari,Rabat-Salé-Kénitra,04.481,0.221,0.2174,0.2229,0.2174,0.2064,Random Forest
+04.481.03.03,Bni Oual,Rabat-Salé-Kénitra,04.481,0.482,0.4459,0.4682,0.4808,0.4444,Random Forest
+04.481.03.01,Ain Dfali,Rabat-Salé-Kénitra,04.481,0.427,0.4015,0.41,0.4278,0.356,Random Forest
+04.481.03.09,Moulay Abdelkader,Rabat-Salé-Kénitra,04.481,0.43,0.4723,0.457,0.4521,0.4397,Random Forest
+04.481.03.17,Sidi Azzouz,Rabat-Salé-Kénitra,04.481,0.455,0.4362,0.4577,0.4677,0.4197,Random Forest
+04.481.03.13,Sidi Ahmed Benaissa,Rabat-Salé-Kénitra,04.481,0.466,0.4805,0.4774,0.5098,0.4496,Random Forest
+04.481.03.15,Sidi Ameur Al Hadi,Rabat-Salé-Kénitra,04.481,0.42,0.4327,0.4417,0.4166,0.429,Random Forest
+04.481.07.07,Lamrabih,Rabat-Salé-Kénitra,04.481,0.486,0.413,0.4537,0.4445,0.4159,Random Forest
+04.481.07.21,Taoughilt,Rabat-Salé-Kénitra,04.481,0.318,0.3888,0.3906,0.4006,0.3765,Random Forest
+04.481.07.05,Khnichet,Rabat-Salé-Kénitra,04.481,0.219,0.2961,0.2717,0.2515,0.2733,Random Forest
+04.481.07.11,Oulad Nouel,Rabat-Salé-Kénitra,04.481,0.452,0.4202,0.4272,0.4172,0.4168,Random Forest
+04.481.07.19,Sidi M'hamed Chelh,Rabat-Salé-Kénitra,04.481,0.401,0.427,0.4309,0.4066,0.4288,Random Forest
+04.481.11.11,Sidi Al Kamel,Rabat-Salé-Kénitra,04.481,0.222,0.276,0.2963,0.3078,0.259,Random Forest
+04.481.11.05,Rmilat,Rabat-Salé-Kénitra,04.481,0.233,0.2881,0.2784,0.2692,0.2407,Random Forest
+04.481.11.03,Dar Laaslouji,Rabat-Salé-Kénitra,04.481,0.341,0.329,0.3157,0.3338,0.2791,Random Forest
+04.481.05.07,Nouirate,Rabat-Salé-Kénitra,04.481,0.364,0.3951,0.4063,0.3968,0.3981,Random Forest
+04.481.05.01,Al Haouafate,Rabat-Salé-Kénitra,04.481,0.373,0.3604,0.3258,0.3395,0.3203,Random Forest
+04.481.05.09,Sefsaf,Rabat-Salé-Kénitra,04.481,0.319,0.4095,0.4215,0.4108,0.4137,Random Forest
+04.481.09.01,Bab Tiouka,Rabat-Salé-Kénitra,04.481,0.387,0.4154,0.4147,0.4055,0.3879,Random Forest
+04.481.09.13,Zirara,Rabat-Salé-Kénitra,04.481,0.255,0.2841,0.2501,0.2546,0.2498,Random Forest
+04.481.09.05,Chbanate,Rabat-Salé-Kénitra,04.481,0.332,0.3423,0.2955,0.2891,0.3018,Random Forest
+04.481.09.11,Zaggota,Rabat-Salé-Kénitra,04.481,0.408,0.3401,0.3002,0.3267,0.2939,Random Forest
+04.481.09.07,Selfat,Rabat-Salé-Kénitra,04.481,0.48,0.4335,0.4401,0.4258,0.4175,Random Forest
+04.481.09.03,Bir Taleb,Rabat-Salé-Kénitra,04.481,0.354,0.379,0.3683,0.369,0.3666,Random Forest
+04.481.09.09,Tekna,Rabat-Salé-Kénitra,04.481,0.506,0.4197,0.4379,0.4352,0.4255,Random Forest
+04.491.01.07,Sidi Slimane,Rabat-Salé-Kénitra,04.491,0.224,0.1905,0.2069,0.1991,0.1587,Random Forest
+04.491.01.09,Sidi Yahia El Gharb,Rabat-Salé-Kénitra,04.491,0.262,0.2094,0.2195,0.2045,0.1785,Random Forest
+04.491.05.03,Boumaiz,Rabat-Salé-Kénitra,04.491,0.291,0.3351,0.2863,0.2759,0.3248,Random Forest
+04.491.05.05,Dar Bel Amri,Rabat-Salé-Kénitra,04.491,0.316,0.3403,0.3188,0.3165,0.3309,Random Forest
+04.491.05.01,Azghar,Rabat-Salé-Kénitra,04.491,0.424,0.425,0.4158,0.4114,0.4045,Random Forest
+04.491.05.11,Ouled Ben Hammadi,Rabat-Salé-Kénitra,04.491,0.324,0.3684,0.3269,0.3146,0.3429,Random Forest
+04.491.05.09,M'saada,Rabat-Salé-Kénitra,04.491,0.434,0.4177,0.4375,0.4606,0.433,Random Forest
+04.491.05.13,Ouled H'cine,Rabat-Salé-Kénitra,04.491,0.322,0.3307,0.3133,0.3033,0.3392,Random Forest
+04.491.03.15,Sfafaa,Rabat-Salé-Kénitra,04.491,0.314,0.2871,0.2927,0.2945,0.2877,Random Forest
+04.491.03.07,Kceibya,Rabat-Salé-Kénitra,04.491,0.33,0.278,0.2913,0.3131,0.2922,Random Forest
+04.491.03.17,Ameur Chamalia,Rabat-Salé-Kénitra,04.491,0.479,0.3973,0.3815,0.3659,0.4095,Random Forest
+05.091.01.01,Béni Mellal,Béni Mellal-Khénifra,05.091,0.171,0.1521,0.1899,0.1923,0.2076,Random Forest
+05.091.01.07,Kasba Tadla,Béni Mellal-Khénifra,05.091,0.208,0.1769,0.203,0.1959,0.2079,Random Forest
+05.091.01.13,Zaouiat Cheikh,Béni Mellal-Khénifra,05.091,0.244,0.2134,0.2512,0.2504,0.1968,Random Forest
+05.091.01.03,El Ksiba,Béni Mellal-Khénifra,05.091,0.25,0.2089,0.2532,0.2541,0.1931,Random Forest
+05.091.03.03,Ouled Gnaou,Béni Mellal-Khénifra,05.091,0.324,0.2425,0.2437,0.2382,0.2379,Random Forest
+05.091.03.05,Ouled M'barek,Béni Mellal-Khénifra,05.091,0.251,0.2207,0.2171,0.2131,0.2177,Random Forest
+05.091.03.01,Foum Oudi,Béni Mellal-Khénifra,05.091,0.226,0.2688,0.2615,0.2747,0.2527,Random Forest
+05.091.03.07,Ouled Yaich,Béni Mellal-Khénifra,05.091,0.276,0.258,0.257,0.264,0.25,Random Forest
+05.091.03.09,Sidi Jaber,Béni Mellal-Khénifra,05.091,0.264,0.2865,0.2424,0.2631,0.262,Random Forest
+05.091.03.11,Foum El Anceur,Béni Mellal-Khénifra,05.091,0.307,0.2906,0.2924,0.275,0.2646,Random Forest
+05.091.07.11,Naour,Béni Mellal-Khénifra,05.091,0.518,0.4698,0.4963,0.502,0.5112,Random Forest
+05.091.07.07,Dir El Ksiba,Béni Mellal-Khénifra,05.091,0.277,0.3141,0.3079,0.3079,0.2809,Random Forest
+05.091.07.15,Tanougha,Béni Mellal-Khénifra,05.091,0.39,0.4142,0.4069,0.4022,0.4162,Random Forest
+05.091.07.13,Taghzirt,Béni Mellal-Khénifra,05.091,0.324,0.2762,0.2921,0.2896,0.2799,Random Forest
+05.091.07.03,Ait Oum El Bekht,Béni Mellal-Khénifra,05.091,0.409,0.4008,0.3824,0.397,0.3935,Random Forest
+05.091.05.01,Aghbala,Béni Mellal-Khénifra,05.091,0.287,0.3322,0.3241,0.2967,0.3407,Random Forest
+05.091.05.17,Tizi N'isly,Béni Mellal-Khénifra,05.091,0.339,0.3781,0.3321,0.3365,0.3648,Random Forest
+05.091.05.05,Boutferda,Béni Mellal-Khénifra,05.091,0.434,0.4678,0.4641,0.4485,0.5027,Random Forest
+05.091.11.01,Guettaya,Béni Mellal-Khénifra,05.091,0.386,0.2909,0.2949,0.2923,0.263,Random Forest
+05.091.11.07,Semguet,Béni Mellal-Khénifra,05.091,0.366,0.3233,0.3194,0.3213,0.312,Random Forest
+05.091.11.03,Ouled Youssef,Béni Mellal-Khénifra,05.091,0.24,0.2819,0.311,0.3218,0.3264,Random Forest
+05.091.11.05,Ouled Said Loued,Béni Mellal-Khénifra,05.091,0.334,0.2791,0.2984,0.3056,0.2562,Random Forest
+05.081.01.01,Azilal,Béni Mellal-Khénifra,05.081,0.179,0.1988,0.1775,0.1942,0.2019,Random Forest
+05.081.01.03,Demnate,Béni Mellal-Khénifra,05.081,0.198,0.2291,0.2146,0.2072,0.2155,Random Forest
+05.081.03.07,Ait M'hamed,Béni Mellal-Khénifra,05.081,0.376,0.4171,0.3812,0.3986,0.4478,Random Forest
+05.081.03.03,Ait Abbas,Béni Mellal-Khénifra,05.081,0.347,0.4884,0.488,0.4983,0.5274,Random Forest
+05.081.03.09,Tabant,Béni Mellal-Khénifra,05.081,0.328,0.3312,0.3082,0.3146,0.3141,Random Forest
+05.081.03.05,Ait Bou Oulli,Béni Mellal-Khénifra,05.081,0.286,0.3988,0.3456,0.3757,0.4065,Random Forest
+05.081.03.01,Agoudi N'lkhair,Béni Mellal-Khénifra,05.081,0.315,0.376,0.3167,0.3209,0.3858,Random Forest
+05.081.03.11,Tamda Noumercid,Béni Mellal-Khénifra,05.081,0.286,0.4221,0.4056,0.4025,0.4253,Random Forest
+05.081.03.13,Zaouiat Ahansal,Béni Mellal-Khénifra,05.081,0.483,0.5494,0.5198,0.5259,0.5357,Random Forest
+05.081.05.21,Tisqi,Béni Mellal-Khénifra,05.081,0.408,0.3146,0.3324,0.3397,0.3134,Random Forest
+05.081.05.19,Taounza,Béni Mellal-Khénifra,05.081,0.31,0.3239,0.3007,0.3324,0.3215,Random Forest
+05.081.05.11,Moulay Aissa Ben Driss,Béni Mellal-Khénifra,05.081,0.263,0.2987,0.2839,0.2857,0.3019,Random Forest
+05.081.05.07,Bzou,Béni Mellal-Khénifra,05.081,0.312,0.2881,0.2818,0.2881,0.3004,Random Forest
+05.081.05.13,Rfala,Béni Mellal-Khénifra,05.081,0.36,0.3821,0.3572,0.3814,0.3655,Random Forest
+05.081.05.01,Ait Taguella,Béni Mellal-Khénifra,05.081,0.305,0.3175,0.3076,0.3189,0.3237,Random Forest
+05.081.05.17,Tanant,Béni Mellal-Khénifra,05.081,0.316,0.3273,0.3125,0.3254,0.3215,Random Forest
+05.081.05.09,Foum Jemaa,Béni Mellal-Khénifra,05.081,0.281,0.3089,0.2871,0.2872,0.3068,Random Forest
+05.081.05.15,Tabia,Béni Mellal-Khénifra,05.081,0.411,0.4035,0.3723,0.3561,0.4139,Random Forest
+05.081.05.05,Bni Hassane,Béni Mellal-Khénifra,05.081,0.304,0.3809,0.3328,0.3636,0.387,Random Forest
+05.081.15.13,Ouaoula,Béni Mellal-Khénifra,05.081,0.3,0.3671,0.3189,0.3469,0.3888,Random Forest
+05.081.15.03,Ait Majden,Béni Mellal-Khénifra,05.081,0.277,0.3644,0.3154,0.356,0.3548,Random Forest
+05.081.15.21,Tifni,Béni Mellal-Khénifra,05.081,0.377,0.4145,0.3887,0.3768,0.4148,Random Forest
+05.081.15.11,Imlil,Béni Mellal-Khénifra,05.081,0.234,0.3096,0.2528,0.2607,0.3131,Random Forest
+05.081.15.15,Sidi Boulkhalf,Béni Mellal-Khénifra,05.081,0.334,0.4313,0.362,0.3958,0.4129,Random Forest
+05.081.15.01,Ait Blal,Béni Mellal-Khénifra,05.081,0.254,0.4587,0.466,0.4399,0.5026,Random Forest
+05.081.13.05,Ait Oumdis,Béni Mellal-Khénifra,05.081,0.37,0.4921,0.4943,0.5259,0.4797,Random Forest
+05.081.13.07,Ait Tamlil,Béni Mellal-Khénifra,05.081,0.322,0.4729,0.4983,0.4938,0.4918,Random Forest
+05.081.13.09,Anzou,Béni Mellal-Khénifra,05.081,0.26,0.3396,0.3037,0.2972,0.3319,Random Forest
+05.081.13.19,Tidili Fetouaka,Béni Mellal-Khénifra,05.081,0.253,0.3806,0.349,0.3556,0.3625,Random Forest
+05.081.13.17,Sidi Yacoub,Béni Mellal-Khénifra,05.081,0.272,0.449,0.4763,0.4698,0.4354,Random Forest
+05.081.09.09,Anergui,Béni Mellal-Khénifra,05.081,0.489,0.498,0.4392,0.4755,0.5527,Random Forest
+05.081.09.11,Bin El Ouidane,Béni Mellal-Khénifra,05.081,0.348,0.3406,0.3409,0.3482,0.3382,Random Forest
+05.081.09.13,Isseksi,Béni Mellal-Khénifra,05.081,0.58,0.4674,0.4103,0.4479,0.4465,Random Forest
+05.081.09.15,Ouaouizeght,Béni Mellal-Khénifra,05.081,0.247,0.2777,0.2461,0.2669,0.2945,Random Forest
+05.081.09.21,Tiffert N'ait Hamza,Béni Mellal-Khénifra,05.081,0.402,0.4205,0.3715,0.3905,0.4809,Random Forest
+05.081.09.07,Ait Ouqabli,Béni Mellal-Khénifra,05.081,0.322,0.5336,0.4641,0.4539,0.5174,Random Forest
+05.081.09.19,Tagleft,Béni Mellal-Khénifra,05.081,0.332,0.4111,0.3372,0.333,0.4312,Random Forest
+05.081.09.17,Tabaroucht,Béni Mellal-Khénifra,05.081,0.525,0.5251,0.516,0.4933,0.4812,Random Forest
+05.081.09.03,Ait Mazigh,Béni Mellal-Khénifra,05.081,0.34,0.4494,0.3974,0.4083,0.4476,Random Forest
+05.081.09.23,Tilougguite,Béni Mellal-Khénifra,05.081,0.415,0.4645,0.4226,0.4224,0.4412,Random Forest
+05.081.11.01,Afourar,Béni Mellal-Khénifra,05.081,0.237,0.2352,0.2222,0.2271,0.2532,Random Forest
+05.081.11.25,Timoulilt,Béni Mellal-Khénifra,05.081,0.318,0.2875,0.2909,0.2999,0.3056,Random Forest
+05.081.11.05,Ait Ouaarda,Béni Mellal-Khénifra,05.081,0.212,0.3517,0.3589,0.3811,0.4239,Random Forest
+05.081.11.03,Bni A'yat,Béni Mellal-Khénifra,05.081,0.323,0.3057,0.289,0.2861,0.2942,Random Forest
+05.255.01.05,Fquih Ben Salah,Béni Mellal-Khénifra,05.255,0.202,0.1816,0.2089,0.2169,0.1972,Random Forest
+05.255.01.11,Souk Sebt Ouled Nemma,Béni Mellal-Khénifra,05.255,0.214,0.227,0.2215,0.2296,0.2076,Random Forest
+05.255.01.09,Ouled Ayad,Béni Mellal-Khénifra,05.255,0.247,0.2308,0.2292,0.2397,0.2127,Random Forest
+05.255.05.13,Sidi Hammadi,Béni Mellal-Khénifra,05.255,0.227,0.2315,0.2411,0.2575,0.254,Random Forest
+05.255.05.05,Ouled Bourahmoune,Béni Mellal-Khénifra,05.255,0.308,0.2771,0.2651,0.2734,0.2706,Random Forest
+05.255.05.11,Sidi Aissa Ben Ali,Béni Mellal-Khénifra,05.255,0.264,0.3249,0.3094,0.3213,0.3051,Random Forest
+05.255.05.09,Ouled Zmam,Béni Mellal-Khénifra,05.255,0.348,0.3033,0.2803,0.283,0.2809,Random Forest
+05.255.09.11,Krifate,Béni Mellal-Khénifra,05.255,0.285,0.2978,0.2833,0.3073,0.2821,Random Forest
+05.255.09.09,Hel Merbaa,Béni Mellal-Khénifra,05.255,0.329,0.253,0.2917,0.3008,0.2957,Random Forest
+05.255.09.01,Khalfia,Béni Mellal-Khénifra,05.255,0.287,0.2615,0.2946,0.3051,0.2795,Random Forest
+05.255.09.07,Bradia,Béni Mellal-Khénifra,05.255,0.248,0.2209,0.256,0.2615,0.2514,Random Forest
+05.255.09.03,Bni Chegdale,Béni Mellal-Khénifra,05.255,0.287,0.2739,0.3006,0.3229,0.3252,Random Forest
+05.255.09.05,Bni Oukil,Béni Mellal-Khénifra,05.255,0.272,0.2769,0.3047,0.3104,0.2859,Random Forest
+05.255.11.01,Dar Ould Zidouh,Béni Mellal-Khénifra,05.255,0.319,0.3114,0.2933,0.2887,0.2926,Random Forest
+05.255.11.03,Had Boumoussa,Béni Mellal-Khénifra,05.255,0.348,0.336,0.3273,0.3217,0.3144,Random Forest
+05.255.11.07,Ouled Nacer,Béni Mellal-Khénifra,05.255,0.361,0.2697,0.2747,0.2909,0.2719,Random Forest
+05.301.01.01,Khenifra,Béni Mellal-Khénifra,05.301,0.206,0.1866,0.2054,0.2062,0.1854,Random Forest
+05.301.01.05,M'rirt,Béni Mellal-Khénifra,05.301,0.205,0.2072,0.2305,0.2336,0.2043,Random Forest
+05.301.03.09,Ouaoumana,Béni Mellal-Khénifra,05.301,0.312,0.3313,0.3137,0.3303,0.3335,Random Forest
+05.301.03.01,Ait Ishaq,Béni Mellal-Khénifra,05.301,0.28,0.3035,0.317,0.334,0.2892,Random Forest
+05.301.03.05,El Kbab,Béni Mellal-Khénifra,05.301,0.332,0.3114,0.309,0.3062,0.3122,Random Forest
+05.301.03.11,Sidi Yahya Ou Saad,Béni Mellal-Khénifra,05.301,0.387,0.3815,0.3811,0.3933,0.3753,Random Forest
+05.301.03.13,Tighassaline,Béni Mellal-Khénifra,05.301,0.327,0.3124,0.3161,0.3267,0.3175,Random Forest
+05.301.03.03,Ait Saadelli,Béni Mellal-Khénifra,05.301,0.405,0.4083,0.4001,0.3996,0.4152,Random Forest
+05.301.03.07,Kerrouchen,Béni Mellal-Khénifra,05.301,0.427,0.3877,0.3671,0.3607,0.3821,Random Forest
+05.301.05.21,Sidi Amar,Béni Mellal-Khénifra,05.301,0.61,0.487,0.4955,0.4807,0.4763,Random Forest
+05.301.05.25,Sidi Lamine,Béni Mellal-Khénifra,05.301,0.345,0.3598,0.3283,0.3597,0.3885,Random Forest
+05.301.05.05,El Borj,Béni Mellal-Khénifra,05.301,0.555,0.4954,0.5003,0.4915,0.476,Random Forest
+05.301.05.13,Moha Ou Hammou Zayani,Béni Mellal-Khénifra,05.301,0.389,0.4115,0.3924,0.3849,0.4015,Random Forest
+05.301.05.01,Aguelmam Azegza,Béni Mellal-Khénifra,05.301,0.545,0.4836,0.4883,0.52,0.4831,Random Forest
+05.301.05.11,Lehri,Béni Mellal-Khénifra,05.301,0.461,0.4318,0.4014,0.4174,0.4366,Random Forest
+05.301.07.23,Sidi Hcine,Béni Mellal-Khénifra,05.301,0.558,0.4964,0.4853,0.4944,0.56,Random Forest
+05.301.07.03,Aguelmous,Béni Mellal-Khénifra,05.301,0.381,0.3721,0.3571,0.3988,0.412,Random Forest
+05.301.07.09,Had Bouhssoussen,Béni Mellal-Khénifra,05.301,0.33,0.3744,0.3642,0.3832,0.3443,Random Forest
+05.301.07.15,Moulay Bouazza,Béni Mellal-Khénifra,05.301,0.335,0.3267,0.339,0.3283,0.3057,Random Forest
+05.301.07.19,Sebt Ait Rahou,Béni Mellal-Khénifra,05.301,0.457,0.42,0.4174,0.4354,0.3968,Random Forest
+05.301.07.07,El Hammam,Béni Mellal-Khénifra,05.301,0.46,0.4207,0.3892,0.3897,0.4123,Random Forest
+05.301.07.17,Oum Rabia,Béni Mellal-Khénifra,05.301,0.505,0.4636,0.4819,0.4892,0.4403,Random Forest
+05.311.01.07,Khouribga,Béni Mellal-Khénifra,05.311,0.181,0.1485,0.1747,0.1817,0.1896,Random Forest
+05.311.01.09,Oued Zem,Béni Mellal-Khénifra,05.311,0.231,0.2002,0.2189,0.2248,0.1987,Random Forest
+05.311.01.01,Bejaad,Béni Mellal-Khénifra,05.311,0.206,0.1921,0.2185,0.2257,0.2226,Random Forest
+05.311.01.03,Boujniba,Béni Mellal-Khénifra,05.311,0.226,0.1996,0.2034,0.228,0.2048,Random Forest
+05.311.01.05,Hattane,Béni Mellal-Khénifra,05.311,0.231,0.1926,0.2114,0.2188,0.2335,Random Forest
+05.311.03.13,Rouached,Béni Mellal-Khénifra,05.311,0.516,0.4688,0.4381,0.4432,0.5282,Random Forest
+05.311.03.09,Chougrane,Béni Mellal-Khénifra,05.311,0.496,0.4657,0.4427,0.4478,0.4948,Random Forest
+05.311.03.15,Tachraft,Béni Mellal-Khénifra,05.311,0.39,0.419,0.4079,0.3732,0.4089,Random Forest
+05.311.03.01,Ain Kaicher,Béni Mellal-Khénifra,05.311,0.5,0.4206,0.4316,0.4362,0.4352,Random Forest
+05.311.03.03,Bni Bataou,Béni Mellal-Khénifra,05.311,0.459,0.4451,0.4827,0.457,0.4868,Random Forest
+05.311.03.07,Boukhrisse,Béni Mellal-Khénifra,05.311,0.517,0.4613,0.4566,0.4448,0.4791,Random Forest
+05.311.03.05,Bni Zrantel,Béni Mellal-Khénifra,05.311,0.429,0.4336,0.4566,0.4346,0.4488,Random Forest
+05.311.03.11,Oulad Gouaouch,Béni Mellal-Khénifra,05.311,0.444,0.4592,0.4643,0.4757,0.4576,Random Forest
+05.311.05.03,Bni Ykhlef,Béni Mellal-Khénifra,05.311,0.446,0.4006,0.4382,0.4349,0.4337,Random Forest
+05.311.05.07,Lagfaf,Béni Mellal-Khénifra,05.311,0.378,0.3573,0.3216,0.3417,0.4011,Random Forest
+05.311.05.05,Boulanouare,Béni Mellal-Khénifra,05.311,0.342,0.2864,0.2041,0.2362,0.337,Random Forest
+05.311.05.01,Bir Mezoui,Béni Mellal-Khénifra,05.311,0.389,0.3576,0.3562,0.363,0.3595,Random Forest
+05.311.05.09,El Foqra,Béni Mellal-Khénifra,05.311,0.449,0.4497,0.4752,0.4382,0.4549,Random Forest
+05.311.05.11,M'fassis,Béni Mellal-Khénifra,05.311,0.46,0.402,0.4002,0.3986,0.4226,Random Forest
+05.311.05.13,Oulad Abdoune,Béni Mellal-Khénifra,05.311,0.326,0.3404,0.3438,0.3375,0.3298,Random Forest
+05.311.05.15,Oulad Azzouz,Béni Mellal-Khénifra,05.311,0.477,0.4023,0.3877,0.3907,0.4147,Random Forest
+05.311.07.01,Ait Ammar,Béni Mellal-Khénifra,05.311,0.514,0.4472,0.4857,0.4731,0.4603,Random Forest
+05.311.07.19,Oulad Ftata,Béni Mellal-Khénifra,05.311,0.395,0.4721,0.4654,0.4554,0.5547,Random Forest
+05.311.07.09,Lagnadiz,Béni Mellal-Khénifra,05.311,0.476,0.4397,0.407,0.4001,0.4411,Random Forest
+05.311.07.15,Oulad Boughadi,Béni Mellal-Khénifra,05.311,0.405,0.4275,0.448,0.4307,0.4218,Random Forest
+05.311.07.03,Bni Smir,Béni Mellal-Khénifra,05.311,0.427,0.4304,0.4568,0.441,0.4405,Random Forest
+05.311.07.07,Kasbat Troch,Béni Mellal-Khénifra,05.311,0.534,0.4161,0.459,0.4714,0.4258,Random Forest
+05.311.07.11,Maadna,Béni Mellal-Khénifra,05.311,0.452,0.4212,0.4637,0.4541,0.416,Random Forest
+05.311.07.17,Oulad Fennane,Béni Mellal-Khénifra,05.311,0.514,0.4582,0.4313,0.4397,0.47,Random Forest
+05.311.07.05,Braksa,Béni Mellal-Khénifra,05.311,0.47,0.457,0.467,0.4403,0.4727,Random Forest
+05.311.07.13,Oulad Aissa,Béni Mellal-Khénifra,05.311,0.516,0.4674,0.5004,0.5411,0.4757,Random Forest
+06.141.01.81,Méchouar de Casablanca,Casablanca-Settat,06.141,0.148,0.1711,0.1985,0.1875,0.2026,Random Forest
+06.371.01.01,Mohammadia,Casablanca-Settat,06.371,0.166,0.1614,0.1577,0.164,0.1655,Random Forest
+06.371.01.03,Ain Harrouda,Casablanca-Settat,06.371,0.172,0.1552,0.1815,0.1905,0.2206,Random Forest
+06.371.03.05,Sidi Moussa Ben Ali,Casablanca-Settat,06.371,0.235,0.2539,0.2495,0.2629,0.2331,Random Forest
+06.371.03.07,Sidi Moussa El Majdoub,Casablanca-Settat,06.371,0.204,0.2669,0.2442,0.2206,0.2581,Random Forest
+06.181.01.03,El Jadida,Casablanca-Settat,06.181,0.149,0.148,0.1486,0.1468,0.1788,Random Forest
+06.181.01.01,Azemmour,Casablanca-Settat,06.181,0.191,0.1915,0.1948,0.1896,0.1972,Random Forest
+06.181.01.05,Lbir Jdid,Casablanca-Settat,06.181,0.168,0.1911,0.1856,0.1815,0.1988,Random Forest
+06.181.03.07,Lamharza Essahel,Casablanca-Settat,06.181,0.281,0.3243,0.2897,0.2779,0.3013,Random Forest
+06.181.03.05,Laghdira,Casablanca-Settat,06.181,0.302,0.3918,0.3756,0.3692,0.3874,Random Forest
+06.181.03.11,Sidi Ali Ben Hamdouche,Casablanca-Settat,06.181,0.313,0.3475,0.3283,0.3086,0.3473,Random Forest
+06.181.03.01,Chtouka,Casablanca-Settat,06.181,0.413,0.4167,0.3919,0.396,0.4416,Random Forest
+06.181.07.03,Haouzia,Casablanca-Settat,06.181,0.37,0.3924,0.3823,0.3577,0.3972,Random Forest
+06.181.07.09,Oulad Rahmoune,Casablanca-Settat,06.181,0.451,0.4374,0.4365,0.4508,0.4582,Random Forest
+06.181.05.01,My Abdellah,Casablanca-Settat,06.181,0.205,0.2771,0.2351,0.2044,0.2756,Random Forest
+06.181.05.07,Ouled Hcine,Casablanca-Settat,06.181,0.476,0.4554,0.4506,0.4455,0.4626,Random Forest
+06.181.05.11,Sidi M'hamed Akhdim,Casablanca-Settat,06.181,0.309,0.3771,0.3634,0.359,0.3634,Random Forest
+06.181.05.05,Ouled Ghanem,Casablanca-Settat,06.181,0.298,0.2735,0.292,0.3117,0.2717,Random Forest
+06.181.05.09,Sidi Abed,Casablanca-Settat,06.181,0.391,0.3985,0.4234,0.4293,0.4188,Random Forest
+06.181.05.03,Oulad Aissa,Casablanca-Settat,06.181,0.368,0.3832,0.3924,0.3894,0.3904,Random Forest
+06.181.09.11,Oulad Sidi Ali Ben Youssef,Casablanca-Settat,06.181,0.483,0.4208,0.4705,0.4971,0.4267,Random Forest
+06.181.09.13,Ouled Frej,Casablanca-Settat,06.181,0.26,0.2794,0.2484,0.2325,0.2525,Random Forest
+06.181.09.23,Zaouiat Lakouacem,Casablanca-Settat,06.181,0.479,0.4488,0.4196,0.3935,0.4289,Random Forest
+06.181.09.17,Si Hsaien Ben Abderrahmane,Casablanca-Settat,06.181,0.412,0.4529,0.4489,0.4367,0.4321,Random Forest
+06.181.09.03,Chaibate,Casablanca-Settat,06.181,0.493,0.4498,0.4426,0.4636,0.4615,Random Forest
+06.181.09.09,Oulad Hamdane,Casablanca-Settat,06.181,0.502,0.4396,0.4623,0.4841,0.4509,Random Forest
+06.181.09.05,Mettouh,Casablanca-Settat,06.181,0.439,0.4199,0.3999,0.4101,0.4305,Random Forest
+06.181.09.01,Boulaouane,Casablanca-Settat,06.181,0.45,0.4217,0.441,0.4489,0.4367,Random Forest
+06.181.09.07,Mogress,Casablanca-Settat,06.181,0.468,0.423,0.3811,0.3619,0.4096,Random Forest
+06.181.09.19,Sidi Smail,Casablanca-Settat,06.181,0.373,0.349,0.3656,0.3722,0.3651,Random Forest
+06.181.09.15,Sebt Saiss,Casablanca-Settat,06.181,0.456,0.4403,0.4643,0.4686,0.436,Random Forest
+06.181.09.21,Zaouiat Saiss,Casablanca-Settat,06.181,0.442,0.4347,0.4603,0.4864,0.4281,Random Forest
+06.385.01.03,Nouaceur,Casablanca-Settat,06.385,0.17,0.1983,0.1715,0.1647,0.1705,Random Forest
+06.385.01.01,Bouskoura,Casablanca-Settat,06.385,0.151,0.1705,0.1682,0.1557,0.1844,Random Forest
+06.385.01.02,Dar Bouazza,Casablanca-Settat,06.385,0.167,0.1847,0.1773,0.1794,0.1937,Random Forest
+06.355.01.05,Tit Mellil,Casablanca-Settat,06.355,0.19,0.1943,0.1691,0.1705,0.1277,Random Forest
+06.355.01.03,Mediouna,Casablanca-Settat,06.355,0.143,0.2087,0.2146,0.2001,0.1904,Random Forest
+06.355.01.01,Lahraouyine,Casablanca-Settat,06.355,0.321,0.2618,0.2208,0.2092,0.1587,Random Forest
+06.111.01.01,Benslimane,Casablanca-Settat,06.111,0.179,0.1729,0.1657,0.1679,0.1688,Random Forest
+06.111.01.03,Bouznika,Casablanca-Settat,06.111,0.161,0.1805,0.1696,0.1703,0.1691,Random Forest
+06.111.01.05,El Mansouria,Casablanca-Settat,06.111,0.222,0.2781,0.2833,0.2813,0.2137,Random Forest
+06.111.03.05,Fdalate,Casablanca-Settat,06.111,0.344,0.3543,0.3099,0.2858,0.3298,Random Forest
+06.111.03.15,Oulad Yahya Louta,Casablanca-Settat,06.111,0.413,0.3985,0.4091,0.4031,0.399,Random Forest
+06.111.03.11,Moualine El Oued,Casablanca-Settat,06.111,0.375,0.4066,0.4373,0.439,0.3902,Random Forest
+06.111.03.01,Ahlaf,Casablanca-Settat,06.111,0.441,0.4402,0.4676,0.4688,0.4322,Random Forest
+06.111.03.17,Rdadna Oulad Malek,Casablanca-Settat,06.111,0.456,0.4173,0.4517,0.4483,0.4055,Random Forest
+06.111.03.07,Mellila,Casablanca-Settat,06.111,0.388,0.3921,0.3741,0.3873,0.3599,Random Forest
+06.111.03.13,Oulad Ali Toualaa,Casablanca-Settat,06.111,0.383,0.3833,0.3543,0.3473,0.3969,Random Forest
+06.111.03.19,Ziaida,Casablanca-Settat,06.111,0.447,0.4042,0.4484,0.471,0.4036,Random Forest
+06.111.05.05,Charrate,Casablanca-Settat,06.111,0.345,0.3788,0.3966,0.3805,0.3575,Random Forest
+06.111.05.04,Sidi Bettache,Casablanca-Settat,06.111,0.315,0.3459,0.3225,0.3168,0.2994,Random Forest
+06.111.05.01,Bir Ennasr,Casablanca-Settat,06.111,0.496,0.5164,0.4954,0.517,0.5223,Random Forest
+06.117.01.03,Berrechid,Casablanca-Settat,06.117,0.149,0.1581,0.1588,0.1444,0.1832,Random Forest
+06.117.01.07,El Gara,Casablanca-Settat,06.117,0.216,0.2169,0.2303,0.2346,0.2031,Random Forest
+06.117.01.11,Oulad Abbou,Casablanca-Settat,06.117,0.285,0.2488,0.2283,0.2242,0.2081,Random Forest
+06.117.01.13,Sidi Rahal Chatai,Casablanca-Settat,06.117,0.267,0.3059,0.331,0.3202,0.2545,Random Forest
+06.117.01.09,Had Soualem,Casablanca-Settat,06.117,0.174,0.2366,0.1865,0.1849,0.1776,Random Forest
+06.117.01.05,Deroua,Casablanca-Settat,06.117,0.16,0.1849,0.1673,0.1588,0.1775,Random Forest
+06.117.05.13,Lahsasna,Casablanca-Settat,06.117,0.311,0.4212,0.4318,0.4062,0.4081,Random Forest
+06.117.05.29,Sidi El Mekki,Casablanca-Settat,06.117,0.351,0.4052,0.3944,0.394,0.4028,Random Forest
+06.117.05.35,Zaouiat Sidi Ben Hamdoun,Casablanca-Settat,06.117,0.304,0.4275,0.4535,0.4351,0.422,Random Forest
+06.117.05.01,Ben Maachou,Casablanca-Settat,06.117,0.362,0.4382,0.4457,0.4341,0.4357,Random Forest
+06.117.05.27,Sidi Abdelkhaleq,Casablanca-Settat,06.117,0.407,0.4366,0.4546,0.4608,0.4174,Random Forest
+06.117.05.11,Laghnimyine,Casablanca-Settat,06.117,0.268,0.4132,0.4325,0.4444,0.4055,Random Forest
+06.117.08.20,Oulad Ziyane,Casablanca-Settat,06.117,0.395,0.4063,0.4121,0.404,0.3322,Random Forest
+06.117.08.09,Kasbat Ben Mchich,Casablanca-Settat,06.117,0.447,0.4217,0.4372,0.4366,0.3504,Random Forest
+06.117.08.07,Jaqma,Casablanca-Settat,06.117,0.414,0.4094,0.4245,0.4347,0.3837,Random Forest
+06.117.08.17,Lambarkiyne,Casablanca-Settat,06.117,0.405,0.4237,0.4453,0.4458,0.3947,Random Forest
+06.117.08.23,Riah,Casablanca-Settat,06.117,0.463,0.4264,0.422,0.4144,0.3978,Random Forest
+06.117.08.05,Foqra Oulad Aameur,Casablanca-Settat,06.117,0.463,0.4319,0.4342,0.4205,0.4392,Random Forest
+06.117.08.19,Ouled Cebbah,Casablanca-Settat,06.117,0.512,0.4021,0.4046,0.3742,0.3856,Random Forest
+06.117.08.21,Ouled Zidane,Casablanca-Settat,06.117,0.453,0.3979,0.4289,0.4116,0.371,Random Forest
+06.461.01.15,Settat,Casablanca-Settat,06.461,0.16,0.1661,0.1739,0.1757,0.1679,Random Forest
+06.461.01.01,Ben Ahmed,Casablanca-Settat,06.461,0.23,0.2237,0.1974,0.1955,0.191,Random Forest
+06.461.01.09,Loulad,Casablanca-Settat,06.461,0.281,0.252,0.2349,0.2256,0.2298,Random Forest
+06.461.01.13,Oulad M'rah,Casablanca-Settat,06.461,0.178,0.2136,0.2177,0.2187,0.2163,Random Forest
+06.461.01.05,El Borouj,Casablanca-Settat,06.461,0.217,0.2399,0.2448,0.227,0.1819,Random Forest
+06.461.07.15,Oulad Fares El Halla,Casablanca-Settat,06.461,0.518,0.4434,0.4631,0.4757,0.4709,Random Forest
+06.461.07.13,Oulad Bouali Nouaja,Casablanca-Settat,06.461,0.507,0.4204,0.4226,0.4568,0.4299,Random Forest
+06.461.07.09,Meskoura,Casablanca-Settat,06.461,0.445,0.4272,0.4479,0.4616,0.4543,Random Forest
+06.461.07.11,Oulad Amer,Casablanca-Settat,06.461,0.333,0.3693,0.3673,0.3811,0.4045,Random Forest
+06.461.07.07,Laqraqra,Casablanca-Settat,06.461,0.445,0.4297,0.4595,0.4369,0.4365,Random Forest
+06.461.07.03,Bni Khloug,Casablanca-Settat,06.461,0.24,0.4021,0.4033,0.3782,0.3952,Random Forest
+06.461.07.21,Sidi Boumehdi,Casablanca-Settat,06.461,0.493,0.4355,0.4552,0.4728,0.3979,Random Forest
+06.461.07.19,Sidi Ahmed El Khadir,Casablanca-Settat,06.461,0.359,0.4007,0.3909,0.3694,0.3822,Random Forest
+06.461.07.01,Ain Blal,Casablanca-Settat,06.461,0.395,0.4306,0.4356,0.4394,0.4253,Random Forest
+06.461.07.17,Oulad Freiha,Casablanca-Settat,06.461,0.374,0.4042,0.383,0.3893,0.3847,Random Forest
+06.461.07.05,Dar Chaffai,Casablanca-Settat,06.461,0.476,0.4198,0.4346,0.4228,0.4011,Random Forest
+06.467.01.07,Sidi Bennour,Casablanca-Settat,06.467,0.193,0.2023,0.1989,0.1803,0.147,Random Forest
+06.467.01.09,Zmamra,Casablanca-Settat,06.467,0.166,0.1845,0.174,0.1757,0.1816,Random Forest
+06.467.07.23,Lmechrek,Casablanca-Settat,06.467,0.389,0.3827,0.3665,0.3733,0.3972,Random Forest
+06.467.07.33,Oulad Si Bouhya,Casablanca-Settat,06.467,0.472,0.3692,0.354,0.3403,0.3775,Random Forest
+06.467.07.21,Laatatra,Casablanca-Settat,06.467,0.382,0.3836,0.3575,0.3802,0.3763,Random Forest
+06.467.07.05,Bouhmame,Casablanca-Settat,06.467,0.509,0.3979,0.3907,0.3951,0.3899,Random Forest
+06.467.07.07,Jabria,Casablanca-Settat,06.467,0.463,0.4315,0.4503,0.4592,0.4473,Random Forest
+06.467.07.27,M'tal,Casablanca-Settat,06.467,0.452,0.3684,0.3359,0.356,0.3437,Random Forest
+06.467.11.03,Lgharbia,Casablanca-Settat,06.467,0.471,0.3998,0.4371,0.4344,0.3893,Random Forest
+06.467.11.07,Oulad Sbaita,Casablanca-Settat,06.467,0.376,0.4087,0.4356,0.4409,0.4093,Random Forest
+06.467.11.01,Laghnadra,Casablanca-Settat,06.467,0.313,0.3042,0.2963,0.2894,0.2905,Random Forest
+06.467.11.09,Saniat Berguig,Casablanca-Settat,06.467,0.452,0.4143,0.4343,0.4277,0.4024,Random Forest
+07.351.01.01,Méchouar-Kasba,Marrakech-Safi,07.351,0.17,0.1702,0.171,0.1957,0.2125,Random Forest
+07.351.05.05,Loudaya,Marrakech-Safi,07.351,0.249,0.2541,0.2461,0.2406,0.2395,Random Forest
+07.351.05.03,Ait Imour,Marrakech-Safi,07.351,0.287,0.2665,0.2805,0.2485,0.2528,Random Forest
+07.351.05.01,Agafay,Marrakech-Safi,07.351,0.251,0.2502,0.2473,0.2296,0.2425,Random Forest
+07.351.05.09,Sid Zouine,Marrakech-Safi,07.351,0.242,0.2438,0.2397,0.2439,0.2265,Random Forest
+07.351.07.11,Souihla,Marrakech-Safi,07.351,0.241,0.2358,0.2461,0.2503,0.2437,Random Forest
+07.351.07.07,Saada,Marrakech-Safi,07.351,0.21,0.2107,0.2172,0.2086,0.2383,Random Forest
+07.351.03.03,Harbil,Marrakech-Safi,07.351,0.164,0.2293,0.2308,0.2461,0.2499,Random Forest
+07.351.03.05,M'nabha,Marrakech-Safi,07.351,0.28,0.2724,0.2926,0.2673,0.261,Random Forest
+07.351.03.11,Ouled Dlim,Marrakech-Safi,07.351,0.341,0.3402,0.3103,0.292,0.3163,Random Forest
+07.351.02.07,Ouahat Sidi Brahim,Marrakech-Safi,07.351,0.178,0.2273,0.2276,0.2055,0.2469,Random Forest
+07.351.02.01,Al Ouidane,Marrakech-Safi,07.351,0.229,0.2281,0.2158,0.2008,0.2277,Random Forest
+07.351.02.09,Oulad Hassoune,Marrakech-Safi,07.351,0.251,0.2598,0.282,0.2651,0.2906,Random Forest
+07.161.01.01,Chichaoua,Marrakech-Safi,07.161,0.176,0.1988,0.2063,0.2073,0.2044,Random Forest
+07.161.01.03,Imintanoute,Marrakech-Safi,07.161,0.184,0.2004,0.2256,0.226,0.2181,Random Forest
+07.161.03.03,Ait Hadi,Marrakech-Safi,07.161,0.289,0.3247,0.3271,0.3062,0.2963,Random Forest
+07.161.03.13,Sidi Bouzid Arragragui,Marrakech-Safi,07.161,0.289,0.2677,0.2953,0.2911,0.2789,Random Forest
+07.161.03.05,Lamzoudia,Marrakech-Safi,07.161,0.298,0.292,0.3064,0.2939,0.2724,Random Forest
+07.161.03.07,Oulad Moumna,Marrakech-Safi,07.161,0.333,0.3297,0.3285,0.3184,0.2827,Random Forest
+07.161.03.11,Sid L'mokhtar,Marrakech-Safi,07.161,0.243,0.271,0.2813,0.2827,0.243,Random Forest
+07.161.03.01,Ahdil,Marrakech-Safi,07.161,0.246,0.3641,0.3127,0.3299,0.3037,Random Forest
+07.161.03.15,Sidi M'hamed Dalil,Marrakech-Safi,07.161,0.269,0.2896,0.3472,0.3467,0.2873,Random Forest
+07.161.03.09,Saidate,Marrakech-Safi,07.161,0.376,0.3149,0.3601,0.365,0.28,Random Forest
+07.161.05.11,Nfifa,Marrakech-Safi,07.161,0.254,0.2704,0.3143,0.2997,0.2889,Random Forest
+07.161.05.13,Ouad L'bour,Marrakech-Safi,07.161,0.236,0.3201,0.3577,0.3705,0.3432,Random Forest
+07.161.05.01,Afalla Issen,Marrakech-Safi,07.161,0.348,0.4371,0.4104,0.3966,0.4199,Random Forest
+07.161.05.17,Timezgadiouine,Marrakech-Safi,07.161,0.335,0.4054,0.3641,0.3779,0.3994,Random Forest
+07.161.05.07,Irohalen,Marrakech-Safi,07.161,0.359,0.4314,0.3519,0.3376,0.4012,Random Forest
+07.161.05.03,Ain Tazitounte,Marrakech-Safi,07.161,0.322,0.3827,0.3745,0.3699,0.3795,Random Forest
+07.161.05.15,Sidi Ghanem,Marrakech-Safi,07.161,0.356,0.3668,0.3277,0.3137,0.3435,Random Forest
+07.161.05.05,Ait Haddou Youssef,Marrakech-Safi,07.161,0.396,0.4655,0.3465,0.3523,0.4777,Random Forest
+07.161.05.09,Lalla Aaziza,Marrakech-Safi,07.161,0.456,0.4253,0.3398,0.3396,0.4056,Random Forest
+07.161.09.03,Bouabout Amdlane,Marrakech-Safi,07.161,0.404,0.4175,0.3961,0.4018,0.4263,Random Forest
+07.161.09.09,Rahhala,Marrakech-Safi,07.161,0.428,0.4045,0.3731,0.3712,0.3906,Random Forest
+07.161.09.01,Bouabout,Marrakech-Safi,07.161,0.36,0.3989,0.3599,0.3615,0.388,Random Forest
+07.161.09.07,Kouzemt,Marrakech-Safi,07.161,0.432,0.4651,0.4713,0.4758,0.4488,Random Forest
+07.161.09.15,Timlilt,Marrakech-Safi,07.161,0.322,0.3925,0.3659,0.3485,0.3775,Random Forest
+07.161.09.05,Ichamraren,Marrakech-Safi,07.161,0.366,0.4132,0.3946,0.3794,0.4167,Random Forest
+07.161.09.11,Sidi Abdelmoumen,Marrakech-Safi,07.161,0.269,0.4092,0.38,0.3587,0.3832,Random Forest
+07.161.09.13,Taouloukoult,Marrakech-Safi,07.161,0.295,0.4213,0.3564,0.3477,0.3983,Random Forest
+07.161.07.07,Gmassa,Marrakech-Safi,07.161,0.335,0.3271,0.3209,0.3374,0.3399,Random Forest
+07.161.07.11,Majjat,Marrakech-Safi,07.161,0.321,0.3311,0.3009,0.3051,0.2914,Random Forest
+07.161.07.05,Douirane,Marrakech-Safi,07.161,0.273,0.3048,0.3131,0.3216,0.2972,Random Forest
+07.161.07.15,Zaouia Annahlia,Marrakech-Safi,07.161,0.275,0.3692,0.3122,0.3104,0.3488,Random Forest
+07.161.07.13,M'zouda,Marrakech-Safi,07.161,0.33,0.3216,0.3112,0.2903,0.3527,Random Forest
+07.161.07.03,Assif El Mal,Marrakech-Safi,07.161,0.357,0.2895,0.341,0.3275,0.2994,Random Forest
+07.161.07.01,Adassil,Marrakech-Safi,07.161,0.366,0.3537,0.3348,0.343,0.3602,Random Forest
+07.161.07.09,Imindounit,Marrakech-Safi,07.161,0.527,0.4419,0.3772,0.3398,0.4076,Random Forest
+07.041.01.01,Ait Ourir,Marrakech-Safi,07.041,0.185,0.1959,0.1831,0.1808,0.185,Random Forest
+07.041.01.03,Amizmiz,Marrakech-Safi,07.041,0.249,0.1916,0.2074,0.1947,0.2026,Random Forest
+07.041.01.09,Tahannaout,Marrakech-Safi,07.041,0.146,0.1698,0.1812,0.1688,0.2256,Random Forest
+07.041.03.09,Ait Sidi Daoud,Marrakech-Safi,07.041,0.244,0.2892,0.3068,0.2955,0.2984,Random Forest
+07.041.03.05,Ait Faska,Marrakech-Safi,07.041,0.215,0.2632,0.2656,0.2653,0.2684,Random Forest
+07.041.03.15,Sidi Abdellah Ghiat,Marrakech-Safi,07.041,0.216,0.2334,0.239,0.2487,0.2476,Random Forest
+07.041.03.19,Tamazouzte,Marrakech-Safi,07.041,0.231,0.3247,0.2918,0.2963,0.3198,Random Forest
+07.041.03.13,Iguerferouane,Marrakech-Safi,07.041,0.255,0.3712,0.2995,0.3145,0.3777,Random Forest
+07.041.03.11,Ghmate,Marrakech-Safi,07.041,0.291,0.3171,0.2861,0.2805,0.3048,Random Forest
+07.041.03.23,Tidili Mesfioua,Marrakech-Safi,07.041,0.256,0.2928,0.307,0.3213,0.3145,Random Forest
+07.041.11.17,Tamaguert,Marrakech-Safi,07.041,0.286,0.3219,0.3087,0.3215,0.3131,Random Forest
+07.041.11.27,Touama,Marrakech-Safi,07.041,0.278,0.2913,0.3054,0.308,0.2729,Random Forest
+07.041.11.29,Zerkten,Marrakech-Safi,07.041,0.337,0.3664,0.3097,0.3137,0.3813,Random Forest
+07.041.11.25,Tighedouine,Marrakech-Safi,07.041,0.29,0.3005,0.2949,0.2986,0.2763,Random Forest
+07.041.11.03,Ait Aadel,Marrakech-Safi,07.041,0.209,0.299,0.3298,0.3008,0.2363,Random Forest
+07.041.11.07,Ait Hkim-Ait Yzid,Marrakech-Safi,07.041,0.281,0.3943,0.3755,0.3604,0.3702,Random Forest
+07.041.11.01,Abadou,Marrakech-Safi,07.041,0.248,0.2634,0.2775,0.2775,0.2339,Random Forest
+07.041.11.21,Tazart,Marrakech-Safi,07.041,0.28,0.3906,0.3742,0.3694,0.3779,Random Forest
+07.041.07.03,Asni,Marrakech-Safi,07.041,0.205,0.2609,0.2869,0.2861,0.2731,Random Forest
+07.041.07.05,Ighil,Marrakech-Safi,07.041,0.477,0.2654,0.3069,0.2999,0.2649,Random Forest
+07.041.07.01,Aghbar,Marrakech-Safi,07.041,0.529,0.2705,0.2915,0.2753,0.2836,Random Forest
+07.041.07.13,Talat N'yaaqoub,Marrakech-Safi,07.041,0.43,0.2841,0.3057,0.3184,0.2832,Random Forest
+07.041.07.07,Ijoukak,Marrakech-Safi,07.041,0.481,0.3091,0.3313,0.3252,0.3097,Random Forest
+07.041.07.09,Imgdal,Marrakech-Safi,07.041,0.431,0.3189,0.2935,0.2822,0.3292,Random Forest
+07.041.07.11,Ouirgane,Marrakech-Safi,07.041,0.377,0.2881,0.3293,0.3065,0.2955,Random Forest
+07.041.05.01,Amghras,Marrakech-Safi,07.041,0.403,0.3171,0.3357,0.3286,0.3147,Random Forest
+07.041.05.05,Anougal,Marrakech-Safi,07.041,0.48,0.2965,0.3114,0.3044,0.3195,Random Forest
+07.041.05.07,Azgour,Marrakech-Safi,07.041,0.356,0.3577,0.3543,0.3541,0.3238,Random Forest
+07.041.05.19,Tizguine,Marrakech-Safi,07.041,0.316,0.2657,0.3095,0.2999,0.2627,Random Forest
+07.041.05.09,Dar Jamaa,Marrakech-Safi,07.041,0.392,0.284,0.3127,0.2948,0.2937,Random Forest
+07.041.05.17,Sidi Badhaj,Marrakech-Safi,07.041,0.355,0.2784,0.3075,0.3032,0.2808,Random Forest
+07.041.05.15,Oulad Mtaa,Marrakech-Safi,07.041,0.294,0.2826,0.3244,0.3349,0.2891,Random Forest
+07.041.05.11,Lalla Takarkoust,Marrakech-Safi,07.041,0.186,0.2338,0.2238,0.2196,0.2238,Random Forest
+07.041.05.13,Ouazguita,Marrakech-Safi,07.041,0.296,0.3419,0.3288,0.3334,0.327,Random Forest
+07.041.09.05,Ourika,Marrakech-Safi,07.041,0.222,0.2501,0.2428,0.2407,0.2501,Random Forest
+07.041.09.07,Sti Fadma,Marrakech-Safi,07.041,0.295,0.3476,0.3024,0.3157,0.3359,Random Forest
+07.041.09.03,Oukaimden,Marrakech-Safi,07.041,0.314,0.301,0.3409,0.352,0.2672,Random Forest
+07.041.09.13,Aghouatim,Marrakech-Safi,07.041,0.251,0.2633,0.2799,0.2849,0.2579,Random Forest
+07.041.09.01,Moulay Brahim,Marrakech-Safi,07.041,0.284,0.2642,0.3029,0.2873,0.2423,Random Forest
+07.041.09.11,Tameslohte,Marrakech-Safi,07.041,0.179,0.2228,0.2298,0.2326,0.2336,Random Forest
+07.191.01.03,Kelâat Sraghna,Marrakech-Safi,07.191,0.183,0.1817,0.1933,0.1866,0.1964,Random Forest
+07.191.01.05,Laattaouia,Marrakech-Safi,07.191,0.196,0.1882,0.1977,0.1829,0.1815,Random Forest
+07.191.01.07,Sidi Rahal,Marrakech-Safi,07.191,0.188,0.2245,0.2373,0.2381,0.1861,Random Forest
+07.191.01.09,Tamallalt,Marrakech-Safi,07.191,0.181,0.2043,0.211,0.1867,0.1956,Random Forest
+07.191.05.23,Oulad Aarrad,Marrakech-Safi,07.191,0.219,0.2432,0.311,0.2792,0.2512,Random Forest
+07.191.05.05,Choara,Marrakech-Safi,07.191,0.23,0.2507,0.2649,0.2731,0.257,Random Forest
+07.191.05.16,Laattaouia Ech-Chaibia,Marrakech-Safi,07.191,0.216,0.2789,0.3147,0.3017,0.2595,Random Forest
+07.191.05.07,Dzouz,Marrakech-Safi,07.191,0.329,0.2793,0.2699,0.2793,0.2665,Random Forest
+07.191.05.09,Fraita,Marrakech-Safi,07.191,0.28,0.2587,0.2822,0.3038,0.265,Random Forest
+07.191.05.15,Laatamna,Marrakech-Safi,07.191,0.431,0.2639,0.2828,0.2821,0.2559,Random Forest
+07.191.05.21,Ouargui,Marrakech-Safi,07.191,0.272,0.2786,0.2905,0.2865,0.2755,Random Forest
+07.191.05.03,Bouya Omar,Marrakech-Safi,07.191,0.259,0.2792,0.2796,0.2947,0.2887,Random Forest
+07.191.07.31,Zemrane,Marrakech-Safi,07.191,0.287,0.2762,0.2913,0.2793,0.2579,Random Forest
+07.191.07.33,Zemrane Charqia,Marrakech-Safi,07.191,0.232,0.2492,0.2575,0.2668,0.2347,Random Forest
+07.191.07.13,Jouala,Marrakech-Safi,07.191,0.339,0.2875,0.2743,0.2832,0.2564,Random Forest
+07.191.07.11,Jbiel,Marrakech-Safi,07.191,0.353,0.3363,0.3047,0.3177,0.3009,Random Forest
+07.211.01.05,Essaouira,Marrakech-Safi,07.211,0.167,0.1714,0.1769,0.1676,0.1799,Random Forest
+07.211.01.03,El Hanchane,Marrakech-Safi,07.211,0.225,0.2982,0.2974,0.3018,0.1427,Random Forest
+07.211.01.07,Talmest,Marrakech-Safi,07.211,0.294,0.3087,0.2803,0.2812,0.1784,Random Forest
+07.211.01.01,Ait Daoud,Marrakech-Safi,07.211,0.246,0.2721,0.2536,0.258,0.1895,Random Forest
+07.211.01.09,Tamanar,Marrakech-Safi,07.211,0.315,0.3321,0.3234,0.3039,0.1661,Random Forest
+07.211.03.05,Had Dra,Marrakech-Safi,07.211,0.339,0.4023,0.3886,0.3624,0.3861,Random Forest
+07.211.03.49,Takate,Marrakech-Safi,07.211,0.414,0.4402,0.4346,0.4522,0.4098,Random Forest
+07.211.03.31,Ounagha,Marrakech-Safi,07.211,0.302,0.4207,0.3943,0.3851,0.3946,Random Forest
+07.211.03.21,Moulay Bouzarqtoune,Marrakech-Safi,07.211,0.325,0.4357,0.4051,0.4249,0.4273,Random Forest
+07.211.03.03,Aquermoud,Marrakech-Safi,07.211,0.366,0.4255,0.3881,0.3742,0.4123,Random Forest
+07.211.03.41,Sidi Ishaq,Marrakech-Safi,07.211,0.371,0.4661,0.4818,0.4564,0.4787,Random Forest
+07.211.03.37,Sidi Ali El Korati,Marrakech-Safi,07.211,0.494,0.491,0.4989,0.5147,0.5012,Random Forest
+07.211.03.51,Zaouiat Ben Hmida,Marrakech-Safi,07.211,0.383,0.3999,0.4002,0.3993,0.3853,Random Forest
+07.211.03.25,M'khalif,Marrakech-Safi,07.211,0.328,0.3627,0.3472,0.346,0.3452,Random Forest
+07.211.03.33,Sidi Abdeljalil,Marrakech-Safi,07.211,0.403,0.4617,0.4794,0.4891,0.4545,Random Forest
+07.211.03.43,Sidi Laaroussi,Marrakech-Safi,07.211,0.389,0.4528,0.4677,0.4834,0.4481,Random Forest
+07.211.05.37,Sidi Kaouki,Marrakech-Safi,07.211,0.313,0.3661,0.3368,0.3449,0.351,Random Forest
+07.211.05.05,Aguerd,Marrakech-Safi,07.211,0.316,0.3722,0.3583,0.3778,0.323,Random Forest
+07.211.05.35,Sidi H'mad Ou Hamed,Marrakech-Safi,07.211,0.292,0.4242,0.4001,0.3995,0.4189,Random Forest
+07.211.05.49,Tidzi,Marrakech-Safi,07.211,0.24,0.3634,0.3673,0.383,0.3943,Random Forest
+07.211.05.29,Sidi El Jazouli,Marrakech-Safi,07.211,0.404,0.4733,0.4935,0.4704,0.5051,Random Forest
+07.211.05.25,Imi-N'tlit,Marrakech-Safi,07.211,0.451,0.4359,0.3663,0.3837,0.431,Random Forest
+07.211.05.39,Smimou,Marrakech-Safi,07.211,0.327,0.3651,0.3484,0.3323,0.3405,Random Forest
+07.211.05.41,Tafedna,Marrakech-Safi,07.211,0.424,0.4508,0.508,0.4985,0.3955,Random Forest
+07.211.05.27,Sidi Ahmed Essayeh,Marrakech-Safi,07.211,0.26,0.4435,0.4244,0.4247,0.3846,Random Forest
+07.211.05.17,Ida Ou Aazza,Marrakech-Safi,07.211,0.312,0.4493,0.4716,0.4484,0.4001,Random Forest
+07.211.05.07,Ait Aissa Ihahane,Marrakech-Safi,07.211,0.381,0.5071,0.4961,0.4826,0.5196,Random Forest
+07.211.05.23,Imgrade,Marrakech-Safi,07.211,0.431,0.4615,0.484,0.4782,0.4479,Random Forest
+07.211.05.47,Targante,Marrakech-Safi,07.211,0.449,0.4475,0.4746,0.4794,0.3776,Random Forest
+07.211.05.51,Timzguida-Ouftas,Marrakech-Safi,07.211,0.315,0.4277,0.4751,0.4792,0.4051,Random Forest
+07.211.05.33,Sidi Hmad Ou M'barek,Marrakech-Safi,07.211,0.392,0.4382,0.3619,0.3504,0.4219,Random Forest
+07.211.05.21,Ida Ou Kazzou,Marrakech-Safi,07.211,0.508,0.4977,0.4954,0.4947,0.4856,Random Forest
+07.211.05.19,Ida Ou Guelloul,Marrakech-Safi,07.211,0.335,0.45,0.491,0.5032,0.4119,Random Forest
+07.427.01.01,Ben Guerir,Marrakech-Safi,07.427,0.173,0.1817,0.1846,0.1814,0.188,Random Forest
+07.427.01.17,Sidi Bou Othmane,Marrakech-Safi,07.427,0.205,0.2036,0.2116,0.1998,0.2129,Random Forest
+07.427.07.07,Jaafra,Marrakech-Safi,07.427,0.463,0.4604,0.4877,0.4791,0.4666,Random Forest
+07.427.07.15,Sidi Abdellah,Marrakech-Safi,07.427,0.454,0.4444,0.4411,0.4198,0.4331,Random Forest
+07.427.07.25,Skoura Lhadra,Marrakech-Safi,07.427,0.401,0.4625,0.4409,0.4445,0.4493,Random Forest
+07.427.07.19,Sidi Ghanem,Marrakech-Safi,07.427,0.466,0.4848,0.4669,0.4565,0.4826,Random Forest
+07.427.07.21,Sidi Mansour,Marrakech-Safi,07.427,0.494,0.4768,0.4757,0.4813,0.4696,Random Forest
+07.427.07.23,Skhour Rhamna,Marrakech-Safi,07.427,0.34,0.3583,0.3376,0.3365,0.3144,Random Forest
+07.427.07.17,Sidi Ali Labrahla,Marrakech-Safi,07.427,0.46,0.371,0.3556,0.3541,0.362,Random Forest
+07.427.07.13,Oulad Hassoune Hamri,Marrakech-Safi,07.427,0.414,0.4151,0.4331,0.4324,0.4227,Random Forest
+07.427.07.09,Labrikiyne,Marrakech-Safi,07.427,0.397,0.4377,0.4202,0.4074,0.415,Random Forest
+07.427.07.11,Oulad Aamer Tizmarine,Marrakech-Safi,07.427,0.447,0.2917,0.326,0.3274,0.2904,Random Forest
+07.427.07.01,Ait Hammou,Marrakech-Safi,07.427,0.414,0.3832,0.3574,0.3686,0.3493,Random Forest
+07.427.07.05,Bouchane,Marrakech-Safi,07.427,0.377,0.381,0.3523,0.3605,0.3426,Random Forest
+07.427.07.03,Ait Taleb,Marrakech-Safi,07.427,0.441,0.4157,0.3617,0.3598,0.4088,Random Forest
+07.427.09.03,Bourrous,Marrakech-Safi,07.427,0.338,0.3319,0.3617,0.3549,0.3521,Random Forest
+07.427.09.15,Sidi Boubker,Marrakech-Safi,07.427,0.391,0.3511,0.3466,0.3275,0.3205,Random Forest
+07.427.09.06,Jbilate,Marrakech-Safi,07.427,0.436,0.3851,0.3638,0.3646,0.3456,Random Forest
+07.427.09.09,Nzalat Laadam,Marrakech-Safi,07.427,0.251,0.3127,0.2952,0.2721,0.2825,Random Forest
+07.427.09.07,Lamharra,Marrakech-Safi,07.427,0.273,0.2975,0.3242,0.3134,0.2814,Random Forest
+07.427.09.11,Oulad Imloul,Marrakech-Safi,07.427,0.289,0.3527,0.3501,0.3449,0.3344,Random Forest
+07.427.09.01,Akarma,Marrakech-Safi,07.427,0.249,0.3319,0.3615,0.3106,0.3284,Random Forest
+07.427.09.19,Tlauh,Marrakech-Safi,07.427,0.29,0.3057,0.3337,0.3271,0.3063,Random Forest
+07.427.09.05,Jaidate,Marrakech-Safi,07.427,0.336,0.26,0.2896,0.2832,0.2766,Random Forest
+07.427.09.13,Ras Ain Rhamna,Marrakech-Safi,07.427,0.243,0.2888,0.2853,0.2598,0.2829,Random Forest
+07.431.01.03,Safi,Marrakech-Safi,07.431,0.192,0.1631,0.1823,0.1844,0.2058,Random Forest
+07.431.01.09,Jamaat Shaim,Marrakech-Safi,07.431,0.221,0.2195,0.2134,0.2068,0.2159,Random Forest
+07.431.01.11,Sebt Gzoula,Marrakech-Safi,07.431,0.215,0.2573,0.2315,0.2321,0.2273,Random Forest
+07.431.03.09,Lamrasla,Marrakech-Safi,07.431,0.458,0.4366,0.462,0.4611,0.4242,Random Forest
+07.431.03.15,Sidi Ettiji,Marrakech-Safi,07.431,0.514,0.4372,0.4445,0.4133,0.4468,Random Forest
+07.431.03.01,Bouguedra,Marrakech-Safi,07.431,0.473,0.4077,0.3906,0.3749,0.3933,Random Forest
+07.431.03.02,Chahda,Marrakech-Safi,07.431,0.522,0.4317,0.4574,0.4505,0.4359,Random Forest
+07.431.03.07,Lahdar,Marrakech-Safi,07.431,0.532,0.4091,0.4253,0.4113,0.4089,Random Forest
+07.431.03.05,Labkhati,Marrakech-Safi,07.431,0.469,0.3987,0.4087,0.3906,0.4117,Random Forest
+07.431.03.11,Lamsabih,Marrakech-Safi,07.431,0.519,0.4384,0.4529,0.4457,0.426,Random Forest
+07.431.03.03,El Gouraani,Marrakech-Safi,07.431,0.531,0.412,0.4372,0.4193,0.4102,Random Forest
+07.431.03.13,Sidi Aissa,Marrakech-Safi,07.431,0.547,0.4276,0.441,0.4216,0.4344,Random Forest
+07.431.09.09,Moul El Bergui,Marrakech-Safi,07.431,0.506,0.4214,0.4177,0.4178,0.4313,Random Forest
+07.431.09.03,Dar Si Aissa,Marrakech-Safi,07.431,0.429,0.4174,0.4307,0.3987,0.4148,Random Forest
+07.431.09.15,Saadla,Marrakech-Safi,07.431,0.44,0.422,0.448,0.4594,0.4106,Random Forest
+07.431.09.01,Ayir,Marrakech-Safi,07.431,0.389,0.3858,0.3797,0.3814,0.3922,Random Forest
+07.431.09.05,El Beddouza,Marrakech-Safi,07.431,0.401,0.4245,0.42,0.3817,0.4149,Random Forest
+07.431.09.07,Hrara,Marrakech-Safi,07.431,0.426,0.4159,0.4307,0.4092,0.4172,Random Forest
+07.431.07.05,Khatazakane,Marrakech-Safi,07.431,0.431,0.43,0.447,0.4371,0.4131,Random Forest
+07.431.07.13,Ouled Salmane,Marrakech-Safi,07.431,0.485,0.4343,0.4639,0.4513,0.4326,Random Forest
+07.431.07.11,Nagga,Marrakech-Safi,07.431,0.529,0.4257,0.4562,0.4578,0.4313,Random Forest
+07.431.07.07,Laamamra,Marrakech-Safi,07.431,0.527,0.4669,0.4777,0.5068,0.448,Random Forest
+07.431.07.03,El Ghiate,Marrakech-Safi,07.431,0.509,0.4528,0.4509,0.4471,0.4458,Random Forest
+07.431.07.09,Lamaachate,Marrakech-Safi,07.431,0.336,0.4191,0.415,0.3867,0.4216,Random Forest
+07.431.07.01,Atouabet,Marrakech-Safi,07.431,0.388,0.4353,0.4482,0.4327,0.4368,Random Forest
+07.585.01.13,Youssoufia,Marrakech-Safi,07.585,0.2,0.1828,0.1874,0.1899,0.1961,Random Forest
+07.585.01.07,Echemmaia,Marrakech-Safi,07.585,0.218,0.2162,0.2085,0.1911,0.2145,Random Forest
+07.585.05.11,Jnane Bouih,Marrakech-Safi,07.585,0.513,0.4595,0.5065,0.4889,0.4548,Random Forest
+07.585.05.09,Jdour,Marrakech-Safi,07.585,0.51,0.4513,0.4985,0.4883,0.4389,Random Forest
+07.585.05.17,Sidi Chiker,Marrakech-Safi,07.585,0.503,0.4504,0.4876,0.5166,0.4552,Random Forest
+07.585.05.07,Ighoud,Marrakech-Safi,07.585,0.471,0.4456,0.4746,0.4471,0.4499,Random Forest
+07.585.07.03,El Gantour,Marrakech-Safi,07.585,0.389,0.3653,0.3629,0.3491,0.3287,Random Forest
+07.585.07.05,Esbiaat,Marrakech-Safi,07.585,0.508,0.428,0.4858,0.498,0.4078,Random Forest
+07.585.07.15,Ras El Ain,Marrakech-Safi,07.585,0.427,0.4354,0.4629,0.4527,0.4447,Random Forest
+07.585.07.01,Atiamim,Marrakech-Safi,07.585,0.477,0.4322,0.4762,0.4795,0.4038,Random Forest
+07.585.07.13,Lakhoualqa,Marrakech-Safi,07.585,0.368,0.4473,0.4879,0.4747,0.4451,Random Forest
+08.201.01.05,Errachidia,Drâa-Tafilalet,08.201,0.151,0.1503,0.164,0.1644,0.1767,Random Forest
+08.201.01.01,Arfoud,Drâa-Tafilalet,08.201,0.171,0.1711,0.1758,0.1654,0.1975,Random Forest
+08.201.01.09,Goulmima,Drâa-Tafilalet,08.201,0.199,0.2044,0.2076,0.202,0.1993,Random Forest
+08.201.01.11,Jorf,Drâa-Tafilalet,08.201,0.212,0.2106,0.2299,0.2348,0.1739,Random Forest
+08.201.01.13,Moulay Ali Cherif,Drâa-Tafilalet,08.201,0.157,0.1695,0.1769,0.1615,0.187,Random Forest
+08.201.01.03,Boudnib,Drâa-Tafilalet,08.201,0.155,0.1777,0.1892,0.1846,0.2117,Random Forest
+08.201.01.15,Tinejdad,Drâa-Tafilalet,08.201,0.149,0.1803,0.1888,0.1812,0.2145,Random Forest
+08.201.03.07,Es-Sifa,Drâa-Tafilalet,08.201,0.23,0.3355,0.3048,0.3173,0.2941,Random Forest
+08.201.03.03,Aarab Sebbah Ziz,Drâa-Tafilalet,08.201,0.248,0.2655,0.2339,0.2804,0.2633,Random Forest
+08.201.03.01,Aarab Sebbah Gheris,Drâa-Tafilalet,08.201,0.297,0.3065,0.2612,0.267,0.2799,Random Forest
+08.201.03.09,Fezna,Drâa-Tafilalet,08.201,0.198,0.2504,0.2502,0.251,0.2644,Random Forest
+08.201.11.01,Bni M'hamed-Sijelmassa,Drâa-Tafilalet,08.201,0.305,0.3507,0.3266,0.3281,0.3465,Random Forest
+08.201.11.03,Er-Rissani,Drâa-Tafilalet,08.201,0.338,0.4062,0.4046,0.3989,0.3699,Random Forest
+08.201.11.05,Es-Sfalat,Drâa-Tafilalet,08.201,0.309,0.3712,0.3628,0.3756,0.3482,Random Forest
+08.201.11.07,Et-Taous,Drâa-Tafilalet,08.201,0.177,0.2814,0.3081,0.314,0.2539,Random Forest
+08.201.11.09,Sidi Ali,Drâa-Tafilalet,08.201,0.373,0.3557,0.3673,0.3634,0.4576,Random Forest
+08.201.07.01,Aoufous,Drâa-Tafilalet,08.201,0.31,0.2321,0.2646,0.2777,0.2253,Random Forest
+08.201.07.05,Er-Rteb,Drâa-Tafilalet,08.201,0.251,0.2195,0.2254,0.2558,0.2444,Random Forest
+08.201.07.09,Oued Naam,Drâa-Tafilalet,08.201,0.291,0.2823,0.3069,0.3298,0.2651,Random Forest
+08.201.07.03,Chorfa M'daghra,Drâa-Tafilalet,08.201,0.213,0.2208,0.2216,0.2426,0.2452,Random Forest
+08.201.07.07,Lkheng,Drâa-Tafilalet,08.201,0.249,0.2404,0.2327,0.2147,0.2033,Random Forest
+08.201.13.09,Gheris Es-Soufli,Drâa-Tafilalet,08.201,0.264,0.2477,0.2578,0.2617,0.239,Random Forest
+08.201.13.07,Gheris El Ouloui,Drâa-Tafilalet,08.201,0.244,0.2273,0.2298,0.2332,0.23,Random Forest
+08.201.13.13,Tadighoust,Drâa-Tafilalet,08.201,0.351,0.3173,0.3045,0.3166,0.3384,Random Forest
+08.201.13.02,Amellagou,Drâa-Tafilalet,08.201,0.347,0.3805,0.3646,0.3775,0.3347,Random Forest
+08.401.01.07,Ouarzazate,Drâa-Tafilalet,08.401,0.164,0.1409,0.151,0.15,0.1245,Random Forest
+08.401.01.09,Taznakht,Drâa-Tafilalet,08.401,0.251,0.2122,0.2152,0.1928,0.1519,Random Forest
+08.401.03.03,Amerzgane,Drâa-Tafilalet,08.401,0.272,0.2387,0.2571,0.2653,0.2272,Random Forest
+08.401.03.01,Ait Zineb,Drâa-Tafilalet,08.401,0.305,0.2387,0.2436,0.2231,0.2055,Random Forest
+08.401.03.15,Telouet,Drâa-Tafilalet,08.401,0.293,0.2725,0.2701,0.2618,0.2302,Random Forest
+08.401.03.07,Ighrem N'ougdal,Drâa-Tafilalet,08.401,0.275,0.2532,0.2515,0.2431,0.2157,Random Forest
+08.401.03.17,Tidili,Drâa-Tafilalet,08.401,0.276,0.2365,0.2554,0.2711,0.213,Random Forest
+08.401.03.05,Iznaguen,Drâa-Tafilalet,08.401,0.332,0.2805,0.2963,0.3058,0.2232,Random Forest
+08.401.03.11,Ouisselsate,Drâa-Tafilalet,08.401,0.261,0.2467,0.272,0.2761,0.2125,Random Forest
+08.401.03.09,Khouzama,Drâa-Tafilalet,08.401,0.32,0.2963,0.3495,0.3486,0.2962,Random Forest
+08.401.03.13,Siroua,Drâa-Tafilalet,08.401,0.326,0.2657,0.2777,0.2887,0.2095,Random Forest
+08.401.07.09,Tarmigt,Drâa-Tafilalet,08.401,0.177,0.194,0.1813,0.1956,0.1829,Random Forest
+08.401.07.03,Idelsane,Drâa-Tafilalet,08.401,0.215,0.2491,0.2599,0.256,0.2344,Random Forest
+08.401.07.07,Skoura Ahl El Oust,Drâa-Tafilalet,08.401,0.282,0.2423,0.2452,0.2528,0.2162,Random Forest
+08.401.07.11,Toundoute,Drâa-Tafilalet,08.401,0.318,0.2644,0.2751,0.2996,0.2351,Random Forest
+08.401.07.05,Imi-N'oulaoune,Drâa-Tafilalet,08.401,0.276,0.3307,0.3161,0.3144,0.2798,Random Forest
+08.401.07.01,Ghassate,Drâa-Tafilalet,08.401,0.355,0.2699,0.2973,0.2897,0.2345,Random Forest
+08.363.01.03,Midelt,Drâa-Tafilalet,08.363,0.198,0.1839,0.2041,0.211,0.1769,Random Forest
+08.363.01.07,Er-Rich,Drâa-Tafilalet,08.363,0.183,0.1875,0.1797,0.1835,0.1891,Random Forest
+08.363.09.05,Guers Tiaallaline,Drâa-Tafilalet,08.363,0.282,0.298,0.3084,0.2963,0.2726,Random Forest
+08.363.09.09,M'zizel,Drâa-Tafilalet,08.363,0.339,0.2998,0.338,0.3305,0.3091,Random Forest
+08.363.09.11,Sidi Aayad,Drâa-Tafilalet,08.363,0.262,0.3213,0.3234,0.2973,0.2901,Random Forest
+08.363.09.01,En-Nzala,Drâa-Tafilalet,08.363,0.388,0.4229,0.3784,0.3725,0.3631,Random Forest
+08.363.09.13,Zaouiat Sidi Hamza,Drâa-Tafilalet,08.363,0.298,0.4364,0.458,0.4894,0.42,Random Forest
+08.363.09.07,Guir,Drâa-Tafilalet,08.363,0.357,0.3029,0.3424,0.3213,0.2726,Random Forest
+08.363.09.03,Gourrama,Drâa-Tafilalet,08.363,0.3,0.322,0.3174,0.3054,0.2211,Random Forest
+08.363.15.01,Ait Yahya,Drâa-Tafilalet,08.363,0.32,0.4157,0.3869,0.3889,0.3693,Random Forest
+08.363.15.03,Amouguer,Drâa-Tafilalet,08.363,0.328,0.332,0.3059,0.3166,0.3003,Random Forest
+08.363.15.07,Imilchil,Drâa-Tafilalet,08.363,0.478,0.4006,0.3332,0.3685,0.3242,Random Forest
+08.363.15.05,Bou-Azmou,Drâa-Tafilalet,08.363,0.312,0.3011,0.3206,0.2992,0.3021,Random Forest
+08.363.15.09,Outerbat,Drâa-Tafilalet,08.363,0.27,0.371,0.3249,0.3166,0.3525,Random Forest
+08.363.07.19,Mibladen,Drâa-Tafilalet,08.363,0.318,0.3304,0.3574,0.3418,0.3349,Random Forest
+08.363.07.11,Amersid,Drâa-Tafilalet,08.363,0.365,0.4116,0.4213,0.396,0.3837,Random Forest
+08.363.07.09,Ait Izdeg,Drâa-Tafilalet,08.363,0.336,0.3467,0.3308,0.2961,0.2884,Random Forest
+08.363.07.05,Ait Ayach,Drâa-Tafilalet,08.363,0.296,0.2928,0.2961,0.2927,0.265,Random Forest
+08.363.07.07,Ait Ben Yacoub,Drâa-Tafilalet,08.363,0.37,0.3331,0.3111,0.3181,0.3281,Random Forest
+08.363.07.17,Itzer,Drâa-Tafilalet,08.363,0.287,0.2908,0.2949,0.2893,0.2508,Random Forest
+08.363.07.29,Zaida,Drâa-Tafilalet,08.363,0.211,0.295,0.3021,0.2937,0.2507,Random Forest
+08.363.05.23,Tanourdi,Drâa-Tafilalet,08.363,0.494,0.4272,0.3997,0.393,0.3857,Random Forest
+08.363.05.25,Tizi N'ghachou,Drâa-Tafilalet,08.363,0.52,0.4864,0.4907,0.4625,0.4964,Random Forest
+08.363.05.01,Aghbalou,Drâa-Tafilalet,08.363,0.361,0.3451,0.3553,0.3464,0.298,Random Forest
+08.363.05.21,Sidi Yahia Ou Youssef,Drâa-Tafilalet,08.363,0.473,0.3983,0.3455,0.3367,0.3393,Random Forest
+08.577.01.11,Tinghir,Drâa-Tafilalet,08.577,0.209,0.2168,0.2038,0.2126,0.1782,Random Forest
+08.577.01.03,Boumalne-Dades,Drâa-Tafilalet,08.577,0.191,0.2078,0.1997,0.192,0.1993,Random Forest
+08.577.01.05,Kalâat M'gouna,Drâa-Tafilalet,08.577,0.234,0.1978,0.1912,0.1744,0.1921,Random Forest
+08.577.05.07,Ait Sedrate Jebel Soufla,Drâa-Tafilalet,08.577,0.28,0.2845,0.2826,0.2815,0.2927,Random Forest
+08.577.05.05,Ait Sedrate Jbel El Oulia,Drâa-Tafilalet,08.577,0.374,0.2808,0.2928,0.2939,0.2286,Random Forest
+08.577.05.13,Ait Youl,Drâa-Tafilalet,08.577,0.321,0.2639,0.2665,0.2515,0.2384,Random Forest
+08.577.05.17,Ikniouen,Drâa-Tafilalet,08.577,0.352,0.3642,0.3418,0.3627,0.3567,Random Forest
+08.577.05.21,M'semrir,Drâa-Tafilalet,08.577,0.269,0.2751,0.2927,0.2911,0.2786,Random Forest
+08.577.05.29,Tilmi,Drâa-Tafilalet,08.577,0.292,0.2865,0.3066,0.3023,0.2528,Random Forest
+08.577.07.19,Imider,Drâa-Tafilalet,08.577,0.316,0.2721,0.2632,0.296,0.2702,Random Forest
+08.577.07.23,Ouaklim,Drâa-Tafilalet,08.577,0.302,0.2849,0.2959,0.288,0.2738,Random Forest
+08.577.07.31,Toudgha El Oulia,Drâa-Tafilalet,08.577,0.27,0.2117,0.2146,0.1974,0.1931,Random Forest
+08.577.07.27,Taghzoute N'ait Atta,Drâa-Tafilalet,08.577,0.302,0.2651,0.2474,0.2447,0.2265,Random Forest
+08.577.07.01,Ait El Farsi,Drâa-Tafilalet,08.577,0.295,0.3117,0.3376,0.3266,0.2817,Random Forest
+08.577.07.33,Toudgha Essoufla,Drâa-Tafilalet,08.577,0.245,0.2634,0.2536,0.2639,0.3353,Random Forest
+08.577.02.05,Alnif,Drâa-Tafilalet,08.577,0.286,0.2365,0.2342,0.258,0.2335,Random Forest
+08.577.02.21,M'ssici,Drâa-Tafilalet,08.577,0.389,0.3178,0.3271,0.3312,0.2969,Random Forest
+08.577.02.11,H'ssyia,Drâa-Tafilalet,08.577,0.363,0.2703,0.2744,0.2719,0.2721,Random Forest
+08.577.03.01,Ait Hani,Drâa-Tafilalet,08.577,0.355,0.332,0.3141,0.2988,0.2935,Random Forest
+08.577.03.05,Assoul,Drâa-Tafilalet,08.577,0.299,0.3055,0.3065,0.3182,0.2677,Random Forest
+08.587.01.13,Zagora,Drâa-Tafilalet,08.587,0.19,0.1911,0.185,0.1871,0.1884,Random Forest
+08.587.01.01,Agdz,Drâa-Tafilalet,08.587,0.183,0.1927,0.1994,0.1973,0.1954,Random Forest
+08.587.07.13,Bouzeroual,Drâa-Tafilalet,08.587,0.277,0.2735,0.2823,0.2625,0.2723,Random Forest
+08.587.07.45,Tinzouline,Drâa-Tafilalet,08.587,0.263,0.2514,0.2736,0.2629,0.2597,Random Forest
+08.587.07.09,Bleida,Drâa-Tafilalet,08.587,0.427,0.3309,0.3323,0.3302,0.2387,Random Forest
+08.587.07.15,Errouha,Drâa-Tafilalet,08.587,0.219,0.2502,0.3027,0.3151,0.2375,Random Forest
+08.587.07.43,Ternata,Drâa-Tafilalet,08.587,0.333,0.2888,0.287,0.2768,0.2765,Random Forest
+08.587.07.11,Bni Zoli,Drâa-Tafilalet,08.587,0.288,0.282,0.2776,0.2793,0.2563,Random Forest
+08.587.07.29,Taftechna,Drâa-Tafilalet,08.587,0.317,0.289,0.3599,0.3084,0.2838,Random Forest
+08.587.09.35,Tamegroute,Drâa-Tafilalet,08.587,0.278,0.2852,0.2505,0.2702,0.2542,Random Forest
+08.587.09.17,Fezouata,Drâa-Tafilalet,08.587,0.298,0.2625,0.2816,0.2761,0.258,Random Forest
+08.587.09.23,M'hamid El Ghizlane,Drâa-Tafilalet,08.587,0.27,0.35,0.311,0.3209,0.4033,Random Forest
+08.587.09.33,Tagounite,Drâa-Tafilalet,08.587,0.241,0.3123,0.2667,0.276,0.2589,Random Forest
+08.587.09.19,Ktaoua,Drâa-Tafilalet,08.587,0.303,0.3166,0.3212,0.3176,0.2594,Random Forest
+08.587.03.37,Tamezmoute,Drâa-Tafilalet,08.587,0.273,0.2847,0.2993,0.2982,0.2384,Random Forest
+08.587.03.27,Oulad Yahia Lagraire,Drâa-Tafilalet,08.587,0.232,0.29,0.3007,0.2768,0.2842,Random Forest
+08.587.03.03,Afra,Drâa-Tafilalet,08.587,0.279,0.2768,0.3039,0.2874,0.2609,Random Forest
+08.587.03.21,Mezguita,Drâa-Tafilalet,08.587,0.246,0.2473,0.2744,0.2527,0.2348,Random Forest
+08.587.03.39,Tansifte,Drâa-Tafilalet,08.587,0.31,0.281,0.2925,0.2702,0.2236,Random Forest
+08.587.03.01,Afella N'dra,Drâa-Tafilalet,08.587,0.344,0.3252,0.3421,0.3241,0.3465,Random Forest
+09.001.01.01,Agadir,Souss-Massa,09.001,0.146,0.1454,0.1533,0.1498,0.1818,Random Forest
+09.001.05.01,Amskroud,Souss-Massa,09.001,0.217,0.2768,0.3006,0.3083,0.2836,Random Forest
+09.001.05.11,Idmine,Souss-Massa,09.001,0.258,0.3173,0.317,0.3295,0.3556,Random Forest
+09.001.05.09,Drargua,Souss-Massa,09.001,0.171,0.2115,0.2237,0.2052,0.2196,Random Forest
+09.001.07.03,Aourir,Souss-Massa,09.001,0.169,0.2399,0.1854,0.2034,0.2348,Random Forest
+09.001.07.23,Taghazout,Souss-Massa,09.001,0.312,0.364,0.3704,0.3544,0.3567,Random Forest
+09.001.07.05,Aqsri,Souss-Massa,09.001,0.368,0.3234,0.3309,0.328,0.3097,Random Forest
+09.001.07.13,Imouzzer,Souss-Massa,09.001,0.393,0.3607,0.3789,0.3619,0.3631,Random Forest
+09.001.07.29,Tiqqi,Souss-Massa,09.001,0.351,0.3658,0.3411,0.3628,0.384,Random Forest
+09.001.07.21,Tadrart,Souss-Massa,09.001,0.452,0.4131,0.3837,0.3823,0.4125,Random Forest
+09.001.07.07,Aziar,Souss-Massa,09.001,0.568,0.4478,0.4616,0.4778,0.4477,Random Forest
+09.001.07.25,Tamri,Souss-Massa,09.001,0.238,0.3451,0.3569,0.3575,0.3524,Random Forest
+09.001.07.15,Imsouane,Souss-Massa,09.001,0.292,0.4216,0.4451,0.4189,0.4222,Random Forest
+09.273.01.15,Inezgane,Souss-Massa,09.273,0.181,0.171,0.1809,0.1823,0.1827,Random Forest
+09.273.01.05,Ait Melloul,Souss-Massa,09.273,0.165,0.1697,0.1743,0.1696,0.1811,Random Forest
+09.273.01.13,Dcheira El Jihadia,Souss-Massa,09.273,0.157,0.1527,0.1621,0.1554,0.167,Random Forest
+09.273.01.17,Lqliaa,Souss-Massa,09.273,0.206,0.1888,0.2062,0.19,0.1909,Random Forest
+09.273.05.27,Temsia,Souss-Massa,09.273,0.199,0.2086,0.1999,0.1874,0.2239,Random Forest
+09.273.05.19,Oulad Dahou,Souss-Massa,09.273,0.194,0.2413,0.2539,0.2363,0.2351,Random Forest
+09.163.01.03,Ait Baha,Souss-Massa,09.163,0.208,0.2016,0.1993,0.194,0.2009,Random Forest
+09.163.01.11,Biougra,Souss-Massa,09.163,0.147,0.1805,0.1773,0.1667,0.1938,Random Forest
+09.163.03.05,Ait Mzal,Souss-Massa,09.163,0.39,0.4224,0.3958,0.3979,0.4251,Random Forest
+09.163.03.13,Hilala,Souss-Massa,09.163,0.572,0.4697,0.4621,0.4652,0.4571,Random Forest
+09.163.03.37,Tassegdelt,Souss-Massa,09.163,0.419,0.3451,0.3401,0.3366,0.3318,Random Forest
+09.163.03.07,Ait Ouadrim,Souss-Massa,09.163,0.421,0.4447,0.4267,0.4248,0.4356,Random Forest
+09.163.03.25,Sidi Abdallah El Bouchouari,Souss-Massa,09.163,0.464,0.4377,0.3969,0.385,0.4182,Random Forest
+09.163.03.35,Targua-Ntouchka,Souss-Massa,09.163,0.508,0.4943,0.4343,0.4013,0.493,Random Forest
+09.163.03.33,Tanalt,Souss-Massa,09.163,0.382,0.4092,0.393,0.3822,0.3451,Random Forest
+09.163.03.09,Aouguenz,Souss-Massa,09.163,0.472,0.4545,0.3955,0.397,0.4378,Random Forest
+09.163.03.15,Ida-Ougnidif,Souss-Massa,09.163,0.358,0.3286,0.3289,0.3185,0.3376,Random Forest
+09.163.03.39,Tizi Ntakoucht,Souss-Massa,09.163,0.428,0.4613,0.4146,0.4374,0.5128,Random Forest
+09.163.07.17,Imi-Mqourn,Souss-Massa,09.163,0.27,0.2956,0.3039,0.3166,0.3187,Random Forest
+09.163.07.29,Sidi Boushab,Souss-Massa,09.163,0.287,0.287,0.3001,0.2875,0.2899,Random Forest
+09.163.07.23,Oued Essafa,Souss-Massa,09.163,0.22,0.2164,0.2478,0.2225,0.2392,Random Forest
+09.163.05.11,Belfaâ,Souss-Massa,09.163,0.27,0.2252,0.2323,0.2272,0.2279,Random Forest
+09.163.05.19,Inchaden,Souss-Massa,09.163,0.286,0.215,0.2275,0.2254,0.2182,Random Forest
+09.163.05.21,Massa,Souss-Massa,09.163,0.289,0.205,0.2276,0.2207,0.2228,Random Forest
+09.163.05.31,Sidi Ouassay,Souss-Massa,09.163,0.299,0.2238,0.2228,0.2086,0.2462,Random Forest
+09.163.05.03,Ait Milk,Souss-Massa,09.163,0.328,0.3362,0.3031,0.3231,0.3268,Random Forest
+09.541.01.13,Taroudannt,Souss-Massa,09.541,0.181,0.1652,0.1747,0.1795,0.1745,Random Forest
+09.541.01.09,Oulad Teima,Souss-Massa,09.541,0.188,0.1795,0.1987,0.1906,0.1866,Random Forest
+09.541.01.05,Irherm,Souss-Massa,09.541,0.276,0.3181,0.2907,0.2912,0.3268,Random Forest
+09.541.01.03,El Guerdane,Souss-Massa,09.541,0.203,0.189,0.1963,0.1922,0.1933,Random Forest
+09.541.01.01,Ait Iaaza,Souss-Massa,09.541,0.187,0.194,0.1858,0.1731,0.1958,Random Forest
+09.541.01.07,Oulad Berhil,Souss-Massa,09.541,0.18,0.2091,0.2379,0.2183,0.2305,Random Forest
+09.541.01.11,Taliouine,Souss-Massa,09.541,0.273,0.2011,0.2191,0.2175,0.2124,Random Forest
+09.541.01.02,Aoulouz,Souss-Massa,09.541,0.22,0.2714,0.264,0.2605,0.2668,Random Forest
+09.541.03.19,Sidi Mzal,Souss-Massa,09.541,0.261,0.4123,0.3644,0.3762,0.3801,Random Forest
+09.541.03.03,Ait Abdallah,Souss-Massa,09.541,0.307,0.3473,0.3328,0.3375,0.3197,Random Forest
+09.541.03.29,Toufelaazt,Souss-Massa,09.541,0.586,0.4838,0.4701,0.4837,0.4484,Random Forest
+09.541.03.21,Tabia,Souss-Massa,09.541,0.556,0.4891,0.4612,0.4332,0.4324,Random Forest
+09.541.03.31,Toumliline,Souss-Massa,09.541,0.346,0.401,0.3336,0.3461,0.3251,Random Forest
+09.541.03.09,Imaouen,Souss-Massa,09.541,0.306,0.4017,0.3552,0.3983,0.393,Random Forest
+09.541.03.25,Tindine,Souss-Massa,09.541,0.459,0.569,0.4655,0.444,0.4617,Random Forest
+09.541.03.17,Sidi Boaal,Souss-Massa,09.541,0.291,0.3993,0.3549,0.3509,0.3991,Random Forest
+09.541.03.05,Amalou,Souss-Massa,09.541,0.478,0.4868,0.5002,0.499,0.4605,Random Forest
+09.541.03.23,Tataoute,Souss-Massa,09.541,0.328,0.4492,0.3958,0.4234,0.429,Random Forest
+09.541.03.07,Azaghar N'irs,Souss-Massa,09.541,0.443,0.3473,0.3857,0.3873,0.369,Random Forest
+09.541.03.01,Adar,Souss-Massa,09.541,0.347,0.4031,0.3602,0.3713,0.3784,Random Forest
+09.541.03.11,Imi N'tayart,Souss-Massa,09.541,0.347,0.4462,0.3756,0.3978,0.3576,Random Forest
+09.541.03.27,Tisfane,Souss-Massa,09.541,0.34,0.4162,0.3351,0.3644,0.3934,Random Forest
+09.541.03.13,Nihit,Souss-Massa,09.541,0.365,0.4332,0.3596,0.4121,0.4972,Random Forest
+09.541.03.15,Oualqadi,Souss-Massa,09.541,0.242,0.4277,0.3672,0.3778,0.466,Random Forest
+09.541.05.27,Sidi Boumoussa,Souss-Massa,09.541,0.219,0.2161,0.228,0.2254,0.2291,Random Forest
+09.541.05.01,Ahl Ramel,Souss-Massa,09.541,0.205,0.2513,0.279,0.2726,0.2867,Random Forest
+09.541.05.25,Sidi Ahmed Ou Amar,Souss-Massa,09.541,0.204,0.2182,0.2302,0.2266,0.2336,Random Forest
+09.541.05.17,Lagfifat,Souss-Massa,09.541,0.217,0.2493,0.2539,0.2578,0.2577,Random Forest
+09.541.05.11,El Koudia El Beida,Souss-Massa,09.541,0.214,0.217,0.2214,0.2076,0.2458,Random Forest
+09.541.05.19,Lakhnafif,Souss-Massa,09.541,0.165,0.2261,0.248,0.2404,0.2548,Random Forest
+09.541.05.21,Lamhadi,Souss-Massa,09.541,0.174,0.2331,0.2579,0.2489,0.2655,Random Forest
+09.541.05.23,Machraa El Ain,Souss-Massa,09.541,0.18,0.2128,0.222,0.2219,0.2365,Random Forest
+09.541.05.05,Assads,Souss-Massa,09.541,0.434,0.453,0.4637,0.4562,0.4516,Random Forest
+09.541.05.33,Tidsi-Nissendalene,Souss-Massa,09.541,0.388,0.3845,0.3507,0.3485,0.3444,Random Forest
+09.541.09.55,Tamaloukte,Souss-Massa,09.541,0.286,0.3207,0.3399,0.3285,0.2975,Random Forest
+09.541.09.27,Imoulass,Souss-Massa,09.541,0.273,0.4086,0.3883,0.3863,0.3739,Random Forest
+09.541.09.51,Tafraouten,Souss-Massa,09.541,0.351,0.4395,0.4123,0.4112,0.4111,Random Forest
+09.541.09.05,Ait Makhlouf,Souss-Massa,09.541,0.271,0.3669,0.354,0.3546,0.325,Random Forest
+09.541.09.45,Sidi Dahmane,Souss-Massa,09.541,0.263,0.2209,0.2226,0.2023,0.2467,Random Forest
+09.541.09.15,Freija,Souss-Massa,09.541,0.3,0.2534,0.2622,0.2444,0.266,Random Forest
+09.541.09.63,Tiout,Souss-Massa,09.541,0.284,0.2956,0.3172,0.3119,0.3104,Random Forest
+09.541.09.41,Sidi Ahmed Ou Abdallah,Souss-Massa,09.541,0.427,0.4346,0.3918,0.4086,0.3884,Random Forest
+09.541.09.03,Ait Igas,Souss-Massa,09.541,0.24,0.2507,0.2703,0.2717,0.2628,Random Forest
+09.541.09.57,Tazemmourt,Souss-Massa,09.541,0.224,0.2802,0.3348,0.3138,0.3001,Random Forest
+09.541.09.11,Bounrar,Souss-Massa,09.541,0.457,0.4805,0.485,0.4688,0.454,Random Forest
+09.541.09.43,Sidi Borja,Souss-Massa,09.541,0.24,0.2404,0.254,0.2651,0.2489,Random Forest
+09.541.04.25,Igoudar Mnabha,Souss-Massa,09.541,0.299,0.2508,0.2543,0.2156,0.2446,Random Forest
+09.541.04.61,Tinzart,Souss-Massa,09.541,0.231,0.2758,0.2795,0.2784,0.2702,Random Forest
+09.541.04.29,Lamhara,Souss-Massa,09.541,0.237,0.2559,0.2728,0.271,0.2796,Random Forest
+09.541.04.23,Igli,Souss-Massa,09.541,0.28,0.2564,0.2711,0.2553,0.2873,Random Forest
+09.541.04.33,Oulad Aissa,Souss-Massa,09.541,0.204,0.2198,0.2432,0.2217,0.2417,Random Forest
+09.541.04.17,Ida Ou Gailal,Souss-Massa,09.541,0.347,0.324,0.364,0.3847,0.3221,Random Forest
+09.541.04.39,Sidi Abdellah Ou Said,Souss-Massa,09.541,0.517,0.4945,0.4481,0.4565,0.4559,Random Forest
+09.541.04.53,Talgjount,Souss-Massa,09.541,0.372,0.3606,0.3521,0.3308,0.3086,Random Forest
+09.541.04.67,Tizi N'test,Souss-Massa,09.541,0.512,0.455,0.4246,0.3898,0.4185,Random Forest
+09.541.04.35,Ouneine,Souss-Massa,09.541,0.4,0.4142,0.3496,0.3348,0.4429,Random Forest
+09.541.04.49,Tafingoult,Souss-Massa,09.541,0.386,0.2882,0.2954,0.3206,0.3103,Random Forest
+09.541.04.47,Sidi Ouaaziz,Souss-Massa,09.541,0.316,0.3104,0.3307,0.3194,0.2803,Random Forest
+09.541.04.59,Tigouga,Souss-Massa,09.541,0.447,0.4651,0.4528,0.4504,0.4584,Random Forest
+09.541.04.21,Ida-Ougoummad,Souss-Massa,09.541,0.303,0.3096,0.3594,0.3543,0.313,Random Forest
+09.541.04.13,El Faid,Souss-Massa,09.541,0.306,0.3381,0.3118,0.3267,0.3077,Random Forest
+09.541.04.09,Arazane,Souss-Massa,09.541,0.306,0.2826,0.3064,0.2887,0.284,Random Forest
+09.541.04.69,Toughmart,Souss-Massa,09.541,0.332,0.4468,0.379,0.3919,0.3954,Random Forest
+09.541.07.65,Tisrasse,Souss-Massa,09.541,0.321,0.373,0.3543,0.3646,0.3374,Random Forest
+09.541.07.37,Ouzioua,Souss-Massa,09.541,0.307,0.3144,0.3281,0.3167,0.3004,Random Forest
+09.541.07.23,Toubkal,Souss-Massa,09.541,0.363,0.3124,0.33,0.3121,0.3338,Random Forest
+09.541.07.03,Ahl Tifnoute,Souss-Massa,09.541,0.347,0.401,0.3818,0.4013,0.3906,Random Forest
+09.541.07.13,Iguidi,Souss-Massa,09.541,0.268,0.3914,0.376,0.3566,0.3866,Random Forest
+09.541.07.17,Taouyalte,Souss-Massa,09.541,0.314,0.4339,0.4094,0.3922,0.4028,Random Forest
+09.541.07.05,Askaouen,Souss-Massa,09.541,0.29,0.4113,0.4045,0.381,0.3961,Random Forest
+09.541.07.19,Tassousfi,Souss-Massa,09.541,0.326,0.3528,0.352,0.3472,0.352,Random Forest
+09.541.07.15,Sidi Hsaine,Souss-Massa,09.541,0.207,0.284,0.326,0.3173,0.2884,Random Forest
+09.541.07.07,Assaisse,Souss-Massa,09.541,0.301,0.3023,0.358,0.3402,0.3364,Random Forest
+09.541.07.01,Agadir Melloul,Souss-Massa,09.541,0.344,0.3439,0.3345,0.3466,0.3212,Random Forest
+09.541.07.09,Assaki,Souss-Massa,09.541,0.324,0.3347,0.3259,0.3078,0.318,Random Forest
+09.541.07.25,Zagmouzen,Souss-Massa,09.541,0.284,0.3621,0.3371,0.3608,0.323,Random Forest
+09.541.07.21,Tizgzaouine,Souss-Massa,09.541,0.33,0.3525,0.3427,0.3515,0.3431,Random Forest
+09.541.07.11,Azrar,Souss-Massa,09.541,0.274,0.354,0.3895,0.4103,0.3522,Random Forest
+09.581.01.07,Tiznit,Souss-Massa,09.581,0.151,0.1556,0.1672,0.1629,0.1672,Random Forest
+09.581.01.05,Tafraout,Souss-Massa,09.581,0.168,0.1856,0.197,0.1852,0.1846,Random Forest
+09.581.09.05,Ammelne,Souss-Massa,09.581,0.345,0.3546,0.3085,0.2783,0.3132,Random Forest
+09.581.09.09,Tarsouat,Souss-Massa,09.581,0.445,0.3599,0.3498,0.3461,0.3774,Random Forest
+09.581.09.11,Tassrirt,Souss-Massa,09.581,0.417,0.383,0.3525,0.3647,0.4081,Random Forest
+09.581.09.01,Afella Ighir,Souss-Massa,09.581,0.347,0.3179,0.3148,0.2943,0.2972,Random Forest
+09.581.09.07,Irigh N'tahala,Souss-Massa,09.581,0.409,0.4099,0.3897,0.3711,0.3712,Random Forest
+09.581.09.03,Ait Ouafqa,Souss-Massa,09.581,0.344,0.3635,0.3536,0.3461,0.4305,Random Forest
+09.581.03.17,Tnine Aday,Souss-Massa,09.581,0.409,0.3622,0.3465,0.3606,0.3358,Random Forest
+09.581.03.11,Tafraout El Mouloud,Souss-Massa,09.581,0.4,0.4709,0.4041,0.4241,0.5137,Random Forest
+09.581.03.03,Anzi,Souss-Massa,09.581,0.332,0.3863,0.3805,0.3832,0.3803,Random Forest
+09.581.03.13,Tighmi,Souss-Massa,09.581,0.276,0.3378,0.3651,0.3326,0.3424,Random Forest
+09.581.03.01,Ait Issafen,Souss-Massa,09.581,0.282,0.4551,0.3947,0.3912,0.4438,Random Forest
+09.581.03.05,Arbaa Ait Ahmed,Souss-Massa,09.581,0.442,0.4972,0.4269,0.4011,0.447,Random Forest
+09.581.03.15,Tizoughrane,Souss-Massa,09.581,0.389,0.4301,0.3769,0.3566,0.4168,Random Forest
+09.581.03.07,Ida Ou Gougmar,Souss-Massa,09.581,0.337,0.3752,0.3681,0.3708,0.3971,Random Forest
+09.581.03.09,Sidi Ahmed Ou Moussa,Souss-Massa,09.581,0.348,0.3352,0.3544,0.3311,0.2706,Random Forest
+09.581.11.01,Arbaa Rasmouka,Souss-Massa,09.581,0.303,0.317,0.3281,0.3225,0.3126,Random Forest
+09.581.11.07,El Maader El Kabir,Souss-Massa,09.581,0.386,0.3353,0.2979,0.2961,0.3267,Random Forest
+09.581.11.11,Reggada,Souss-Massa,09.581,0.295,0.2438,0.2449,0.2399,0.2615,Random Forest
+09.581.11.09,Ouijjane,Souss-Massa,09.581,0.277,0.2937,0.3337,0.3349,0.3257,Random Forest
+09.581.11.13,Sidi Bouabdelli,Souss-Massa,09.581,0.399,0.4293,0.4101,0.4155,0.4056,Random Forest
+09.581.11.05,Bounaamane,Souss-Massa,09.581,0.337,0.3276,0.3201,0.2991,0.3367,Random Forest
+09.581.11.15,Tnine Aglou,Souss-Massa,09.581,0.289,0.3133,0.2768,0.2975,0.3076,Random Forest
+09.581.11.03,Arbaa Sahel,Souss-Massa,09.581,0.326,0.3953,0.37,0.3806,0.4159,Random Forest
+09.551.01.07,Tata,Souss-Massa,09.551,0.178,0.1699,0.1764,0.1797,0.1697,Random Forest
+09.551.01.01,Akka,Souss-Massa,09.551,0.287,0.1988,0.2182,0.251,0.1709,Random Forest
+09.551.01.03,Fam El Hisn,Souss-Massa,09.551,0.245,0.1946,0.2153,0.2157,0.188,Random Forest
+09.551.01.05,Foum Zguid,Souss-Massa,09.551,0.268,0.1997,0.2274,0.2174,0.1849,Random Forest
+09.551.03.01,Ait Ouabelli,Souss-Massa,09.551,0.342,0.2673,0.2934,0.3345,0.2817,Random Forest
+09.551.03.07,Tizounine,Souss-Massa,09.551,0.335,0.2806,0.2833,0.2952,0.3291,Random Forest
+09.551.03.03,Kasbat Sidi Abdellah Ben M'barek,Souss-Massa,09.551,0.384,0.3017,0.3161,0.2894,0.3235,Random Forest
+09.551.03.05,Tamanarte,Souss-Massa,09.551,0.355,0.3022,0.3571,0.383,0.3376,Random Forest
+09.551.07.05,Oum El Guerdane,Souss-Massa,09.551,0.289,0.2562,0.2604,0.2829,0.2941,Random Forest
+09.551.07.01,Adis,Souss-Massa,09.551,0.257,0.232,0.2517,0.2479,0.2737,Random Forest
+09.551.07.09,Tigzmerte,Souss-Massa,09.551,0.282,0.2741,0.2894,0.3286,0.3016,Random Forest
+09.551.07.07,Tagmout,Souss-Massa,09.551,0.387,0.2834,0.3321,0.3124,0.3488,Random Forest
+09.551.07.11,Tizaghte,Souss-Massa,09.551,0.383,0.3818,0.334,0.3466,0.3528,Random Forest
+09.551.07.03,Issafen,Souss-Massa,09.551,0.316,0.3626,0.3476,0.3552,0.3481,Random Forest
+09.551.05.01,Aguinane,Souss-Massa,09.551,0.423,0.2942,0.3446,0.3461,0.3166,Random Forest
+09.551.05.07,Ibn Yacoub,Souss-Massa,09.551,0.346,0.299,0.3349,0.3238,0.3845,Random Forest
+09.551.05.03,Akka-Ighane,Souss-Massa,09.551,0.353,0.2637,0.2958,0.3008,0.3276,Random Forest
+09.551.05.11,Tlite,Souss-Massa,09.551,0.252,0.3208,0.3608,0.375,0.3105,Random Forest
+09.551.05.05,Allougoum,Souss-Massa,09.551,0.361,0.3065,0.3307,0.3368,0.2569,Random Forest
+09.551.05.09,Tissint,Souss-Massa,09.551,0.284,0.2643,0.291,0.2875,0.3219,Random Forest
+10.261.01.03,Guelmim,Guelmim-Oued Noun,10.261,0.184,0.1715,0.1875,0.186,0.1613,Random Forest
+10.261.01.01,Bouizakarne,Guelmim-Oued Noun,10.261,0.166,0.1732,0.1887,0.1759,0.2038,Random Forest
+10.261.03.09,Tagante,Guelmim-Oued Noun,10.261,0.286,0.2684,0.2677,0.2682,0.2562,Random Forest
+10.261.03.03,Ait Boufoulen,Guelmim-Oued Noun,10.261,0.378,0.4162,0.4064,0.4255,0.3629,Random Forest
+10.261.03.07,Ifrane Atlas Saghir,Guelmim-Oued Noun,10.261,0.314,0.2331,0.2584,0.2704,0.2148,Random Forest
+10.261.03.13,Timoulay,Guelmim-Oued Noun,10.261,0.255,0.238,0.2668,0.2778,0.2101,Random Forest
+10.261.03.11,Taghjijt,Guelmim-Oued Noun,10.261,0.338,0.2704,0.3148,0.3199,0.2432,Random Forest
+10.261.03.05,Amtdi,Guelmim-Oued Noun,10.261,0.389,0.2913,0.3464,0.3633,0.2884,Random Forest
+10.261.03.01,Aday,Guelmim-Oued Noun,10.261,0.352,0.2751,0.3117,0.3268,0.2704,Random Forest
+10.261.05.03,Aferkat,Guelmim-Oued Noun,10.261,0.531,0.4138,0.4103,0.4425,0.4784,Random Forest
+10.261.05.05,Asrir,Guelmim-Oued Noun,10.261,0.357,0.3091,0.2731,0.2992,0.4026,Random Forest
+10.261.05.21,Tiglit,Guelmim-Oued Noun,10.261,0.396,0.467,0.495,0.5281,0.5462,Random Forest
+10.261.05.09,Fask,Guelmim-Oued Noun,10.261,0.322,0.2773,0.2974,0.317,0.3197,Random Forest
+10.261.07.07,Echatea El Abied,Guelmim-Oued Noun,10.261,0.336,0.4969,0.5126,0.5542,0.5353,Random Forest
+10.261.07.11,Labyar,Guelmim-Oued Noun,10.261,0.275,0.3459,0.3219,0.3687,0.4269,Random Forest
+10.261.07.15,Rass Oumlil,Guelmim-Oued Noun,10.261,0.453,0.4578,0.4836,0.52,0.5785,Random Forest
+10.261.07.13,Laqsabi Tagoust,Guelmim-Oued Noun,10.261,0.339,0.3042,0.2928,0.3322,0.3534,Random Forest
+10.261.07.19,Targa Wassay,Guelmim-Oued Noun,10.261,0.2,0.3091,0.2919,0.3068,0.3526,Random Forest
+10.261.07.17,Taliouine Assaka,Guelmim-Oued Noun,10.261,0.284,0.2894,0.2745,0.3163,0.3907,Random Forest
+10.261.07.01,Abaynou,Guelmim-Oued Noun,10.261,0.256,0.3007,0.2963,0.2864,0.3224,Random Forest
+10.071.01.01,Assa,Guelmim-Oued Noun,10.071,0.224,0.2107,0.2353,0.2357,0.2274,Random Forest
+10.071.01.03,Zag,Guelmim-Oued Noun,10.071,0.199,0.1877,0.1985,0.1856,0.1957,Random Forest
+10.071.03.01,Aouint Lahna,Guelmim-Oued Noun,10.071,0.258,0.3563,0.3697,0.4301,0.4439,Random Forest
+10.071.03.03,Aouint Yghomane,Guelmim-Oued Noun,10.071,0.455,0.3502,0.3392,0.3912,0.4702,Random Forest
+10.071.03.05,Touizgui,Guelmim-Oued Noun,10.071,0.577,0.4439,0.4291,0.4693,0.3501,Random Forest
+10.071.05.03,Labouirat,Guelmim-Oued Noun,10.071,0.433,0.4426,0.3741,0.4285,0.5036,Random Forest
+10.071.05.01,Al Mahbass,Guelmim-Oued Noun,10.071,0.423,0.4897,0.4743,0.4787,0.5379,Random Forest
+10.521.01.01,Tan-Tan,Guelmim-Oued Noun,10.521,0.185,0.181,0.1861,0.1832,0.1919,Random Forest
+10.521.01.03,El Ouatia,Guelmim-Oued Noun,10.521,0.164,0.1787,0.1608,0.1346,0.1219,Random Forest
+10.521.05.03,Ben Khlil,Guelmim-Oued Noun,10.521,0.396,0.3919,0.4449,0.3969,0.3061,Random Forest
+10.521.05.05,Chbika,Guelmim-Oued Noun,10.521,0.511,0.4731,0.4739,0.4755,0.4916,Random Forest
+10.521.05.01,Abteh,Guelmim-Oued Noun,10.521,0.342,0.3829,0.3973,0.414,0.3637,Random Forest
+10.521.03.01,Msied,Guelmim-Oued Noun,10.521,0.579,0.4976,0.4958,0.5405,0.4879,Random Forest
+10.521.03.03,Tilemzoun,Guelmim-Oued Noun,10.521,0.282,0.3841,0.3828,0.3802,0.2739,Random Forest
+10.473.01.03,Sidi Ifni,Guelmim-Oued Noun,10.473,0.178,0.1846,0.2054,0.2148,0.2021,Random Forest
+10.473.01.01,Lakhsas,Guelmim-Oued Noun,10.473,0.212,0.2307,0.2395,0.2416,0.2366,Random Forest
+10.473.05.05,Mesti,Guelmim-Oued Noun,10.473,0.385,0.3741,0.3537,0.3536,0.3598,Random Forest
+10.473.05.03,Imi-N'fast,Guelmim-Oued Noun,10.473,0.43,0.453,0.419,0.4119,0.4097,Random Forest
+10.473.05.09,Sbouya,Guelmim-Oued Noun,10.473,0.575,0.451,0.4617,0.4849,0.4286,Random Forest
+10.473.05.15,Tnine Amellou,Guelmim-Oued Noun,10.473,0.479,0.3942,0.3797,0.4063,0.3814,Random Forest
+10.473.05.11,Tangarfa,Guelmim-Oued Noun,10.473,0.312,0.3782,0.3823,0.3837,0.3735,Random Forest
+10.473.05.01,Arbaa Ait Abdellah,Guelmim-Oued Noun,10.473,0.473,0.4081,0.4293,0.419,0.4292,Random Forest
+10.473.05.13,Tioughza,Guelmim-Oued Noun,10.473,0.432,0.3922,0.3582,0.3604,0.3745,Random Forest
+10.473.07.15,Sidi M'bark,Guelmim-Oued Noun,10.473,0.554,0.3353,0.3334,0.3399,0.3086,Random Forest
+10.473.07.13,Sidi H'saine Ou Ali,Guelmim-Oued Noun,10.473,0.39,0.304,0.3181,0.3406,0.2972,Random Forest
+10.473.07.01,Ait Erkha,Guelmim-Oued Noun,10.473,0.423,0.3496,0.3545,0.3854,0.3516,Random Forest
+10.473.07.11,Sidi Abdellah Ou Belaid,Guelmim-Oued Noun,10.473,0.464,0.4483,0.4435,0.4557,0.4202,Random Forest
+10.473.07.17,Tighirt,Guelmim-Oued Noun,10.473,0.331,0.3234,0.3215,0.3527,0.3118,Random Forest
+10.473.07.09,Sebt Ennabour,Guelmim-Oued Noun,10.473,0.411,0.4247,0.4305,0.4259,0.4035,Random Forest
+10.473.07.05,Boutrouch,Guelmim-Oued Noun,10.473,0.396,0.347,0.3523,0.362,0.3663,Random Forest
+10.473.07.07,Ibdar,Guelmim-Oued Noun,10.473,0.371,0.3411,0.3481,0.3693,0.3251,Random Forest
+10.473.07.03,Anfeg,Guelmim-Oued Noun,10.473,0.434,0.3927,0.3573,0.3609,0.3885,Random Forest
+11.321.01.03,Laâyoune,Laâyoune-Sakia El Hamra,11.321,0.167,0.1765,0.1714,0.1727,0.1968,Random Forest
+11.321.01.01,El Marsa,Laâyoune-Sakia El Hamra,11.321,0.143,0.1913,0.1676,0.1756,0.1562,Random Forest
+11.321.03.01,Boukraa,Laâyoune-Sakia El Hamra,11.321,0.361,0.4178,0.4349,0.3974,0.4328,Random Forest
+11.321.03.03,Dcheira,Laâyoune-Sakia El Hamra,11.321,0.416,0.4576,0.4602,0.4375,0.449,Random Forest
+11.321.03.05,Foum El Oued,Laâyoune-Sakia El Hamra,11.321,0.211,0.3076,0.2326,0.2238,0.3016,Random Forest
+11.121.01.01,Boujdour,Laâyoune-Sakia El Hamra,11.121,0.17,0.2108,0.1894,0.1914,0.1898,Random Forest
+11.121.03.05,Lamssid,Laâyoune-Sakia El Hamra,11.121,0.544,0.3897,0.4483,0.373,0.4115,Random Forest
+11.121.03.01,Gueltat Zemmour,Laâyoune-Sakia El Hamra,11.121,0.521,0.3675,0.3455,0.3624,0.4029,Random Forest
+11.121.03.03,Jraifia,Laâyoune-Sakia El Hamra,11.121,0.472,0.4005,0.4087,0.3748,0.4284,Random Forest
+11.537.01.05,Tarfaya,Laâyoune-Sakia El Hamra,11.537,0.159,0.1833,0.1852,0.1644,0.177,Random Forest
+11.537.03.03,Daoura,Laâyoune-Sakia El Hamra,11.537,0.337,0.377,0.3036,0.3067,0.324,Random Forest
+11.537.03.05,El Hagounia,Laâyoune-Sakia El Hamra,11.537,0.56,0.4428,0.3911,0.3853,0.4705,Random Forest
+11.537.05.01,Akhfennir,Laâyoune-Sakia El Hamra,11.537,0.168,0.2515,0.2017,0.2019,0.1968,Random Forest
+11.537.05.07,Tah,Laâyoune-Sakia El Hamra,11.537,0.449,0.3578,0.4103,0.4099,0.3688,Random Forest
+11.221.01.01,Es-Semara,Laâyoune-Sakia El Hamra,11.221,0.199,0.2062,0.1761,0.1757,0.1447,Random Forest
+11.221.03.05,Jdiriya,Laâyoune-Sakia El Hamra,11.221,0.47,0.4392,0.4615,0.4641,0.3437,Random Forest
+11.221.03.07,Sidi Ahmed Laaroussi,Laâyoune-Sakia El Hamra,11.221,0.379,0.4146,0.4389,0.4494,0.3364,Random Forest
+11.221.03.01,Amgala,Laâyoune-Sakia El Hamra,11.221,0.337,0.4515,0.4517,0.5468,0.4581,Random Forest
+11.221.03.03,Haouza,Laâyoune-Sakia El Hamra,11.221,0.448,0.4563,0.4534,0.4548,0.425,Random Forest
+11.221.03.09,Tifariti,Laâyoune-Sakia El Hamra,11.221,0.487,0.3787,0.4408,0.3846,0.4827,Random Forest
+12.391.01.01,Dakhla,Dakhla-Oued Ed-Dahab,12.391,0.141,0.1529,0.1613,0.1532,0.1699,Random Forest
+12.391.09.01,El Argoub,Dakhla-Oued Ed-Dahab,12.391,0.364,0.356,0.4478,0.4722,0.4679,Random Forest
+12.391.09.03,Imlili,Dakhla-Oued Ed-Dahab,12.391,0.382,0.4292,0.459,0.4536,0.6198,Random Forest
+12.391.05.01,Bir Anzarane,Dakhla-Oued Ed-Dahab,12.391,0.42,0.4078,0.4446,0.4536,0.6068,Random Forest
+12.391.05.03,Gleibat El Foula,Dakhla-Oued Ed-Dahab,12.391,0.571,0.4935,0.4512,0.454,0.5552,Random Forest
+12.391.05.07,Oum Dreyga,Dakhla-Oued Ed-Dahab,12.391,0.378,0.3534,0.4475,0.4585,0.5506,Random Forest
+12.066.05.03,Bir Gandouz,Dakhla-Oued Ed-Dahab,12.066,0.212,0.2542,0.1882,0.2152,0.2542,Random Forest
+12.066.03.05,Aousserd,Dakhla-Oued Ed-Dahab,12.066,0.341,0.3125,0.3115,0.2939,0.3898,Random Forest
+12.066.03.07,Tichla,Dakhla-Oued Ed-Dahab,12.066,0.504,0.3637,0.4342,0.379,0.4057,Random Forest

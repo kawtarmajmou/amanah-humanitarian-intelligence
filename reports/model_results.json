@@ -1,0 +1,29 @@
+{
+  "communes": 1286,
+  "validation": "GroupKFold by province (spatial)",
+  "target": "2024 vulnerability index from HCP RGPH 2024",
+  "inputs": "2014 HCP indicators + 2000-2023 regional climate sequences",
+  "results": {
+    "Ridge (linear baseline)": {
+      "MAE": 0.0443,
+      "RMSE": 0.0584,
+      "R2": 0.7078
+    },
+    "Random Forest": {
+      "MAE": 0.0412,
+      "RMSE": 0.0551,
+      "R2": 0.7394
+    },
+    "XGBoost": {
+      "MAE": 0.0415,
+      "RMSE": 0.0557,
+      "R2": 0.7334
+    },
+    "LSTM (temporal experiment)": {
+      "MAE": 0.0476,
+      "RMSE": 0.0627,
+      "R2": 0.6625
+    }
+  },
+  "best_model_by_MAE": "Random Forest"
+}

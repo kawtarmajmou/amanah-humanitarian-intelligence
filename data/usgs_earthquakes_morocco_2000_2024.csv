@@ -1,0 +1,344 @@
+time_ms,place,magnitude,longitude,latitude,depth_km
+1733097518105,"214 km NNE of São Jorge, Portugal",4.4,-16.3328,34.6943,10
+1728982900391,"22 km SE of Aïn Leuh, Morocco",4.5,-5.142,33.1723,10
+1723589497616,"37 km NE of Al Hoceïma, Morocco",4.1,-3.6174,35.4614,10
+1716770424609,"49 km NE of Al Hoceïma, Morocco",4.3,-3.5066,35.5311,10
+1710533866665,"41 km ENE of Al Hoceïma, Morocco",4.5,-3.5566,35.4522,8.919
+1707087877418,"29 km SSE of Ouezzane, Morocco",4.2,-5.4315,34.5606,8.37
+1704181071116,"26 km N of Ifrane, Morocco",4.3,-6.4003,31.9412,10
+1698639622060,"56 km WSW of Oukaïmedene, Morocco",4.2,-8.4399,31.0791,10
+1696061061474,"59 km WSW of Oukaïmedene, Morocco",4,-8.4088,30.9522,10
+1694951839708,"193 km NE of Caniçal, Portugal",4.3,-15.1182,33.8255,10
+1694670796342,"52 km WSW of Oukaïmedene, Morocco",4.6,-8.3703,31.0181,8.722
+1694619904786,"62 km NE of Taroudant, Morocco",4.2,-8.4843,30.921,10
+1694478338290,"60 km WSW of Oukaïmedene, Morocco",4,-8.4543,31.022,10
+1694332801027,"57 km WSW of Oukaïmedene, Morocco",4.2,-8.4473,31.0743,9.003
+1694212244243,"50 km WSW of Oukaïmedene, Morocco",4.9,-8.3516,31.0364,10
+1694211061405,"Al Haouz, Morocco",6.8,-8.3847,31.058,19
+1680642368713,"13 km SW of Bni Bouayach, Morocco",4.5,-3.9547,35.0303,15.028
+1676191005805,"9 km S of Bni Bouayach, Morocco",4.4,-3.8262,35.0177,10
+1676185170586,"7 km SSW of Bni Bouayach, Morocco",4.1,-3.8846,35.0455,10
+1673098137408,"12 km S of Bni Bouayach, Morocco",4.4,-3.8382,34.9885,10
+1673079148095,Morocco,4.9,-3.9009,34.995,10
+1670820703070,"9 km SSW of Dakhla, Morocco",4.1,-9.5904,30.3325,10
+1669806421690,"52 km NE of Al Hoceïma, Morocco",4.4,-3.4806,35.5367,10
+1668814362138,"37 km NE of Al Hoceïma, Morocco",4.3,-3.6108,35.4546,10
+1667600810471,"42 km NE of Al Hoceïma, Morocco",4.3,-3.5546,35.4758,10
+1666356358940,"13 km NW of Tirhanimîne, Morocco",4.3,-4.0765,35.3062,10
+1665905536639,"47 km ENE of Al Hoceïma, Morocco",4.5,-3.4838,35.4713,15.504
+1664897969753,"24 km NE of Imzouren, Morocco",4.9,-3.6514,35.2919,10
+1664897839100,"54 km NE of Al Hoceïma, Morocco",4,-3.4635,35.5593,10
+1663275951727,Strait of Gibraltar,4.6,-3.6194,35.4973,10
+1661276765496,Strait of Gibraltar,4.3,-3.4312,35.4353,14.29
+1660156395094,Strait of Gibraltar,4.2,-3.6409,35.5502,10
+1659561597003,"34 km NE of Al Hoceïma, Morocco",4,-3.6393,35.4414,10
+1658326302653,"45 km NE of Al Hoceïma, Morocco",4.1,-3.5369,35.4923,10
+1654538267940,"36 km NE of Al Hoceïma, Morocco",4,-3.6166,35.4506,10
+1654174515177,"58 km NE of Al Hoceïma, Morocco",4.5,-3.4835,35.6277,10
+1653855325294,"29 km NE of Imzouren, Morocco",4.4,-3.5996,35.3156,10
+1653077488010,"40 km ENE of Al Hoceïma, Morocco",4.1,-3.5561,35.4408,10
+1653050149576,Strait of Gibraltar,5.5,-3.4789,35.5176,10
+1651528175536,"157 km ENE of Caniçal, Portugal",4,-15.1656,33.2587,10
+1650119767344,"47 km ENE of Al Hoceïma, Morocco",4.2,-3.477,35.4589,10
+1649497525670,"15 km SSE of Caniço, Portugal",4.4,-16.7904,32.5125,16.8
+1649476510226,"30 km NNE of Al Hoceïma, Morocco",4.3,-3.8224,35.5087,10
+1649315344463,"37 km NE of Al Hoceïma, Morocco",4.3,-3.6711,35.5086,11.69
+1644985958527,"Madeira Islands, Portugal region",4.9,-16.9067,32.3503,11.68
+1644333480954,"39 km NE of Al Hoceïma, Morocco",4.2,-3.6604,35.5318,11.12
+1643008298567,"Fes-Boulemane, Morocco",4.2,-4.2807,33.2582,10
+1640878099175,"19 km NE of Al Hoceïma, Morocco",4.3,-3.7794,35.3652,10
+1640224466211,"4 km WNW of Imzouren, Morocco",4.8,-3.896,35.1559,10
+1637198581611,"34 km NE of Al Hoceïma, Morocco",4,-3.6974,35.4969,10
+1635018841108,"44 km NE of Imzouren, Morocco",4.2,-3.4733,35.3958,10
+1631923878537,"39 km NE of Al Hoceïma, Morocco",4.2,-3.6101,35.4828,10
+1630500719276,"31 km NE of Al Hoceïma, Morocco",4,-3.6889,35.4448,10
+1630149649968,"44 km NE of Al Hoceïma, Morocco",5.3,-3.5403,35.4853,10
+1628589726864,"45 km NW of Melilla, Spain",4.4,-3.3107,35.562,10
+1628309955968,"36 km NE of Al Hoceïma, Morocco",4.3,-3.6295,35.4578,10
+1627913170084,"35 km NE of Al Hoceïma, Morocco",4.4,-3.6231,35.4442,10
+1627894170097,"33 km N of Al Hoceïma, Morocco",4.5,-3.9634,35.553,10
+1627636383844,"35 km NE of Al Hoceïma, Morocco",4.3,-3.6941,35.4993,10
+1627635530303,"23 km NE of Imzouren, Morocco",4.6,-3.6453,35.2794,10
+1626003603607,"34 km NE of Al Hoceïma, Morocco",4.4,-3.6282,35.4397,10
+1624373673764,"24 km NE of Al Hoceïma, Morocco",4.4,-3.7318,35.3962,18.08
+1624072986975,"42 km NE of Al Hoceïma, Morocco",4.7,-3.5835,35.4995,10
+1621752136044,"36 km NNE of Al Hoceïma, Morocco",4.5,-3.7349,35.5354,10
+1621750720351,"35 km NE of Al Hoceïma, Morocco",4.3,-3.6342,35.4548,10
+1621595455397,"30 km NE of Al Hoceïma, Morocco",4.4,-3.6628,35.4151,10
+1620975299538,"22 km ENE of Al Hoceïma, Morocco",4.3,-3.7105,35.3374,10
+1620751922638,"39 km NE of Al Hoceïma, Morocco",4.6,-3.5802,35.4606,5.25
+1619907006405,"35 km NE of Al Hoceïma, Morocco",4.3,-3.6289,35.4452,10
+1619146761593,"59 km NW of Essaouira, Morocco",4.2,-10.2808,31.8191,10
+1607445341871,"209 km S of Sagres, Portugal",4.5,-9.2935,35.143,10
+1599393383041,"3 km SE of Tétouan, Morocco",4.3,-5.3362,35.5541,10
+1595679180471,"20 km NNE of Al Hoceïma, Morocco",4.8,-3.8678,35.4251,10
+1593583604360,"34 km WSW of Taounate, Morocco",4.5,-4.9715,34.3852,10
+1583614684107,"27 km S of Caniço, Portugal",5.3,-16.8207,32.3998,4.72
+1582945527679,Azores-Cape St. Vincent Ridge,4.8,-14.5698,35.2199,10
+1581890213345,"47 km E of Midelt, Morocco",4.3,-4.2435,32.6752,10
+1574001547534,"46 km ESE of Midelt, Morocco",4.2,-4.2595,32.5946,10
+1573979949032,"46 km E of Midelt, Morocco",5,-4.2534,32.6609,10
+1571414051302,"8 km W of El Amria, Algeria",4.5,-1.1122,35.5205,10
+1564979855573,"266 km WNW of Oualidia, Morocco",4,-11.501,33.9511,10
+1550291734810,"23 km WSW of Targuist, Morocco",4.3,-4.5637,34.8752,59.4
+1547793410660,"33 km NW of Agaete, Spain",4.4,-15.9541,28.2989,10
+1528150303740,"26 km SE of Midelt, Morocco",4.3,-4.5132,32.5435,10
+1499743099340,"62 km NNW of Beni Saf, Algeria",4.8,-1.6856,35.8088,10
+1499225229410,"97 km SSE of Guercif, Morocco",4.3,-2.8606,33.4516,10
+1487576650090,"28 km SW of Agadir, Morocco",4.4,-9.8262,30.2546,10
+1461513240960,"240 km WNW of Oualidia, Morocco",4.6,-11.4314,33.5258,13.51
+1460099408020,"32 km NNE of Al Hoceïma, Morocco",4.3,-3.7976,35.5244,10
+1459877942140,Strait of Gibraltar,4.2,-3.7432,35.7225,10
+1459608484900,"28 km NNE of Al Hoceïma, Morocco",4.2,-3.8335,35.4893,10
+1458169845330,"57 km NE of Al Hoceïma, Morocco",4.2,-3.5522,35.6679,10
+1458157388720,"55 km NNE of Al Hoceïma, Morocco",4.1,-3.701,35.7179,10
+1458145654440,Strait of Gibraltar,4.7,-3.7026,35.2459,10
+1458016839110,"55 km NNE of Al Hoceïma, Morocco",5.2,-3.634,35.6879,10
+1457902440910,"33 km NE of Al Hoceïma, Morocco",4.2,-3.6897,35.4791,10
+1457795832030,"55 km NE of Al Hoceïma, Morocco",4.9,-3.5879,35.6643,10
+1457795045380,"52 km NE of Al Hoceïma, Morocco",4.8,-3.5757,35.6221,10
+1457689221790,"68 km N of Al Hoceïma, Morocco",4.3,-3.7957,35.854,10
+1457669987560,"53 km NNE of Al Hoceïma, Morocco",4.6,-3.6245,35.6577,10
+1457669807910,"58 km NNE of Al Hoceïma, Morocco",5,-3.5952,35.6992,10
+1457651059370,"56 km NNE of Al Hoceïma, Morocco",4.2,-3.6625,35.7077,10
+1457567167400,"57 km NE of Al Hoceïma, Morocco",4.8,-3.5733,35.6773,10
+1457004986230,"29 km NNE of Al Hoceïma, Morocco",5,-3.7849,35.4857,10
+1456657397630,"48 km NE of Al Hoceïma, Morocco",4.3,-3.5728,35.5718,11.72
+1456222352860,"59 km NE of Al Hoceïma, Morocco",4.7,-3.5641,35.6949,10
+1456217161010,"55 km NNE of Al Hoceïma, Morocco",4.8,-3.6285,35.6866,10
+1456114470100,"65 km NE of Al Hoceïma, Morocco",4.6,-3.5222,35.7366,10
+1456112762460,"66 km NE of Al Hoceïma, Morocco",5.1,-3.5108,35.7375,10
+1454930503780,"13 km NNE of Al Hoceïma, Morocco",4.2,-3.8782,35.3652,8.47
+1454663081120,"40 km N of Al Hoceïma, Morocco",4.3,-3.8796,35.6181,10
+1454662979050,"40 km NNE of Al Hoceïma, Morocco",4.4,-3.7731,35.5909,10
+1454534869390,"43 km NNE of Al Hoceïma, Morocco",4,-3.7462,35.6091,10
+1454370648860,"23 km NNE of Al Hoceïma, Morocco",4.2,-3.8528,35.4566,10
+1454030180570,"22 km NNE of Al Hoceïma, Morocco",4.1,-3.8032,35.4263,10
+1454010531250,"24 km NNE of Al Hoceïma, Morocco",4.5,-3.821,35.452,10
+1453931869590,"38 km NNE of Al Hoceïma, Morocco",4.3,-3.7851,35.5796,10
+1453876327970,"57 km NE of Al Hoceïma, Morocco",4.9,-3.568,35.6728,10
+1453782959240,"37 km NE of Al Hoceïma, Morocco",4.5,-3.6992,35.5265,10
+1453771005990,"26 km N of Al Hoceïma, Morocco",4.1,-3.9411,35.4901,1.2
+1453745853430,"40 km NNE of Al Hoceïma, Morocco",4.1,-3.7694,35.5913,10
+1453737763560,"34 km NNE of Al Hoceïma, Morocco",4.3,-3.7839,35.5363,10
+1453733562740,"62 km NNE of Al Hoceïma, Morocco",4.9,-3.5856,35.739,10
+1453721363070,"31 km NNE of Al Hoceïma, Morocco",4.4,-3.7475,35.4901,21.43
+1453710306100,"40 km NE of Al Hoceïma, Morocco",4.7,-3.6703,35.5453,10
+1453709729050,"54 km NNE of Al Hoceïma, Morocco",4.1,-3.6741,35.6955,10
+1453708515780,"28 km NNE of Al Hoceïma, Morocco",4.2,-3.8394,35.4917,10
+1453702241960,"28 km N of Al Hoceïma, Morocco",5.2,-3.8783,35.5051,10
+1453701245460,"29 km NNE of Al Hoceïma, Morocco",5.1,-3.7734,35.4764,10
+1453700231890,"29 km NNE of Al Hoceïma, Morocco",4.2,-3.8211,35.4992,10
+1453698226300,"50 km NNE of Al Hoceïma, Morocco",4.7,-3.7449,35.6749,10
+1453696459170,"51 km NNE of Al Hoceïma, Morocco",5.3,-3.723,35.6805,10
+1453696255190,"39 km NNE of Al Hoceïma, Morocco",5,-3.8166,35.5953,10
+1453695722730,"49 km NNE of Al Hoceïma, Morocco",6.3,-3.6818,35.6493,12
+1453384039860,"48 km NNE of Al Hoceïma, Morocco",5.1,-3.6499,35.6247,10
+1425614509340,"8 km SW of Zaïo, Morocco",4.3,-2.8022,34.896,5
+1422505747430,"13 km SSW of Agadir, Morocco",4.1,-9.6366,30.2995,16.12
+1414985979000,"Madeira Islands, Portugal region",4.6,-11.399,34.8594,19.99
+1414953126920,"72 km NW of Al Hoceïma, Morocco",4.1,-4.4709,35.7398,111.35
+1412886072770,"10 km W of Targuist, Morocco",4.4,-4.4305,34.9249,18.67
+1409516047040,"65 km N of Taroudant, Morocco",4.8,-8.7735,31.0564,10
+1406826863840,"4 km ESE of Al Aaroui, Morocco",4.1,-2.9655,34.999,7.5
+1400075509530,"18 km NE of Ifrane, Morocco",4.2,-4.9973,33.6607,17.89
+1399866799970,"10 km ESE of Beni Mellal, Morocco",4,-6.2519,32.2895,10
+1398930386500,"239 km NW of El Jadid, Morocco",4.2,-10.1239,34.9512,10
+1397548607070,"17 km N of Ifrane, Morocco",4.2,-5.1015,33.6872,10
+1394833856150,"15 km SW of Tmourghout, Morocco",4.2,-4.1299,33.8008,18.26
+1394540825040,"16 km NNE of Fès al Bali, Morocco",4.6,-4.9098,34.2111,10.04
+1387177580350,"85 km WNW of Larache, Morocco",4.8,-7.0328,35.4835,34.84
+1382536648140,"203 km SSW of Sagres, Portugal",4.4,-9.4056,35.2107,44.37
+1375945525220,"21 km W of Tirhanimîne, Morocco",4.2,-4.1921,35.245,10
+1369989986700,"56 km ESE of Zawyat ech Cheïkh, Morocco",4.5,-5.379,32.417,10.4
+1367263645200,"24 km W of Oujda-Angad, Morocco",4.1,-2.173,34.703,8.1
+1365975795210,"19 km ESE of Azrou, Morocco",4.3,-5.037,33.358,10
+1329524905150,"26 km NE of Sidi Qacem, Morocco",4.2,-5.534,34.413,10
+1305156214840,"Madeira Islands, Portugal region",4.6,-12.445,33.575,14.8
+1297991406970,"61 km NW of Tirhanimîne, Morocco",4.2,-4.5,35.557,10
+1297663375690,"53 km NE of Ifrane, Morocco",4.5,-5.912,32.011,7.9
+1289199343700,"Madeira Islands, Portugal region",4,-11.862,34.919,30
+1281034455510,"47 km SSE of Zawyat ech Cheïkh, Morocco",4.6,-5.698,32.257,10
+1271899435960,"10 km NW of Larache, Morocco",4.8,-6.226,35.269,10
+1271258475880,"10 km SSE of Ouezzane, Morocco",4.1,-5.527,34.714,15.6
+1266185673030,"16 km NNE of Ouezzane, Morocco",4.2,-5.504,34.936,27.1
+1264093024540,"6 km N of Ouezzane, Morocco",4.5,-5.568,34.857,10
+1246838428270,"41 km NE of Ifrane, Morocco",4.5,-6.078,31.997,16.6
+1235851468760,"42 km ESE of Essaouira, Morocco",4.2,-9.368,31.351,16.7
+1222456648640,"Madeira Islands, Portugal region",4.4,-14.44,34.682,0
+1220967398800,"89 km WNW of Larache, Morocco",4,-7.052,35.528,26.4
+1216919992130,"10 km NW of Bou Tlelis, Algeria",4.9,-0.976,35.641,22
+1216607963620,"57 km SE of Caniçal, Portugal",4.1,-16.264,32.411,0
+1215742072190,"273 km E of Caniçal, Portugal",4.3,-13.823,32.773,0
+1208910028020,Azores-Cape St. Vincent Ridge,4.1,-14.282,35.208,0
+1202238978180,"71 km SE of Bouarfa, Morocco",4,-1.356,32.142,0
+1197958318530,"16 km SE of Beni Mellal, Morocco",4.1,-6.251,32.213,0
+1189269690390,"62 km NE of Al Hoceïma, Morocco",4.8,-3.492,35.68,10.7
+1188130831200,"55 km SSE of Zawyat ech Cheïkh, Morocco",4,-5.701,32.179,0
+1186865160740,"15 km SSE of Aïn Leuh, Morocco",4.7,-5.251,33.173,10
+1186701246210,"Madeira Islands, Portugal region",4,-13.555,33.298,40
+1186045455370,"66 km E of Essaouira, Morocco",4,-9.066,31.479,33.9
+1184696928700,"Madeira Islands, Portugal region",4.3,-13.451,32.663,29.9
+1183462793600,"218 km SSE of Caniço, Portugal",4.1,-16.108,30.778,47.3
+1182913918400,"119 km WNW of Bouarfa, Morocco",4,-3.163,32.882,0
+1182596742330,"4 km NNE of Sidi Qacem, Morocco",4.4,-5.688,34.262,5.6
+1179493541000,"12 km NNW of Larache, Morocco",4,-6.219,35.291,73.9
+1175617988990,"260 km WSW of Sagres, Portugal",4.4,-11.474,35.864,0
+1173167447330,"291 km SW of Sagres, Portugal",4,-11.414,35.313,10
+1171276522750,"181 km SW of Sagres, Portugal",6,-10.312,35.804,20
+1170429636310,"10 km SW of Tirhanimîne, Morocco",4.1,-4.023,35.158,0
+1170131922460,"112 km E of Midelt, Morocco",4.1,-3.549,32.638,10
+1170046268500,"9 km NNE of Agadir, Morocco",4.4,-9.578,30.5,10
+1169074813770,"104 km NE of Errachidia, Morocco",4,-3.612,32.565,0
+1169067037670,"157 km NNE of São Jorge, Portugal",4.3,-16.149,34.085,0
+1165368749780,"296 km ENE of Caniçal, Portugal",4.5,-13.718,33.561,0
+1165363574430,"6 km N of Khemisset, Morocco",4.3,-6.076,33.878,0
+1164106276920,"82 km E of Midelt, Morocco",4.4,-3.878,32.568,58.4
+1161647080540,"19 km NNE of Ifrane, Morocco",4.1,-6.267,31.86,0
+1161347147260,"191 km NW of El Jadid, Morocco",4.5,-9.802,34.605,0
+1155201367280,"188 km SSW of Sagres, Portugal",4.4,-9.91,35.506,69.9
+1153007349850,"38 km E of Ifrane, Morocco",4,-5.943,31.69,0
+1152277977370,"202 km SSW of Sagres, Portugal",4.3,-9.724,35.299,10
+1150139324960,"26 km SE of Khenifra, Morocco",4.5,-5.501,32.738,10
+1148256463160,"Madeira Islands, Portugal region",4,-13.326,32.588,23.1
+1145986477070,"18 km WSW of Bni Bouayach, Morocco",4.2,-4.031,35.048,0
+1142442222950,"Canary Islands, Spain region",4.1,-16.76,28.978,59.9
+1141568717330,"15 km ENE of Beni Mellal, Morocco",4.4,-6.197,32.389,10
+1138645017820,"15 km WSW of Bni Bouayach, Morocco",4.5,-4.003,35.071,0
+1138607893010,"17 km SW of Tirhanimîne, Morocco",4.2,-4.089,35.124,1.7
+1137413994240,"2 km WSW of Fès, Morocco",4,-5.029,34.021,0
+1137039133530,"67 km S of Caniço, Portugal",4.1,-16.782,32.044,10
+1137020996600,"107 km S of São Martinho, Portugal",4.2,-16.88,31.675,0
+1136894420780,"86 km S of Caniço, Portugal",4.2,-16.782,31.87,0
+1132804631600,"66 km NNE of Taroudant, Morocco",4.2,-8.566,31.009,10
+1132777877960,"24 km SW of Meknès, Morocco",4.1,-5.712,33.716,4
+1132659142630,"21 km NNW of San Juan de la Rambla, Spain",4.1,-16.708,28.584,38.6
+1132150660080,"11 km S of Targuist, Morocco",4,-4.318,34.837,0
+1129949451010,"31 km WNW of Taounate, Morocco",4.2,-4.977,34.596,0
+1124326973530,"274 km NNE of São Jorge, Portugal",4.3,-16.284,35.241,10
+1120309087920,"68 km NE of Al Hoceïma, Morocco",4.3,-3.497,35.758,0
+1118830801300,"190 km NNW of Casablanca, Morocco",4.5,-8.531,35.132,10
+1117146631520,"40 km S of São Martinho, Portugal",4.4,-16.869,32.28,30
+1117145982190,"10 km ENE of Souq Larb’a al Gharb, Morocco",4,-5.897,34.721,17.5
+1116648590540,"8 km W of El Malah, Algeria",4.4,-1.181,35.379,19
+1112254904890,"61 km S of Caniço, Portugal",4.3,-16.762,32.098,7.8
+1111624819090,"9 km SSE of Al Aaroui, Morocco",4.1,-2.99,34.931,2.6
+1111508068330,"12 km SSE of Al Aaroui, Morocco",4.2,-2.96,34.903,0
+1111482193000,"9 km SSE of Al Aaroui, Morocco",4.1,-2.978,34.929,3.5
+1111481175290,"15 km NW of Taza, Morocco",4.3,-4.112,34.319,19
+1108702227420,"2 km SSE of Al Aaroui, Morocco",4.3,-3,34.986,4.4
+1105523666020,"18 km SSE of Al Aaroui, Morocco",4.1,-2.947,34.854,0
+1104799851900,"41 km E of Ceuta, Spain",4,-4.864,35.895,36.1
+1104298434160,"6 km W of Al Aaroui, Morocco",4.4,-3.08,35,0
+1103217721000,"170 km NNE of São Jorge, Portugal",4.4,-16.158,34.222,10
+1102842438260,"13 km S of Al Aaroui, Morocco",4,-3.018,34.887,10
+1102578362180,"7 km SW of Al Aaroui, Morocco",4.3,-3.077,34.968,1.8
+1102216839370,"9 km SSW of Al Aaroui, Morocco",4.3,-3.042,34.932,10
+1102174929490,"5 km S of Al Aaroui, Morocco",4.6,-3.007,34.959,0
+1102172670310,"8 km W of Al Aaroui, Morocco",4.3,-3.104,35.002,0
+1102166188680,"10 km SSE of Al Aaroui, Morocco",4.3,-2.969,34.925,0
+1102162175450,"5 km SW of Al Aaroui, Morocco",4,-3.053,34.972,0
+1102156200520,"12 km WNW of Al Aaroui, Morocco",5.1,-3.145,35.036,10
+1102068875330,"8 km S of Al Aaroui, Morocco",4.4,-3.022,34.934,0
+1102059182590,"5 km SW of Al Aaroui, Morocco",4,-3.048,34.977,0.3
+1102011696420,"5 km SSE of Al Aaroui, Morocco",4.1,-2.986,34.961,5.7
+1102009845030,"2 km NW of Al Aaroui, Morocco",4.9,-3.033,35.028,13.5
+1101436804140,"25 km WNW of Targuist, Morocco",4.2,-4.585,35.002,33.1
+1101273360300,"16 km SE of Ksar El Kebir, Morocco",4,-5.767,34.9,19
+1097396039610,"18 km SW of Tirhanimîne, Morocco",4.5,-4.094,35.11,10
+1097395738680,"287 km SW of Sagres, Portugal",4.5,-11.465,35.418,24.3
+1092448542380,"26 km S of Bni Bouayach, Morocco",4.5,-3.887,34.866,0
+1091847020550,"12 km SW of Tirhanimîne, Morocco",4.2,-4.052,35.156,0
+1089482499550,"21 km ESE of Targuist, Morocco",4,-4.115,34.838,34.2
+1089482236300,"13 km SW of Tirhanimîne, Morocco",4.4,-4.065,35.161,0
+1087771625410,"19 km S of Bni Bouayach, Morocco",4.1,-3.876,34.936,3.9
+1087700468420,"196 km SW of Sagres, Portugal",4.6,-10.262,35.593,10
+1087300805850,"8 km S of Tirhanimîne, Morocco",4.1,-3.971,35.157,0
+1086622776100,"196 km NNW of El Jadid, Morocco",4.2,-9.601,34.779,10
+1085272185030,"10 km SSW of Tirhanimîne, Morocco",4.4,-4.015,35.157,0
+1085144285430,"13 km W of Bni Bouayach, Morocco",4,-3.99,35.083,0
+1084126308720,Strait of Gibraltar,4,-3.902,35.063,0
+1082773350640,Strait of Gibraltar,4,-3.949,35.177,0
+1082437233440,"71 km N of Saidia, Morocco",4,-2.264,35.725,0
+1082104376780,"21 km SW of Tirhanimîne, Morocco",4.3,-4.123,35.095,0
+1081697698880,"13 km WSW of Bni Bouayach, Morocco",4.1,-3.983,35.059,0
+1081495435070,"28 km ESE of Targuist, Morocco",4,-4.037,34.832,10
+1081216389280,"23 km NE of Targuist, Morocco",4.5,-4.108,35.059,0
+1080779135820,"20 km SW of Tirhanimîne, Morocco",4.1,-4.099,35.093,0
+1080254319140,"18 km WSW of Bni Bouayach, Morocco",4.2,-4.03,35.052,0
+1079932683250,"15 km WSW of Bni Bouayach, Morocco",4.1,-3.988,35.044,11.5
+1079922527540,"26 km SW of Bni Bouayach, Morocco",4,-4.009,34.914,0
+1079775446460,"17 km ENE of Targuist, Morocco",4.4,-4.148,35.007,0
+1079405896450,"24 km E of Targuist, Morocco",4,-4.052,34.941,0
+1079389109190,"23 km E of Targuist, Morocco",4.5,-4.066,34.908,0
+1079354353160,"22 km NNE of Targuist, Morocco",4.4,-4.2,35.119,11.4
+1079112667550,"10 km WSW of Imzouren, Morocco",4.4,-3.96,35.116,0
+1079112111820,"25 km E of Targuist, Morocco",4.7,-4.041,34.935,0
+1078892538510,"22 km ENE of Targuist, Morocco",4,-4.103,35.043,0
+1078673936670,"22 km SW of Bni Bouayach, Morocco",4.1,-4.005,34.95,0
+1078641472270,"18 km WSW of Bni Bouayach, Morocco",5.1,-4.022,35.036,0
+1078564260780,"8 km W of Imzouren, Morocco",4,-3.943,35.133,0
+1078501969810,"8 km W of Imzouren, Morocco",4,-3.942,35.139,0
+1078439069010,"6 km S of Tirhanimîne, Morocco",4,-3.952,35.175,0
+1078409790350,"4 km ESE of Al Hoceïma, Morocco",4.2,-3.891,35.236,0
+1078400654200,"7 km SSW of Tirhanimîne, Morocco",4.3,-3.993,35.174,0
+1078278322280,"13 km SW of Tirhanimîne, Morocco",4.5,-4.042,35.136,10
+1078259786810,"1 km W of Imzouren, Morocco",4.5,-3.867,35.148,0
+1078239378350,"11 km WSW of Bni Bouayach, Morocco",4.2,-3.962,35.083,5.2
+1078117165700,"8 km S of Tirhanimîne, Morocco",4,-3.954,35.157,0
+1078107490710,"8 km S of Tirhanimîne, Morocco",4,-3.956,35.156,0
+1078049646910,"10 km W of Bni Bouayach, Morocco",4,-3.953,35.087,6.7
+1077985765250,"18 km WSW of Bni Bouayach, Morocco",4.2,-4.013,35.023,23.8
+1077900824710,"7 km E of Al Hoceïma, Morocco",4,-3.86,35.247,13.3
+1077900642660,"5 km SSE of Tirhanimîne, Morocco",4.6,-3.927,35.194,0
+1077843541020,"16 km WSW of Imzouren, Morocco",4.4,-4.02,35.098,18.5
+1077830048950,"24 km SSW of Bni Bouayach, Morocco",4,-3.95,34.902,22.5
+1077797224260,"20 km W of Tirhanimîne, Morocco",5,-4.182,35.233,10.8
+1077787798870,"18 km W of Bni Bouayach, Morocco",4.2,-4.041,35.086,0
+1077775713740,Strait of Gibraltar,4.2,-4.103,35.252,0
+1077726808810,"7 km S of Tirhanimîne, Morocco",4.5,-3.941,35.17,0
+1077713097450,"15 km WNW of Tirhanimîne, Morocco",5.3,-4.113,35.278,10.1
+1077703519420,"11 km SW of Tirhanimîne, Morocco",4.4,-4.047,35.171,0
+1077694441700,"3 km N of Al Hoceïma, Morocco",4.1,-3.94,35.285,0
+1077693893800,"2 km SW of Tirhanimîne, Morocco",4.1,-3.977,35.222,0
+1077686474310,"7 km WSW of Imzouren, Morocco",4.5,-3.931,35.122,0
+1077682291590,"12 km WSW of Imzouren, Morocco",4,-3.984,35.108,0
+1077668011480,"6 km SSW of Tirhanimîne, Morocco",4,-3.97,35.178,0.9
+1077667874210,"13 km SW of Tirhanimîne, Morocco",4.1,-4.065,35.157,5.6
+1077667127090,"3 km NNE of Imzouren, Morocco",4,-3.836,35.177,14.4
+1077655022250,"9 km WSW of Imzouren, Morocco",4.7,-3.952,35.115,6
+1077648782480,"6 km WSW of Bni Bouayach, Morocco",4.8,-3.905,35.077,9.5
+1077640932290,"22 km WSW of Bni Bouayach, Morocco",4.3,-4.078,35.055,26
+1077637336510,"5 km SW of Tirhanimîne, Morocco",4,-3.995,35.201,0
+1077631858500,"12 km W of Imzouren, Morocco",4.1,-3.983,35.127,0
+1077620684400,"13 km WSW of Tirhanimîne, Morocco",4.4,-4.083,35.176,0
+1077617422230,"4 km WNW of Imzouren, Morocco",4,-3.9,35.159,0
+1077615272100,"0 km ENE of Tirhanimîne, Morocco",4.1,-3.948,35.238,7
+1077613311060,"7 km SSW of Tirhanimîne, Morocco",4.6,-3.976,35.174,0
+1077608329160,"8 km SW of Bni Bouayach, Morocco",4.4,-3.9,35.045,26.1
+1077606479770,"4 km WNW of Tirhanimîne, Morocco",4,-4.002,35.244,0
+1077603619420,"5 km NE of Al Hoceïma, Morocco",4.3,-3.894,35.291,0
+1077598536120,"3 km S of Tirhanimîne, Morocco",4.2,-3.952,35.201,0
+1077596212680,"6 km NW of Tirhanimîne, Morocco",4.1,-4.009,35.273,11.8
+1077596032680,"8 km WSW of Bni Bouayach, Morocco",4.1,-3.928,35.082,0
+1077594203900,"13 km SW of Tirhanimîne, Morocco",4.3,-4.051,35.144,0
+1077593865280,"33 km NE of Imzouren, Morocco",4,-3.578,35.344,23
+1077593234950,"5 km SSW of Tirhanimîne, Morocco",4.4,-3.979,35.194,2.3
+1077592660790,"37 km SE of Targuist, Morocco",4.7,-4.051,34.683,16.7
+1077591982040,"7 km N of Al Hoceïma, Morocco",4.2,-3.934,35.322,0
+1077591543120,"3 km WNW of Tirhanimîne, Morocco",4.2,-3.984,35.25,0
+1077590882170,"9 km WSW of Bni Bouayach, Morocco",4.7,-3.941,35.084,0.5
+1077590340610,"6 km SSE of Tirhanimîne, Morocco",4.4,-3.921,35.18,10.6
+1077590276540,"13 km WNW of Tirhanimîne, Morocco",4.3,-4.098,35.274,2.8
+1077589938300,"7 km S of Tirhanimîne, Morocco",4.7,-3.955,35.173,0
+1077589879280,"2 km N of Al Hoceïma, Morocco",4.5,-3.936,35.277,0
+1077589666230,"11 km SSW of Tirhanimîne, Morocco",6.4,-3.997,35.142,0
+1074151949900,"56 km NNE of Taroudant, Morocco",4.1,-8.688,30.953,20
+1059456686740,"206 km SW of Sagres, Portugal",5.4,-10.565,35.694,10
+1045573776120,"76 km NNE of Al Hoceïma, Morocco",4.7,-3.487,35.836,10
+1025976259190,"41 km N of Al Hoceïma, Morocco",4.4,-3.925,35.628,10
+993741700800,"17 km SSE of Kenitra, Morocco",4.6,-6.522,34.114,22.7
+970024065550,"37 km NNW of Fès al Bali, Morocco",4.6,-5.121,34.377,10
+954302624330,"37 km SSE of Beni Mellal, Morocco",4,-6.194,32.023,10
+953342950490,"3 km NW of Beni Saf, Algeria",4,-1.403,35.325,13.9
+952442162480,"Madeira Islands, Portugal region",4.5,-12.629,33.59,10
